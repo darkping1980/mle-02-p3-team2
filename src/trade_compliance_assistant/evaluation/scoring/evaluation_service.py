@@ -217,7 +217,7 @@ class RagasEvaluator:
         if judge_backend() == "openai":
             judge = llm_factory(self.judge_model, client=self.client, max_tokens=4096, max_retries=0)
         else:
-            judge = create_local_judge()                                                                    # 모든 지표가 함께 쓰는 로컬 채점 LLM
+            judge = create_local_judge()                                                                    # 모든 지표가 함께 쓰는 원격 채점 LLM
         self.used_judge_model = judge_info(self.judge_model)[1]                                             # 결과 행에 남길 모델 이름
         embeddings = embedding_factory("openai", model=self.embedding_model, client=self.client)
         available = {

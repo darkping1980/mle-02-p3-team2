@@ -128,6 +128,7 @@ def render_question_form(title: str) -> QuestionRequest | None:
         st.session_state.pop("pending_choices", None)
         st.session_state.pop("pending_note", None)
         st.session_state.pop("pending_answers", None)
+        clear_tree_state()
 
     if not (search_clicked or answer_clicked):                                                                              # 버튼을 누른 재실행에서만 요청을 만든다 (중복 호출 방지)
         return None                                                                                                         # 버튼이 안 눌렸으면 Controller 호출 없이 저장된 결과만 표시하게 한다
@@ -472,7 +473,7 @@ def render_result(result: ScreenResult, reopened: Callable[[ScreenResult], None]
     for line in (result.get("choices") or {}).get("turn_changes") or []:                                                    # 이번 답이 앞 답과 달라 앞 답을 지웠으면 그 사실을 먼저 알림
         st.warning(line)                                                                                                    # 앞 답을 말없이 무시하지 않게 (2026-12-22 사용자 시험)
     picked: bool = status == "ANSWERED" and bool(reviewed_rows(result))                                      # 사용자가 번호를 고른 차례: 카드 하나로 보임
-    asked: bool = picked and bool(follow_questions(result.get("choices")))                                                  # 번호를 고른 뒤 이어서 물은 차례: 답을 카드 아래에 보임
+    asked: bool = picked and bool(follow_questions(result.get("choices")))                                                  # 번호를 고른 뒤 이어서 물은 차례: 답을 카드 위에 보임
     if status != "BLOCKED" and reason != "out_of_scope" and not picked:
         render_progress(result)                                                                                             # 물품마다 지금 단계
 
@@ -488,19 +489,17 @@ def render_result(result: ScreenResult, reopened: Callable[[ScreenResult], None]
         if withheld_rule:                                                                                                   # 보류면 결론 자리에 좁혀진 후보·사전심사, 걸린 점은 주의사항 칸
             render_withheld_help(result)
         elif picked:
-            if not asked:                                                                                                   # 결과가 나오면 카드 위쪽(번호·분류 경로)부터 보임
-                scroll_here(data={"run": detail_key(result)}, key="scroll_here")
+            scroll_here(data={"run": detail_key(result)}, key="scroll_here")                                             # 결과가 나오면 카드 위쪽부터 보임
+
+            if asked:                                                                                                       # 이어서 물은 답은 카드보다 먼저: 긴 카드 아래에 두면 안 보임
+                st.info(readable, title="물어보신 것에 대한 답")
+                remainder = ""
             waiting = render_selected_card(result, reopened)
 
             if cards is None:
                 fill_details(waiting)
             else:
                 cards.extend(waiting)
-
-            if asked:                                                                                                       # 답은 카드 아래, 입력창 가까이에 두고 화면을 그 자리로 옮김
-                scroll_here(data={"run": detail_key(result)}, key="scroll_here")
-                st.info(readable, title="물어보신 것에 대한 답")
-                remainder = ""
         elif conclusion and not conclusion.lstrip().startswith(("#", "|", "-")):                                            # 일반 문장인 첫 단락만 강조 카드로
             st.info(conclusion + (f"\n\n{line}" if (line := conclusion_rate_line(result)) else ""), title="핵심 결론")          # 관세율 조회 결과가 있으면 후보 세율 한 줄(DB 값)
         else:
@@ -2124,11 +2123,22 @@ def queue_choices(choices: ChoiceAnswers, note: str, answers: list[dict[str, str
 
 
 # ==============================================================
+# 트리에서 주고받은 말·고른 번호를 지움. 키가 질문 문장과 차례로 정해져, 남겨 두면 같은 질문에 이전 대화가 다시 붙음
+# ==============================================================
+def clear_tree_state() -> None:
+    for key in [name for name in st.session_state if str(name).startswith(("tree_talks_", "tree_selected_"))]:
+        del st.session_state[key]
+    for key in ("tree_reopen", "tree_typed"):
+        st.session_state.pop(key, None)
+
+
+# ==============================================================
 # 새 상담: 대화·결과·맡긴 답·질문 칸을 비운다 (버튼 콜백이라 위젯 값도 바꿀 수 있다)
 # ==============================================================
 def new_consultation() -> None:
     for key in ("goods_kept", "turns", "result", "pending_choices", "pending_note", "pending_answers"):                   # 상담 상태와 고른 10자리를 비움
         st.session_state.pop(key, None)
+    clear_tree_state()
     st.session_state["question_text"] = ""                                                                                  # 새 물품을 바로 쓸 수 있게 질문 칸을 비움
 
 

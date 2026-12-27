@@ -7,21 +7,21 @@
 import asyncio                                                                                       # RAGAS 비동기 채점 실행
 import logging                                                                                       # 채점에 쓴 모델 기록
 import os                                                                                            # RAGAS 사용 통계 전송 끄기
-import threading                                                                                     # 로컬 채점 동시 실행 제한
+import threading                                                                                     # 원격 채점 동시 실행 제한
 from contextlib import nullcontext                                                                   # OpenAI 채점은 제한 없음
 
 from ..llm_provider import LOCAL, LOCAL_TIMEOUT, OPENAI, THINKING_OFF, is_truncated, local_max_tokens, local_settings
 
 OPENAI_JUDGE_MODEL = "gpt-6-luna"                                                                    # OpenAI 를 골랐을 때의 채점 모델
 JUDGE_EMBEDDING_MODEL = "text-embedding-3-small"                                                     # 관련성 지표의 임베딩 (항상 OpenAI)
-# 채점 하나는 요청을 차례로 보내므로, 동시에 채점하는 수를 2로 묶으면 로컬 서버 동시 요청도 2건 이하 (이 프로세스 기준)
+# 채점 하나는 요청을 차례로 보내므로, 동시에 채점하는 수를 2로 묶으면 혜미 GPU 서버 동시 요청도 2건 이하 (이 프로세스 기준)
 LOCAL_SLOTS = threading.BoundedSemaphore(2)
 logger = logging.getLogger(__name__)
 COUNTS = {"failed": 0, "truncated": 0}      # 이 프로세스에서 누적한 채점 실패 건수와 잘린 응답 수
 
 
 # ==============================================================
-# 로컬 채점 응답마다 불려 잘린 응답을 세고 기록
+# 원격 채점 응답마다 불려 잘린 응답을 세고 기록
 # ==============================================================
 async def count_truncated(response) -> None:
     await response.aread()
@@ -32,7 +32,7 @@ async def count_truncated(response) -> None:
 
 
 # ==============================================================
-# 지표 두 개를 차례로 계산. 로컬 LLM 은 GPU 를 나눠 쓰므로 동시에 보내지 않음
+# 지표 두 개를 차례로 계산. 원격 LLM 은 GPU 를 나눠 쓰므로 동시에 보내지 않음
 # ==============================================================
 async def score(question: str, answer: str, contexts: list[str], llm: str) -> dict:                  # 점수 두 개와 채점 모델
     os.environ.setdefault("RAGAS_DO_NOT_TRACK", "true")                                              # 질문·답변과 무관한 통계 전송도 막음
@@ -43,7 +43,7 @@ async def score(question: str, answer: str, contexts: list[str], llm: str) -> di
     from ragas.metrics.collections import AnswerRelevancy, Faithfulness                              # 정답이 필요 없는 지표 두 개
 
     async with AsyncOpenAI(timeout=60.0) as openai_client:                                           # 블록을 벗어나면 연결 종료
-        if llm == LOCAL:                                                                             # 로컬 채점
+        if llm == LOCAL:                                                                             # 원격 채점
             values = local_settings()                                                                # 접속 값
             model = values["HYEMI_MODEL"]                                                            # 채점 모델 이름
             judge_client = AsyncOpenAI(api_key=values["HYEMI_API_KEY"], base_url=values["HYEMI_BASE_URL"],
@@ -66,8 +66,8 @@ async def score(question: str, answer: str, contexts: list[str], llm: str) -> di
                                                                 retrieved_contexts=contexts)
             relevancy = await AnswerRelevancy(llm=judge, embeddings=embeddings).ascore(user_input=question, response=answer)
         finally:                                                                                     # 정상·예외 공통
-            if judge_client is not None:                                                             # 로컬 Client 를 만든 경우
-                await judge_client.close()                                                           # 로컬 연결 종료
+            if judge_client is not None:                                                             # 원격 Client 를 만든 경우
+                await judge_client.close()                                                           # 원격 연결 종료
     scores = {"faithfulness": float(faithfulness.value), "answer_relevancy": float(relevancy.value)}  # 0~1 점수 두 개
     logger.info("RAGAS 채점: llm=%s model=%s faithfulness=%.3f answer_relevancy=%.3f", llm, model, *scores.values())
     return scores | {"judge_model": model}                                                           # 점수와 채점 모델
@@ -80,7 +80,7 @@ def score_answer(question: str, answer: str, contexts: list[str], llm: str) -> d
     if not (question.strip() and answer.strip() and contexts):                                       # 셋 중 하나라도 비면
         raise ValueError("채점하려면 질문·답변·근거가 모두 있어야 해요.")                                               # API 를 부르지 않고 거부
 
-    with LOCAL_SLOTS if llm == LOCAL else nullcontext():                                             # 로컬 채점은 자리가 날 때까지 대기
+    with LOCAL_SLOTS if llm == LOCAL else nullcontext():                                             # 원격 채점은 자리가 날 때까지 대기
         try:
             return asyncio.run(score(question, answer, contexts, llm))                               # 새 이벤트 루프에서 끝까지 실행
         except Exception as error:

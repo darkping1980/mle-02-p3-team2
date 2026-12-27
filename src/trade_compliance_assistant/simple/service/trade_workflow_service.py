@@ -28,7 +28,7 @@ from ..tracing import traced
 from .trade_followup_service import (answer_follow_up, follow_context, follow_questions, needs_new_tree, new_tree_note, only_asks,
                                       remember_answer)
 from .trade_candidate_tree_service import (TreeRuleNavigator, keep_goods, apply_picks, apply_selection, ask_review, build_nodes, candidate_rows,
-                                           checked_review, closer_checker, checked_tree, is_asking, review_content, review_rows, similar_cases, description_reference, with_details)
+                                           checked_review, closer_checker, general_rules, checked_tree, is_asking, review_content, review_rows, similar_cases, description_reference, with_details)
 from .trade_classification_stage_service import StageJudge, evidence_codes
 from .trade_rule_navigation_service import WHOLE_KINDS, fact_source
 from ..config import RULE_MAX_FOLLOWUPS
@@ -333,7 +333,7 @@ class TradeWorkflowService:
         nodes = build_nodes(owners, stages.heading_names, rows)
         cases: list = [doc for doc in state.get("evidence") or [] if doc["kind"] == "case"]
         chapters: list[str] = list(dict.fromkeys(code[:2] for code in headings))
-        notes: dict[str, str] = {code: "\n".join(navigator.note_text(unit) for unit in navigator.note_units(code)) for code in chapters}
+        notes: dict[str, str] = {code: "\n".join(navigator.note_text(unit) for unit in reversed(navigator.note_units(code))) for code in chapters}
         tree = checked_tree(getattr(navigator, "plan", None), builder.items, nodes, notes, fact_source(state["question"]), before.get("history"))
         tree["analysis"] = state["analysis"]                              # 답 제출 때 질문 분석을 다시 하지 않음
         case = {"turn": before.get("turn", 0) + 1, "kind": judgment["kind"], "facts": [], "unknowns": [], "evidence_codes": evidence_codes(cases),
@@ -354,7 +354,7 @@ class TradeWorkflowService:
         reference: str = description_reference(before, tree["selected"], state.get("evidence"))  # 물품 설명을 쓸 때 참고할 공식 자료
 
         review: list[dict] = checked_review(ask_review(self.search.client, content), tree, tree["selected"], source,
-                                            closer_checker(self.search.client, tree, source))
+                                            closer_checker(self.search.client, tree, source, general_rules(navigator)))
         choices: ChoiceAnswers = state.get("choices") or {}
         review = with_details(self.search.client, before, source, review, reference)          # 신고서에 옮길 물품 설명
         case: dict = apply_selection(before, tree, review) | {

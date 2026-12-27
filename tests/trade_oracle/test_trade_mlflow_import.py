@@ -23,7 +23,8 @@ def test_empty_and_missing_values_are_not_zero():
 
 def test_only_rounds_with_the_same_questions_are_compared(records):
     group = lambda record: f"{record.kind}-{tool.digest(record.same)}"
-    tuning = {group(record) for record in records if record.kind == "tree_consult" and record.params["group"] == "조정용"}
+    tuning = {group(record) for record in records if record.kind == "tree_consult" and record.params["group"] == "조정용"
+              and record.same[-1] != "final"}                        # 안전 검사 모델을 적은 최종 회차(21회차부터)는 따로 묶임
     other = {group(record) for record in records if record.kind == "tree_consult" and record.params["group"] != "조정용"}
     local = {group(record) for record in records if record.kind == "intent" and record.params["answer_llm"] == "local"}
     paid = {group(record) for record in records if record.kind == "intent" and record.params["answer_llm"] == "openai"}

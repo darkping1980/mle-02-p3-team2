@@ -2,7 +2,7 @@
 
 > 2026-12-15 업무 유효기간 컬럼 26개를 `VALID_START_DATE`·`VALID_END_DATE` 로 바꿨고, 공통코드 두 테이블의 `VALID_START_DATE` 는 NOT NULL 이에요. [변경 결과](../06_작업이력/DB표준화/Oracle_유효시간_컬럼표준_결과.md)
 
-> 2026-12-15 `TCA_CMN_CD_GRP`·`TCA_CMN_CD` 에 `SORT_NO`·`VALID_START_DATE`·`VALID_END_DATE` 를 추가했어요. 업무 테이블 31개, 컬럼 475개, 논리 관계 57개는 위반 0건이에요. **2026-12-15 `TCA_TARIFF_ENTRY.RATE_KIND_RAW` 를 제거해 현행 업무 컬럼은 474개다** ([결과](../06_작업이력/구조개선/Oracle_RAW컬럼_정리결과.md)). 아래 컬럼 표에서는 해당 행을 뺐고, 그 밖의 표는 작성 당시 기록이에요. 그 밖의 표는 A-2 전환 기록을 유지해요. [변경 결과](../06_작업이력/구조개선/Oracle_공통코드_정렬순번_유효기간_결과.md)
+> 2026-12-15 `TCA_CMN_CD_GRP`·`TCA_CMN_CD` 에 `SORT_NO`·`VALID_START_DATE`·`VALID_END_DATE` 를 추가했어요. 업무 테이블 31개, 컬럼 475개, 논리 관계 57개는 위반 0건이에요. **2026-12-15 `TCA_TARIFF_ENTRY.RATE_KIND_RAW` 를 제거해 현행 업무 컬럼은 474개예요** ([결과](../06_작업이력/구조개선/Oracle_RAW컬럼_정리결과.md)). 아래 컬럼 표에서는 해당 행을 뺐고, 그 밖의 표는 작성 당시 기록이에요. 그 밖의 표는 A-2 전환 기록을 유지해요. [변경 결과](../06_작업이력/구조개선/Oracle_공통코드_정렬순번_유효기간_결과.md)
 
 > 2026-12-15 공통코드 그룹 31개, 상세 312건을 등록했고 업무 테이블 전체는 1,727,890행이에요. 논리 관계는 기존 57개와 공통코드 참조 31개를 합쳐 88개이며 모두 고아 0건이에요. 구조는 바뀌지 않았어요. [공통코드 등록 결과](../06_작업이력/데이터적재/Oracle_공통코드_등록결과.md)
 
@@ -822,7 +822,7 @@ erDiagram
 |---|---|---|
 | `TRADE_COMPLIANCE_ASSISTANT.FN_GET_BIZ_ID(P_TABLE_NAME)` | VALID, AUTHID DEFINER | `SEQ_<테이블명>` 의 NEXTVAL 로 `YYYYMMDD_NNNNNN`(Asia/Seoul)을 반환. 입력 검증(`^TCA_[A-Z0-9_]+$`, DBMS_ASSERT), 테이블·시퀀스 존재 확인. 오류 -20801 형식, -20802 테이블 없음, -20803 시퀀스 없음, -20804 범위 초과 |
 
-호출 예: `TRADE_COMPLIANCE_ASSISTANT.FN_GET_BIZ_ID('TCA_TARIFF_ENTRY')`. PK 컬럼에 채번 DEFAULT 는 없다 (9개 컬럼은 DEFAULT NULL, NOT NULL 유지). 자동 채번 트리거는 없어요.
+호출 예: `TRADE_COMPLIANCE_ASSISTANT.FN_GET_BIZ_ID('TCA_TARIFF_ENTRY')`. PK 컬럼에 채번 DEFAULT 는 없어요 (9개 컬럼은 DEFAULT NULL, NOT NULL 유지). 자동 채번 트리거는 없어요.
 
 ### 업무 시퀀스 (정상 사용 9개)
 

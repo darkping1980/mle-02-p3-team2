@@ -33,7 +33,7 @@ from decimal import Decimal                                                     
 from datetime import datetime                                                                                             # 실행별 결과 폴더 이름과 평가 기준 시각 구성
 from pathlib import Path                                                                                                  # 질문·소스·로그 경로를 운영체제 독립적으로 결합
 from time import perf_counter                                                                                             # 문항별 프로그램 경과 시간 측정
-from urllib.parse import urlsplit                                                                                         # 로컬 채점 서버 주소 비교 (임시 고정, 설정 파일화 예정(2026-12-23 사용자 결정))
+from urllib.parse import urlsplit                                                                                         # 원격 채점 서버 주소 비교 (임시 고정, 설정 파일화 예정(2026-12-23 사용자 결정))
 
 import openai                                                                                                             # SDK의 실제 HTTP 클라이언트 응답을 찾아 사용량을 계측
 
@@ -103,8 +103,8 @@ class UsageMeter:
         tokens_out = usage.get("completion_tokens", usage.get("output_tokens", 0))                                        # 응답 토큰 키 이름 차이를 수용하고 없으면 0
         price_in, price_out = EMBEDDING_PRICE if embedding else LLM_PRICE                                                 # 호출 종류별 단가 쌍 선택
 
-        # 임시 고정, 설정 파일화 예정(2026-12-23 사용자 결정): 로컬 LLM 서버 호출은 비용 0 (호출·토큰 수는 그대로 기록)
-        if request.url.host == urlsplit(os.getenv("HYEMI_BASE_URL", "")).hostname:                                        # 채점 요청이 로컬 서버로 갔는지
+        # 임시 고정, 설정 파일화 예정(2026-12-23 사용자 결정): 혜미 GPU 서버 호출은 비용 0 (호출·토큰 수는 그대로 기록)
+        if request.url.host == urlsplit(os.getenv("HYEMI_BASE_URL", "")).hostname:                                        # 채점 요청이 혜미 GPU 서버로 갔는지
             price_in, price_out = 0.0, 0.0                                                                                # OpenAI 예산 검사에 넣지 않음
         self.calls.append({"kind": "embedding" if embedding else "llm", "model": body.get("model"),                       # 응답에서 식별한 API 종류·모델·상태·토큰·비용을 한 레코드로 누적
                            "status": response.status_code, "input_tokens": tokens_in, "output_tokens": tokens_out,
@@ -621,7 +621,7 @@ async def score_ragas(records: list[dict], run_directory: Path, meter: UsageMete
     (run_directory / "ragas_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2),
                                                       encoding="utf-8")                                                   # 질문별 점수 callback 집계를 평균·대상 수 JSON으로 저장
     counts = {"judge_model": ragas.used_judge_model, "attempted": len(records), "failed": failed,
-              # 잘림은 로컬 채점만 셈. OpenAI 채점은 측정하지 않아 None
+              # 잘림은 원격 채점만 셈. OpenAI 채점은 측정하지 않아 None
               "truncated_records": truncated_records if judge_backend() == "local" else None,
               "truncated_responses": judge_llm.truncated_responses - truncated_before if judge_backend() == "local" else None}
     (run_directory / "ragas_run_counts.json").write_text(json.dumps(counts, ensure_ascii=False, indent=2), encoding="utf-8")

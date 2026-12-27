@@ -47,7 +47,7 @@ from .trade_verification_service import TradeVerificationService                
 from .trade_evidence_grade_service import ADVANCE_RULING, GRADE_LABELS, GRADE_NOTES, answer_badge, branch_points, final_grades, grade_candidates  # 근거 등급·갈림 지점·사전심사 안내
 from .trade_followup_service import (answer_follow_up, follow_context, follow_questions, needs_new_tree, new_tree_note, only_asks,
                                       remember_answer)
-from .trade_candidate_tree_service import (TreeRuleNavigator, apply_picks, apply_selection, ask_review, build_nodes, candidate_rows, checked_review, closer_checker,
+from .trade_candidate_tree_service import (TreeRuleNavigator, apply_picks, apply_selection, ask_review, build_nodes, candidate_rows, checked_review, closer_checker, general_rules,
                                            checked_tree, is_asking, keep_goods, review_content, review_rows, screen_text, similar_cases, description_reference, with_details)
 from .trade_rule_navigation_service import WHOLE_KINDS, fact_source
 from .trade_rule_navigation_service import RuleNavigator, question_with_facts, tidy_choices, with_said                    # 규정 단계(류 → 주 → 호)와 사용자 답 붙이기
@@ -806,7 +806,7 @@ class TradeWorkflowService:
         nodes = build_nodes(owners, stages.heading_names, rows)
         cases: list = [doc for doc in state.get("evidence") or [] if doc["kind"] == "case"]
         chapters: list[str] = list(dict.fromkeys(code[:2] for code in headings))
-        notes: dict[str, str] = {code: "\n".join(navigator.note_text(unit) for unit in navigator.note_units(code)) for code in chapters}
+        notes: dict[str, str] = {code: "\n".join(navigator.note_text(unit) for unit in reversed(navigator.note_units(code))) for code in chapters}
         tree = checked_tree(getattr(navigator, "plan", None), builder.items, nodes, notes, fact_source(state["question"]), before.get("history"))
         case = {"turn": before.get("turn", 0) + 1, "kind": judgment["kind"], "facts": [], "unknowns": [], "evidence_codes": evidence_codes(cases),
                 "items": builder.items, "questions": [], "changes": [], "carry": {"path": path | {"questions": []}, "rows": []},
@@ -831,7 +831,7 @@ class TradeWorkflowService:
         if blocked := self.guard.check_documents(f"{content}\n\n{reference}"):
             return {"status": blocked["status"], "blocked_reason": blocked["blocked_reason"], "answer": blocked["answer"]}
         review: list[dict] = checked_review(ask_review(self.search.client, content), tree, tree["selected"], source,
-                                            closer_checker(self.search.client, tree, source))
+                                            closer_checker(self.search.client, tree, source, general_rules(navigator)))
         choices: ChoiceAnswers = state.get("choices") or {}
         review = with_details(self.search.client, before, source, review, reference)          # 신고서에 옮길 물품 설명
         case: dict = apply_selection(before, tree, review) | {

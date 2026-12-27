@@ -52,7 +52,7 @@ uv run python -m trade_compliance_assistant.data_pipeline.build_vector_index --e
 uv run python -m trade_compliance_assistant.data_pipeline.verify_graph
 ```
 
-색인 파일이 없는 환경에서는 5)에 `--allow-api` 를 붙여 임베딩을 만든다 (유료, 약 730건).
+색인 파일이 없는 환경에서는 5)에 `--allow-api` 를 붙여 임베딩을 만들어요 (유료, 약 730건).
 
 ## 4. 실행
 
@@ -124,7 +124,7 @@ OpenAI 호출 74회(임베딩·재시도·평가 포함, 실패 응답 0).
 
 ### 확인된 특성
 
-- Langfuse 의 토큰·비용에는 Guardrails 내부 LLM 호출이 포함되지 않는다 (Guardrail 단계는 시간만 기록). PostgreSQL 판과 같은 소스예요.
+- Langfuse 의 토큰·비용에는 Guardrails 내부 LLM 호출이 포함되지 않아요 (Guardrail 단계는 시간만 기록). PostgreSQL 판과 같은 소스예요.
 - 질문이 세율을 묻지 않으면 관세율을 조회하지 않아요. 이때 답변이 "협정 세율은 자료에 없다"고 표현할 수 있는데, DB 에 없다는 뜻이 아니라 이번 근거에 없다는 뜻이에요.
 
 ### 실행으로 확인하지 않은 것

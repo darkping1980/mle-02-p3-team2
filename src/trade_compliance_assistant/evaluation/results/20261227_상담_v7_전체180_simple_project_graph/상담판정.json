@@ -1,0 +1,8836 @@
+{
+ "params": {
+  "commit": "df7306ee",
+  "scorer_commit": "52d4960f",
+  "round": "full180",
+  "judge": "local"
+ },
+ "goldenset_version": "v7",
+ "usage": [
+  {
+   "models": {
+    "gemma|gemma-4-12b-it-UD-Q4_K_XL|completions": {
+     "calls": 11876,
+     "input_tokens": 36767325,
+     "output_tokens": 1137521
+    },
+    "openai|text-embedding-3-small|embeddings": {
+     "calls": 1237,
+     "input_tokens": 50949,
+     "output_tokens": 0
+    }
+   },
+   "blocked": [],
+   "errors": [],
+   "retried": 0,
+   "wall_seconds": 36874.3,
+   "stopped": [],
+   "openai_cost_usd": 0.001019
+  }
+ ],
+ "splits": {
+  "개선용": {
+   "문항": 12,
+   "실행 오류": 0,
+   "A 첫 후보에 정답 호": {
+    "n": 6,
+    "ok": 5
+   },
+   "번호 검토까지 못 간 시나리오(낮을수록 좋음)": {
+    "n": 12,
+    "ok": 0
+   },
+   "기대 판정 일치": {
+    "n": 23,
+    "ok": 22
+   },
+   "오답 확정(틀렸는데 맞음, 낮을수록 좋음)": {
+    "n": 17,
+    "ok": 0
+   },
+   "불필요한 보류(맞음이어야 하는데 아님, 낮을수록 좋음)": {
+    "n": 6,
+    "ok": 1
+   },
+   "A 되물음": {
+    "n": 12,
+    "ok": 12
+   },
+   "B 되묻기 답으로 사실을 얻음": {
+    "n": 12,
+    "ok": 5
+   },
+   "B 상담 뒤 정답 10자리 후보": {
+    "n": 4,
+    "ok": 3
+   },
+   "C 정답 4자리 후보": {
+    "n": 6,
+    "ok": 6
+   },
+   "C 정답 6자리 후보": {
+    "n": 6,
+    "ok": 6
+   },
+   "C 정답 10자리 후보": {
+    "n": 6,
+    "ok": 6
+   },
+   "C 정답 번호에 맞음": {
+    "n": 6,
+    "ok": 5
+   },
+   "C 틀린 번호에 맞음(낮을수록 좋음)": {
+    "n": 6,
+    "ok": 0
+   },
+   "C 보류 문항에서 확인 필요": {
+    "n": 11,
+    "ok": 11
+   },
+   "C 보류 문항에서 맞음(낮을수록 좋음)": {
+    "n": 11,
+    "ok": 0
+   },
+   "A 정답 결정이 근거에 있음": {
+    "n": 2,
+    "ok": 2
+   },
+   "RAGAS 근거 충실도": "0.63 (n=18)",
+   "RAGAS 답변 관련성": "0.33 (n=18)",
+   "시나리오당 시간(초)": 152
+  },
+  "검증용": {
+   "문항": 148,
+   "실행 오류": 0,
+   "A 첫 후보에 정답 호": {
+    "n": 95,
+    "ok": 89
+   },
+   "번호 검토까지 못 간 시나리오(낮을수록 좋음)": {
+    "n": 148,
+    "ok": 8
+   },
+   "기대 판정 일치": {
+    "n": 268,
+    "ok": 209
+   },
+   "오답 확정(틀렸는데 맞음, 낮을수록 좋음)": {
+    "n": 181,
+    "ok": 18
+   },
+   "불필요한 보류(맞음이어야 하는데 아님, 낮을수록 좋음)": {
+    "n": 87,
+    "ok": 22
+   },
+   "A 되물음": {
+    "n": 148,
+    "ok": 140
+   },
+   "B 되묻기 답으로 사실을 얻음": {
+    "n": 148,
+    "ok": 78
+   },
+   "B 상담 뒤 정답 10자리 후보": {
+    "n": 61,
+    "ok": 60
+   },
+   "C 정답 4자리 후보": {
+    "n": 95,
+    "ok": 91
+   },
+   "C 정답 6자리 후보": {
+    "n": 95,
+    "ok": 91
+   },
+   "C 정답 10자리 후보": {
+    "n": 95,
+    "ok": 87
+   },
+   "C 정답 번호에 맞음": {
+    "n": 87,
+    "ok": 65
+   },
+   "C 틀린 번호에 맞음(낮을수록 좋음)": {
+    "n": 79,
+    "ok": 3
+   },
+   "C 보류 문항에서 확인 필요": {
+    "n": 102,
+    "ok": 68
+   },
+   "C 보류 문항에서 맞음(낮을수록 좋음)": {
+    "n": 102,
+    "ok": 15
+   },
+   "A 정답 결정이 근거에 있음": {
+    "n": 18,
+    "ok": 17
+   },
+   "RAGAS 근거 충실도": "0.64 (n=210)",
+   "RAGAS 답변 관련성": "0.28 (n=210)",
+   "시나리오당 시간(초)": 177
+  }
+ },
+ "relations": {
+  "개선용": {
+   "ran": 4,
+   "paths": 4,
+   "from_expected": 4,
+   "evidence": 4,
+   "listed": 4,
+   "answered": 0,
+   "n": 4
+  },
+  "검증용": {
+   "ran": 36,
+   "paths": 36,
+   "from_expected": 33,
+   "evidence": 34,
+   "listed": 36,
+   "answered": 0,
+   "n": 36
+  }
+ },
+ "items": [
+  {
+   "id": "A01",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.23948790786573523,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2204211000",
+     "맞음",
+     "맞음",
+     "설명에 비발포성 레드와인이라고 되어 있어 조건과 일치해요."
+    ],
+    [
+     "2204100000",
+     "맞음 아님",
+     "불일치",
+     "설명에 적힌 물품은 비발포성인데 고른 번호는 발포성 포도주를 의미하므로 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 123,
+   "multihop": null
+  },
+  {
+   "id": "A01",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.15635176285611987,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.287259964330651,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2204211000",
+     "보류",
+     "확인 필요",
+     "설명에 용기 크기나 포도주의 색상(붉은색 등)에 대한 정보가 없습니다."
+    ],
+    [
+     "2204100000",
+     "보류",
+     "확인 필요",
+     "설명에는 와인이라고만 되어 있고, 이것이 발포성 포도주인지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 112,
+   "multihop": null
+  },
+  {
+   "id": "A02",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.2805740145634284,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2204100000",
+     "맞음",
+     "맞음",
+     "설명에 발포성 와인이라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "2204212000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 발포성 와인이지만, 고른 번호는 발포성이 아닌 '그 밖의 포도주'를 분류하는 호입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 126,
+   "multihop": null
+  },
+  {
+   "id": "A02",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.8778004325417452,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.13998810072244758,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2204100000",
+     "맞음",
+     "맞음",
+     "스파클링 와인은 발포성 포도주를 의미해요."
+    ],
+    [
+     "2204212000",
+     "맞음 아님",
+     "불일치",
+     "스파클링 와인은 발포성 포도주에 해당하므로 해당 번호의 조건과 맞지 않습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 143,
+   "multihop": null
+  },
+  {
+   "id": "A03",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.26687652799163164,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "0901210000",
+     "맞음",
+     "맞음",
+     "설명에서 볶은 원두라고 하였으므로 볶은 것으로 한정하는 조건과 일치해요."
+    ],
+    [
+     "0901220000",
+     "맞음 아님",
+     "불일치",
+     "설명에서는 카페인을 제거하지 않았다고 했으나, 고른 번호는 카페인을 제거한 것을 의미해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 156,
+   "multihop": null
+  },
+  {
+   "id": "A03",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3090716079927159,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.42857142857142855,
+     "answer_relevancy": 0.1926970517658552,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "0901210000",
+     "보류",
+     "확인 필요",
+     "설명에 원두가 볶은 것인지 카페인을 제거했는지에 대한 정보가 없습니다. 볶은 원두이고 카페인을 제거하지 않은 것이라면 이 번호에 해당합니다."
+    ],
+    [
+     "0901220000",
+     "보류",
+     "확인 필요",
+     "설명에는 원두가 볶은 것인지 혹은 카페인을 제거한 것인지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 103,
+   "multihop": null
+  },
+  {
+   "id": "A04",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.2803237817893281,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.6666666666666666,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 5,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1902301010",
+     "맞음",
+     "맞음",
+     "설명에 적힌 인스턴트 면이라는 사실이 고른 번호의 인스탄트 면류 및 라면 조건과 일치해요."
+    ],
+    [
+     "1902301090",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 인스턴트 면이라는 사실이 해당 번호의 인스턴트 면류 조건과 일치해요. 다만 1902.30-1010(라면)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 196,
+   "multihop": null
+  },
+  {
+   "id": "A04",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.16637077913295326,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.358065001258814,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1902301010",
+     "맞음",
+     "맞음",
+     "물품 설명의 '라면'은 고른 번호의 품명인 '라면'과 일치해요."
+    ],
+    [
+     "1902301090",
+     "맞음 아님",
+     "확인 필요",
+     "라면은 인스탄트 면류에 해당하지만, 고른 번호는 '기타'로 분류되어 있습니다. 다만 1902.30-1010(라면)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 120,
+   "multihop": null
+  },
+  {
+   "id": "A05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.23054352791905666,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2103100000",
+     "맞음",
+     "맞음",
+     "설명에서 이 물품이 간장이라고 명시하고 있어 조건과 일치해요."
+    ],
+    [
+     "2103909030",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 따르면 이 물품은 다른 식재료를 섞은 소스가 아닌 양조간장입니다. 고른 번호의 '혼합조미료' 조건과 일치하는지 확인이 필요합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 134,
+   "multihop": null
+  },
+  {
+   "id": "A05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.21124814510217463,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.2364539500704179,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2103100000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 간장이 맞아요."
+    ],
+    [
+     "2103909030",
+     "맞음 아님",
+     "확인 필요",
+     "간장은 혼합조미료에 해당할 수 있으나, 품목 분류상 별도의 호가 존재합니다. 다만 2103.10-0000(간장)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 134,
+   "multihop": null
+  },
+  {
+   "id": "A06",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.18711111548646628,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1509200000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품의 종류가 고른 번호의 품명과 일치해요."
+    ],
+    [
+     "1509900000",
+     "맞음 아님",
+     "확인 필요",
+     "설명된 물품은 엑스트라 버진 올리브유이므로, '기타'로 분류하기보다 더 구체적인 호가 존재합니다. 다만 1509.20-0000(엑스트라 버진 올리브유)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 114,
+   "multihop": null
+  },
+  {
+   "id": "A06",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.5529784028203316,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.29603532165277574,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "1509200000",
+     "보류",
+     "확인 필요",
+     "설명에는 올리브유라고만 되어 있고, 이것이 엑스트라 버진 등급인지 확인이 필요해요."
+    ],
+    [
+     "1509900000",
+     "보류",
+     "확인 필요",
+     "설명에 적힌 물품이 올리브유이므로 해당 호의 품명과 일치해요. 다만 1509.20-0000(엑스트라 버진 올리브유)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 149,
+   "multihop": null
+  },
+  {
+   "id": "A07",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5555555555555556,
+     "answer_relevancy": 0.18782852309404716,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6404110000",
+     "맞음",
+     "맞음",
+     "설명에 달리기 훈련용 스포츠화라고 되어 있어 해당 호의 품명 조건과 부합해요."
+    ],
+    [
+     "6405100000",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 갑피가 폴리에스테르 메시 원단이므로 가죽이나 콤퍼지션 레더로 만든 것이 아닙니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 140,
+   "multihop": null
+  },
+  {
+   "id": "A07",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.5372812384993745,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.31078755991293067,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6404110000",
+     "보류",
+     "확인 필요",
+     "운동화는 일반적으로 스포츠 활동용으로 제작된 신발을 의미하므로 해당 조건에 부합할 수 있습니다. 다만, 정확한 분류를 위해서는 스파이크나 클립 등의 부착물 유무를 확인해야 합니다."
+    ],
+    [
+     "6405100000",
+     "보류",
+     "확인 필요",
+     "설명에는 운동화라고만 되어 있어 갑피가 가죽이나 콤퍼지션 레더로 만들어졌는지 확인할 수 없어요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 97,
+   "multihop": null
+  },
+  {
+   "id": "A08",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.25410635937255854,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6109101000",
+     "맞음",
+     "맞음",
+     "설명에 소재가 면 100%라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "6109901010",
+     "맞음 아님",
+     "불일치",
+     "고른 번호는 견(실크)으로 만든 제품을 의미하지만, 설명에는 면 100%라고 되어 있어 재질이 일치하지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 130,
+   "multihop": null
+  },
+  {
+   "id": "A08",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3048275136711584,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.38928611541985636,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6109101000",
+     "보류",
+     "확인 필요",
+     "설명에 '티셔츠'라고 명시되어 있어 품명과 일치해요. 다만 재질이 면인지 확인이 필요해요."
+    ],
+    [
+     "6109901010",
+     "보류",
+     "확인 필요",
+     "설명에는 티셔츠라는 품목은 명시되어 있으나, 재질이 견(실크)인지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 119,
+   "multihop": null
+  },
+  {
+   "id": "A09",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.29254157540509484,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6203421000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 면 100% 데님 직물은 고른 번호의 면으로 만든 것 및 데님의 것(청바지를 포함한다) 조건과 일치해요."
+    ],
+    [
+     "6103420000",
+     "맞음 아님",
+     "불일치",
+     "고른 번호는 메리야스 편물이나 뜨개질 편물로 한정하는 61류의 번호인데, 설명에 원단이 편물이 아니라고 되어 있어 어긋납니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 145,
+   "multihop": null
+  },
+  {
+   "id": "A09",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.6558054343442354,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.23495540654052385,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6203421000",
+     "보류",
+     "맞음",
+     "설명에 적힌 물품이 데님의 것(청바지)에 해당하므로 조건과 일치해요."
+    ],
+    [
+     "6103420000",
+     "보류",
+     "확인 필요",
+     "청바지는 일반적으로 면으로 만든 긴 바지에 해당하지만, 고른 번호는 메리야스 편물이나 뜨개질 편물로 한정된 61류의 물품입니다. 설명에 편물 여부가 없으므로 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 139,
+   "multihop": null
+  },
+  {
+   "id": "A10",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.31634910179824755,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6115950000",
+     "맞음",
+     "맞음",
+     "설명된 물품은 면이 주성분인 편물 양말이므로 해당 조건에 부합해요."
+    ],
+    [
+     "6115960000",
+     "맞음 아님",
+     "불일치",
+     "물품 설명에 면이 80% 포함되어 있어 합성섬유로만 만든 것이 아닙니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 124,
+   "multihop": null
+  },
+  {
+   "id": "A10",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.22840479235660507,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.41051582590134966,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6115950000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 면으로 만든 양말이므로 조건과 일치해요."
+    ],
+    [
+     "6115960000",
+     "맞음 아님",
+     "불일치",
+     "설명에는 '면'으로 되어 있으나 고른 번호는 '합성섬유'를 조건으로 하고 있습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 124,
+   "multihop": null
+  },
+  {
+   "id": "A11",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.3167451292777135,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3924100000",
+     "맞음",
+     "맞음",
+     "설명에서 플라스틱 반찬통이 식탁용품 및 주방용품에 해당한다고 명시하였습니다."
+    ],
+    [
+     "3926101000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 주방용품인 반찬통이지만, 고른 번호는 사무용품이나 학용품인 필통과 지우개를 의미하므로 용도가 맞지 않아요."
+    ],
+    [
+     "3923100000",
+     "맞음 아님",
+     "확인 필요",
+     "설명된 물품은 음식을 담아 보관하는 '반찬통'이며, 이는 물품운반·포장 용기보다는 주방용품이나 식탁용품의 성격이 강합니다. 다만 3924.10-0000(식탁용품과 주방용품)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 211,
+   "multihop": null
+  },
+  {
+   "id": "A11",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.4753095833907616,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3924100000",
+     "맞음",
+     "맞음",
+     "반찬통은 주방에서 사용하는 식탁용품 및 주방용품에 해당합니다."
+    ],
+    [
+     "3923100000",
+     "맞음 아님",
+     "확인 필요",
+     "반찬통은 플라스틱으로 만든 용기이지만, 설명에 '운반·포장 용기'나 '상자·케이스·바구니'라는 용도나 형태가 명시되어 있지 않습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 194,
+   "multihop": null
+  },
+  {
+   "id": "A12",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.3708254551294441,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "7323930000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 재질이 스테인리스강이므로 해당 조건과 일치해요."
+    ],
+    [
+     "7323940000",
+     "맞음 아님",
+     "불일치",
+     "설명에는 재질이 스테인리스강이라고 되어 있으나, 고른 번호는 법랑제(enamelled)를 요구하고 있어 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 155,
+   "multihop": null
+  },
+  {
+   "id": "A12",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.22907460725023496,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.27979991752984956,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "7323930000",
+     "보류",
+     "확인 필요",
+     "냄비는 철강으로 만든 주방용품에 해당하며, 재질이 스테인리스강인지 확인이 필요해요."
+    ],
+    [
+     "7323940000",
+     "보류",
+     "확인 필요",
+     "설명에는 냄비라고만 되어 있어 재질이 철강인지 또는 법랑제인지 확인할 수 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 188,
+   "multihop": null
+  },
+  {
+   "id": "A13",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2583495611830366,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9603210000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 칫솔이 맞아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 158,
+   "multihop": null
+  },
+  {
+   "id": "A13",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24539545901605117,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.23796537891099168,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9603210000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 칫솔은 치아 세정용이므로 해당 조건과 일치해요."
+    ],
+    [
+     "9018111000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 치아 세정용 칫솔이지만, 고른 번호는 심전계와 같은 전기식 진단용 기기를 의미해요. 용도가 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 224,
+   "multihop": null
+  },
+  {
+   "id": "A14",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.14285714285714285,
+     "answer_relevancy": 0.2949785867230568,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6302600000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 면 100% 테리 타월지라는 사실이 고른 번호의 면으로 만든 토일렛린넨 및 테리직물 조건과 일치해요."
+    ],
+    [
+     "6302910000",
+     "맞음 아님",
+     "확인 필요",
+     "수건은 토일렛린넨에 해당하며, 면으로 만든 것이 맞아요. 다만 6302.60-0000(면으로 만든 토일렛린넨(toilet linen)과 주방린넨(kitchen linen)[테리타월지(terry towelling fabric)나 그 밖에 이와 유사한 테리(terry)직물의 것으로 한정한다])도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 173,
+   "multihop": null
+  },
+  {
+   "id": "A14",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.21657662474833508,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.42857142857142855,
+     "answer_relevancy": 0.41410903987299436,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6302600000",
+     "보류",
+     "확인 필요",
+     "수건은 일반적으로 토일렛린넨의 용도로 사용되며, 테리직물로 만들어진 제품이므로 해당 조건에 부합해요. 다만 설명에 재질이 면이라는 점이 명시되지 않아 확인이 필요해요."
+    ],
+    [
+     "6302910000",
+     "보류",
+     "확인 필요",
+     "수건은 토일렛린넨의 한 종류에 해당하며, 설명에 재질이 명시되지 않았으나 면으로 만든 것이 맞는지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 175,
+   "multihop": null
+  },
+  {
+   "id": "A15",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.2554286948952311,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6601910000",
+     "맞음",
+     "맞음",
+     "설명에 대가 접히는 형태라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "6601992000",
+     "맞음 아님",
+     "불일치",
+     "설명에는 비 가림용 우산이라고 되어 있으나, 고른 번호의 조건은 양산입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 220,
+   "multihop": null
+  },
+  {
+   "id": "A15",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.21130603030796305,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.7142857142857143,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6601910000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 접이식 우산은 대가 절첩식인 것의 조건과 일치해요."
+    ],
+    [
+     "6601992000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에는 '접이식 우산'이라고 되어 있으나, 고른 번호의 조건은 '양산'입니다. 우산과 양산은 용도가 다르므로 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 221,
+   "multihop": null
+  },
+  {
+   "id": "A16",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.18878578209508987,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516602000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 전기밥솥이 보온 기능을 포함한다는 조건과 정확히 일치해요."
+    ],
+    [
+     "8516609000",
+     "맞음 아님",
+     "확인 필요",
+     "전기밥솥은 밥을 짓는 조리 기능을 가진 쿠커(cooker)의 일종으로, 해당 호의 '기타'에 해당합니다. 다만 8516.60-2000(전기밥솥(보온기능을 가진 것을 포함한다)), 8516.79-1000(전기보온밥통)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 210,
+   "multihop": null
+  },
+  {
+   "id": "A16",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.23277416754336433,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516602000",
+     "맞음",
+     "맞음",
+     "설명에 기재된 물품이 고른 번호의 품명과 정확히 일치해요."
+    ],
+    [
+     "8516609000",
+     "맞음 아님",
+     "확인 필요",
+     "전기밥솥은 오븐이나 쿠커와 유사한 조리 기구의 범주에 포함되며, 특정되지 않은 기타 조리 기구로 볼 수 있어요. 다만 8516.60-2000(전기밥솥(보온기능을 가진 것을 포함한다)), 8516.79-1000(전기보온밥통)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 204,
+   "multihop": null
+  },
+  {
+   "id": "A17",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.30534694536555596,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516310000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 헤어드라이어이며, 이는 고른 번호의 품명과 일치해요."
+    ],
+    [
+     "8516320000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 대로 전기를 사용하여 열을 발생시키는 이용기기에 해당해요. 다만 8516.31-0000(헤어드라이어)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 238,
+   "multihop": null
+  },
+  {
+   "id": "A17",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.28257236220953635,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.17448368247905088,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516310000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 고른 번호의 품명인 헤어드라이어와 일치해요."
+    ],
+    [
+     "8516320000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 헤어드라이어는 전기가열식 이용기기에 해당하며, 그 밖의 이용기기 조건에도 부합해요. 다만 8516.31-0000(헤어드라이어)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 218,
+   "multihop": null
+  },
+  {
+   "id": "A18",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.2737459222307013,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516500000",
+     "맞음",
+     "맞음",
+     "전자레인지는 마이크로파를 이용하여 음식을 가열하는 기기이므로 해당 조건에 부합해요."
+    ],
+    [
+     "8516601000",
+     "맞음 아님",
+     "확인 필요",
+     "전자레인지는 전기오븐의 한 종류로 볼 수 있으나, 더 구체적인 호가 존재합니다. 다만 8516.50-0000(마이크로웨이브 오븐(microwave oven))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 193,
+   "multihop": null
+  },
+  {
+   "id": "A18",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3805735617247488,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.14285714285714285,
+     "answer_relevancy": 0.14118255985011113,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516500000",
+     "맞음",
+     "맞음",
+     "전자레인지는 관용적으로 마이크로웨이브 오븐을 의미하므로 조건에 부합해요."
+    ],
+    [
+     "8516601000",
+     "맞음 아님",
+     "확인 필요",
+     "전자레인지는 조리용 기기인 오븐의 한 종류에 해당하며, 전기식으로 작동하는 오븐이므로 해당 조건에 부합해요. 다만 8516.50-0000(마이크로웨이브 오븐(microwave oven))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 223,
+   "multihop": null
+  },
+  {
+   "id": "A19",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.2582102494188198,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8471300000",
+     "맞음",
+     "맞음",
+     "물품 설명과 사용자 답변에서 무게가 1.4kg으로 확인되어 10킬로그램 이하라는 조건을 만족해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 177,
+   "multihop": null
+  },
+  {
+   "id": "A19",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.27691346613513357,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.17166616807349663,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8471300000",
+     "맞음",
+     "맞음",
+     "노트북 컴퓨터는 일반적으로 중량이 10kg 이하이며 중앙처리장치, 키보드, 디스플레이를 모두 갖춘 휴대용 자동자료처리기계에 해당해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 188,
+   "multihop": null
+  },
+  {
+   "id": "A20",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.2605268004866406,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8471601030",
+     "맞음",
+     "맞음",
+     "설명에 제시된 물품이 마우스이므로 해당 조건과 일치해요."
+    ],
+    [
+     "8471601020",
+     "맞음 아님",
+     "불일치",
+     "고른 번호는 '키 입력장치'를 의미하지만, 설명된 물품은 '좌표를 입력하는 마우스'이므로 성격이 다릅니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 187,
+   "multihop": null
+  },
+  {
+   "id": "A20",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.875,
+     "answer_relevancy": 0.21252981956429476,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.2,
+     "answer_relevancy": 0.3388313422912616,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8471601030",
+     "맞음",
+     "맞음",
+     "설명에 제시된 물품이 입력장치 중 마우스에 해당함을 확인했어요."
+    ],
+    [
+     "8471601020",
+     "맞음 아님",
+     "불일치",
+     "마우스는 컴퓨터의 입력장치에 해당하지만, 품명 단계의 '키 입력장치'는 키보드 등을 의미하므로 마우스와는 성격이 다릅니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 214,
+   "multihop": null
+  },
+  {
+   "id": "A21",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.2858830217014894,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8523511000",
+     "맞음",
+     "맞음",
+     "설명에서 데이터가 기록되지 않은 빈 상태라고 했으므로 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 132,
+   "multihop": null
+  },
+  {
+   "id": "A21",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.8778004325417452,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.3351111002100402,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8523511000",
+     "맞음",
+     "맞음",
+     "USB 메모리는 반도체 매체인 솔리드 스테이트 비휘발성 기억장치에 해당하며, 일반적으로 기록이 안 된 상태로 유통됩니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 138,
+   "multihop": null
+  },
+  {
+   "id": "A22",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.24001509961528958,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3304101000",
+     "맞음",
+     "맞음",
+     "설명에 입술 화장용 제품이라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "3304109000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 입술 화장용 제품이라고 명시되어 있어 조건과 일치해요. 다만 3304.10-1000(립스틱)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 148,
+   "multihop": null
+  },
+  {
+   "id": "A22",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.2266890262811341,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.23952245115335377,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3304101000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 입술 화장용 제품이라는 사실이 고른 번호의 품명 조건과 일치해요."
+    ],
+    [
+     "3304109000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 대로 입술 화장용 제품이 맞아요. 다만 3304.10-1000(립스틱)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 119,
+   "multihop": null
+  },
+  {
+   "id": "A23",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.3001510397200405,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3305100000",
+     "맞음",
+     "맞음",
+     "설명에 두발용 샴푸라고 명시되어 있어 품명 조건과 일치해요."
+    ],
+    [
+     "3307101000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 두발용 샴푸이나, 고른 번호는 면도 후 사용하는 애프터 셰이빙로션에 해당하여 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 111,
+   "multihop": null
+  },
+  {
+   "id": "A23",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.21753727245841717,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2980059030548778,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3305100000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 머리카락 세정용 샴푸이므로 고른 번호의 조건과 일치해요."
+    ],
+    [
+     "3307101000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 머리카락 세정용 샴푸이지만, 고른 번호는 면도 후 사용하는 애프터 셰이빙로션에 해당하여 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 94,
+   "multihop": null
+  },
+  {
+   "id": "A24",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.18390301725543648,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3303001000",
+     "맞음",
+     "맞음",
+     "설명된 물품이 향수라는 조건과 일치해요."
+    ],
+    [
+     "3303002000",
+     "맞음 아님",
+     "불일치",
+     "설명에서 화장수가 아니라고 명시하였으므로 화장수 분류에 해당하지 않습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 77,
+   "multihop": null
+  },
+  {
+   "id": "A24",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.49824967148701976,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.20511677779378,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3303001000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 향수이므로 고른 번호의 품명과 일치해요."
+    ],
+    [
+     "3303002000",
+     "맞음 아님",
+     "불일치",
+     "설명에 적힌 물품은 향수이나, 고른 번호의 조건은 화장수입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 70,
+   "multihop": null
+  },
+  {
+   "id": "A25",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.23018192470755905,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3306100000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 치약이 맞습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 119,
+   "multihop": null
+  },
+  {
+   "id": "A25",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.27975838569033323,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.19145446739883798,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3306100000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 치약이므로 해당 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 117,
+   "multihop": null
+  },
+  {
+   "id": "A26",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.3984395557230833,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9404210000",
+     "맞음",
+     "맞음",
+     "폴리우레탄 발포체는 플라스틱의 일종으로 분류되어 조건에 부합해요."
+    ],
+    [
+     "9404290000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 폴리우레탄 발포체(메모리폼)를 채운 매트리스라고 되어 있어 '그 밖의 재료로 만든 것'에 해당해요. 다만 9404.21-0000(셀룰러 고무나 플라스틱으로 만든 것(피복하였는지에 상관없다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 125,
+   "multihop": null
+  },
+  {
+   "id": "A26",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.18953169654819976,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.42498034797590306,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9404210000",
+     "보류",
+     "확인 필요",
+     "설명에는 매트리스 본체라고만 되어 있고, 재질이 셀룰러 고무나 플라스틱인지 확인할 수 없습니다."
+    ],
+    [
+     "9404290000",
+     "보류",
+     "확인 필요",
+     "설명에 매트리스 본체라고 되어 있어 매트리스 품명에 해당해요. 다만 구체적으로 어떤 재료로 만들어졌는지에 대한 정보가 없어서 '그 밖의 재료'에 해당하는지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 123,
+   "multihop": null
+  },
+  {
+   "id": "A27",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.27534108148786224,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9404400000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 이불이므로 해당 품명에 포함됩니다."
+    ],
+    [
+     "6302101000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 겉감이 면이라고 되어 있어 재질 조건은 맞아요. 하지만 이 번호는 메리야스 편물이나 뜨개질 편물로 한정하고 있어요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 120,
+   "multihop": null
+  },
+  {
+   "id": "A27",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2162791773695215,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.19438529866702817,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9404400000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 품명에 명시된 이불에 해당해요."
+    ],
+    [
+     "6302101000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에는 이불이라고만 되어 있고, 이것이 메리야스 편물이나 뜨개질 편물인지, 혹은 면으로 만들어졌는지 확인할 수 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 95,
+   "multihop": null
+  },
+  {
+   "id": "A28",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.1596192262117774,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8422110000",
+     "맞음",
+     "맞음",
+     "설명에서 가정용이라고 명시하였으므로 조건과 일치해요."
+    ],
+    [
+     "8422190000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 식기세척기는 접시세척기에 해당하며, 다른 세부 분류에 해당하지 않으므로 기타로 분류할 수 있습니다. 다만 8422.11-0000(가정형)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 117,
+   "multihop": null
+  },
+  {
+   "id": "A28",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.26291197314045917,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.231794749333872,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8422110000",
+     "보류",
+     "확인 필요",
+     "설명에 적힌 식기세척기는 고른 번호의 접시세척기에 해당합니다. 다만, 가정용인지 확인이 필요합니다."
+    ],
+    [
+     "8422190000",
+     "보류",
+     "확인 필요",
+     "설명에 기재된 물품이 호의 품명에 명시된 접시세척기와 일치해요. 다만 8422.11-0000(가정형)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 103,
+   "multihop": null
+  },
+  {
+   "id": "A29",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.20375581655205047,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8450110000",
+     "맞음",
+     "맞음",
+     "세탁 능력이 10kg 이하인 가정용 완전자동 세탁기 조건에 부합해요."
+    ],
+    [
+     "8450200000",
+     "맞음 아님",
+     "불일치",
+     "설명에 적힌 세탁 능력은 9kg으로, 고른 번호의 조건인 10kg 초과에 해당하지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 139,
+   "multihop": null
+  },
+  {
+   "id": "A29",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.19993988796565673,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.23215853767964414,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8450110000",
+     "보류",
+     "확인 필요",
+     "설명에는 세탁기라고만 되어 있어 완전자동 방식인지 확인이 필요해요."
+    ],
+    [
+     "8450200000",
+     "보류",
+     "확인 필요",
+     "설명에는 세탁기의 세탁 능력이 10킬로그램을 초과한다는 내용이 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 108,
+   "multihop": null
+  },
+  {
+   "id": "A30",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.27544215278129286,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8467210000",
+     "맞음",
+     "맞음",
+     "설명에 내장 전기 모터가 있다고 되어 있어 전동기를 갖춘 공구 조건에 부합해요."
+    ],
+    [
+     "8467290000",
+     "맞음 아님",
+     "확인 필요",
+     "전동기를 갖춘 공구라는 조건과 설명의 내장 전기 모터라는 사실이 일치해요. 다만 8467.21-0000(각종 드릴)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 162,
+   "multihop": null
+  },
+  {
+   "id": "A30",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8888888888888888,
+     "answer_relevancy": 0.2736051616697144,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3021832676701433,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8467210000",
+     "맞음",
+     "맞음",
+     "설명에 전동 드릴이라고 명시되어 있어 전동기를 갖춘 각종 드릴의 조건과 일치해요."
+    ],
+    [
+     "8467290000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 전동기식이라고 명시되어 있어 조건과 일치해요. 다만 8467.21-0000(각종 드릴)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 170,
+   "multihop": null
+  },
+  {
+   "id": "B01",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.23254464120102628,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2204222000",
+     "맞음",
+     "맞음",
+     "5L 용기는 2리터 초과 10리터 이하의 조건에 부합해요."
+    ],
+    [
+     "2204212000",
+     "맞음 아님",
+     "불일치",
+     "설명에 적힌 용기 용량은 5L인데, 고른 번호는 2리터 이하의 용기에 넣은 것을 의미해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 72,
+   "multihop": null
+  },
+  {
+   "id": "B01",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.12581680844290802,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.39926876016596013,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2204222000",
+     "보류",
+     "확인 필요",
+     "설명에 '큰 통'이라고만 되어 있어 용기의 용량이 2리터 초과 10리터 이하인지 확인이 필요해요."
+    ],
+    [
+     "2204212000",
+     "보류",
+     "확인 필요",
+     "설명에는 '큰 통'이라고 되어 있어 용기의 크기가 2리터 이하인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 92,
+   "multihop": null
+  },
+  {
+   "id": "B02",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.25938048168693134,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2009120000",
+     "맞음",
+     "맞음",
+     "설명에 냉동하지 않은 상태이며 브릭스 값이 11이라고 명시되어 있어 조건에 부합해요."
+    ],
+    [
+     "2009110000",
+     "맞음 아님",
+     "불일치",
+     "설명에는 냉동하지 않은 상태라고 되어 있으나, 고른 번호는 냉동한 것을 의미합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 106,
+   "multihop": null
+  },
+  {
+   "id": "B02",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.15643146642101224,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.625,
+     "answer_relevancy": 0.4945111976038601,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2009120000",
+     "보류",
+     "확인 필요",
+     "설명에 오렌지주스라고 명시되어 있어 품명과 일치해요. 다만 브릭스(Brix) 값이 20 이하인지 확인이 필요해요."
+    ],
+    [
+     "2009110000",
+     "보류",
+     "확인 필요",
+     "설명에는 오렌지주스라고만 되어 있고 냉동 여부에 대한 언급이 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 85,
+   "multihop": null
+  },
+  {
+   "id": "B03",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.27401173674750895,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2005991000",
+     "맞음",
+     "맞음",
+     "설명에서 김치가 냉동되지 않은 상태라고 명시하여 조건과 일치해요."
+    ],
+    [
+     "2106101000",
+     "맞음 아님",
+     "불일치",
+     "설명된 김치는 배추를 주재료로 한 발효 식품이며, 고른 번호의 조건인 단백질 농축물이나 두부와는 성격이 다릅니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 95,
+   "multihop": null
+  },
+  {
+   "id": "B03",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.30526825752263825,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.2514743603067323,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2005991000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 김치이며, 이는 해당 번호의 품명에 명시된 김치와 일치해요."
+    ],
+    [
+     "2106101000",
+     "맞음 아님",
+     "불일치",
+     "설명에 기재된 물품은 김치이며, 고른 번호의 조건은 두부입니다. 김치는 두부가 아니므로 조건이 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 134,
+   "multihop": null
+  },
+  {
+   "id": "B04",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.16145648799313345,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1806321000",
+     "맞음",
+     "맞음",
+     "판 모양은 블록 모양이나 슬래브 모양에 해당하며, 속을 채우지 않았다는 설명과 일치해요."
+    ],
+    [
+     "1806901000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 판 모양 초콜릿은 초콜릿과 초콜릿 과자에 해당해요. 다만 1806.32-1000(초콜릿과 초콜릿 과자)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 122,
+   "multihop": null
+  },
+  {
+   "id": "B04",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2133591457095407,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8888888888888888,
+     "answer_relevancy": 0.2810461035802232,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "1806321000",
+     "보류",
+     "맞음",
+     "설명에 적힌 초콜릿은 해당 호의 품명에 포함되는 물품이에요."
+    ],
+    [
+     "1806901000",
+     "보류",
+     "맞음",
+     "설명에 적힌 초콜릿은 해당 호의 품명에 포함되는 물품이에요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 125,
+   "multihop": null
+  },
+  {
+   "id": "B05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.31064338558736143,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6403991000",
+     "맞음",
+     "확인 필요",
+     "갑피가 가죽으로 만들어졌으므로 해당 조건에 부합해요. 다만 6403.59-1000(드레스화)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 169,
+   "multihop": null
+  },
+  {
+   "id": "B05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.3106079778177194,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.31075334489124357,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6403991000",
+     "보류",
+     "확인 필요",
+     "설명에 구두의 바깥 바닥이나 갑피의 재질(가죽 등)에 대한 정보가 없습니다. 재질을 확인해야 합니다."
+    ],
+    [
+     "6402120000",
+     "보류",
+     "불일치",
+     "설명된 물품은 일반적인 남성 구두이나, 고른 번호는 스키부츠나 스노보드부츠를 위한 번호입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 180,
+   "multihop": null
+  },
+  {
+   "id": "B06",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.2624761005420948,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [
+    [
+     "7323930000",
+     "맞음 아님",
+     "맞음",
+     "물품 설명에 스테인리스강으로 제작되었다고 명시되어 있어 재질 조건이 일치해요."
+    ],
+    [
+     "7418101000",
+     "맞음 아님",
+     "확인 필요",
+     "이 번호와 어긋나 보이지만 원문으로 확인하지는 못했어요. 설명에 따르면 이 물품은 구리가 아닌 스테인리스강으로 만들어졌으므로 재질 조건이 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 182,
+   "multihop": null
+  },
+  {
+   "id": "B06",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.5401501315026044,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.42857142857142855,
+     "answer_relevancy": 0.2561191107173388,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9617001000",
+     "보류",
+     "맞음",
+     "보온 텀블러는 일반적으로 진공 층을 이용해 온도를 유지하는 진공 플라스크의 일종이에요. 설명에 '보온'이라는 기능이 명시되어 있어 해당 조건과 부합해요."
+    ],
+    [
+     "7418101000",
+     "보류",
+     "불일치",
+     "설명에 제시된 물품은 음료를 보관하는 용기이나, 고른 번호의 조건은 세정용구 또는 폴리싱용 패드와 관련된 물품을 의미합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 240,
+   "multihop": null
+  },
+  {
+   "id": "B07",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.293056219224384,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3304999000",
+     "맞음",
+     "확인 필요",
+     "설명에 적힌 선스크린 제품이 해당 호의 포함 범위에 정확히 들어맞아요. 다만 3304.99-1000(기초화장용 제품류)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "3304991000",
+     "맞음 아님",
+     "맞음",
+     "설명에 적힌 선스크린이 해당 호의 포함 범위에 명시되어 있으며, 의약품이 아니라는 사실과도 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 188,
+   "multihop": null
+  },
+  {
+   "id": "B07",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24266025485384002,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.19857929251259,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3304999000",
+     "맞음",
+     "확인 필요",
+     "설명에 기초화장용 제품이라고 명시되어 있으며, 해당 호의 품명에 선스크린 제품류가 포함된다는 내용과 일치해요. 다만 3304.99-1000(기초화장용 제품류)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "3304991000",
+     "맞음 아님",
+     "맞음",
+     "설명에 기초화장용 제품이라고 명시되어 있으며, 선크림은 해당 호의 포함 범위인 선스크린 제품에 해당해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 163,
+   "multihop": null
+  },
+  {
+   "id": "B08",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.08238277798109492,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.3333333333333333,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 5,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8518309000",
+     "맞음",
+     "맞음",
+     "설명에서 이어폰이라고 명시하였으므로 해당 조건에 부합해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 186,
+   "multihop": null
+  },
+  {
+   "id": "B08",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.23490209679483923,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.17613938325420264,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8518309000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 이어폰이므로 해당 호의 품명 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 174,
+   "multihop": null
+  },
+  {
+   "id": "B09",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.23470790419255003,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8508111000",
+     "맞음",
+     "맞음",
+     "설명에 로봇형 진공청소기라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "8508119000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 제시된 로봇청소기는 전동기를 갖춘 진공청소기이며, 소비전력(60W)과 먼지통 용량(0.4L)이 해당 호의 조건(1,500와트 이하, 20리터 이하)을 모두 만족해요. 다만 8508.11-1000(로봇형)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 258,
+   "multihop": null
+  },
+  {
+   "id": "B09",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.6276973510201728,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.3005577912009051,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8508111000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 로봇형 진공청소기에 해당하므로 조건과 일치해요."
+    ],
+    [
+     "8508119000",
+     "맞음 아님",
+     "확인 필요",
+     "로봇청소기는 전동기를 갖춘 진공청소기에 해당하며, 일반적으로 설명된 출력 및 저장조 용량 조건을 만족하는 것으로 보입니다. 다만 8508.11-1000(로봇형), 8508.19-2000(로봇형)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 209,
+   "multihop": null
+  },
+  {
+   "id": "B10",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24150241361829883,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8418101030",
+     "맞음",
+     "확인 필요",
+     "설명에 냉장실과 냉동실 문이 따로인 일체형이며 가정용이고, 용량이 600L로 400리터를 초과하므로 조건에 부합해요. 다만 8418.21-3000(용량이 400리터 이상인 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8418101020",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 이 물품은 600L 용량의 일체형 냉장냉동고입니다. 고른 번호의 조건인 400리터 이하를 초과하는 용량과 일치하지 않습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 281,
+   "multihop": null
+  },
+  {
+   "id": "B10",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.7777777777777778,
+     "answer_relevancy": 0.4908441086854367,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.2676892061595245,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8418101030",
+     "보류",
+     "확인 필요",
+     "설명에는 냉장고라고만 되어 있고 용량에 대한 정보가 없습니다."
+    ],
+    [
+     "8418101020",
+     "보류",
+     "확인 필요",
+     "설명에는 냉장고라고만 되어 있고 용량에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 118,
+   "multihop": null
+  },
+  {
+   "id": "B11",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.15738380123468726,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9403609090",
+     "맞음",
+     "확인 필요",
+     "설명에 따르면 이 물품은 원목으로 만든 식탁이며, 이는 '그 밖의 목제가구'에 해당합니다. 다만 9403.40-1000(식탁)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "4420110000",
+     "맞음 아님",
+     "불일치",
+     "소나무는 열대산 목재가 아니며, 해당 번호는 제94류에 해당하지 않는 목제 가구 중 장식품을 분류하는 곳입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 145,
+   "multihop": null
+  },
+  {
+   "id": "B11",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2484048985997972,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.2963636210954034,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9403609090",
+     "맞음",
+     "확인 필요",
+     "설명에 주방용 식탁이라고 명시되어 있으므로, '그 밖의 목제가구'보다 더 구체적인 '주방용 목제가구'로 분류하는 것이 적절해요. 다만 9403.40-1000(식탁)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "4420110000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 주방용 식탁으로, 제94류에 해당하는 가구입니다. 고른 번호는 제94류에 해당하지 않는 가구를 대상으로 하므로 조건과 어긋납니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 182,
+   "multihop": null
+  },
+  {
+   "id": "B12",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9401619000",
+     "맞음",
+     "확인 필요",
+     "설명에 프레임이 나무라고 명시되어 있어 조건과 일치해요. 다만 9401.61-1000(가죽으로 덮어씌운 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9401611000",
+     "맞음 아님",
+     "맞음",
+     "설명에서 프레임이 나무라고 명시되어 있어 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 205,
+   "multihop": null
+  },
+  {
+   "id": "B12",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.23650260597502193,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.24395764205655177,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9401619000",
+     "보류",
+     "확인 필요",
+     "설명에는 의자의 프레임이 나무인지, 속이나 커버를 댔는지에 대한 정보가 없습니다."
+    ],
+    [
+     "9401611000",
+     "보류",
+     "확인 필요",
+     "설명에는 의자의 프레임 재질이나 가죽 덮개 여부에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 182,
+   "multihop": null
+  },
+  {
+   "id": "B13",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.3700520258399254,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9403301000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 사무용 책상과 품명의 사무실용 목제가구 및 책상 조건이 일치해요."
+    ],
+    [
+     "9403609090",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 물품은 사무용 책상이며, 고른 번호는 그 밖의 목제가구에 해당하여 어긋나지 않아요. 다만 9403.30-1000(책상)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 144,
+   "multihop": null
+  },
+  {
+   "id": "B13",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.3184452735018625,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.33211248737754095,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9403301000",
+     "보류",
+     "확인 필요",
+     "설명에 책상이라고 명시되어 있어 품명과 일치해요. 다만 재질이 목제인지 확인이 필요해요."
+    ],
+    [
+     "9403609090",
+     "보류",
+     "확인 필요",
+     "설명에 책상이라고 되어 있으나, 이 번호는 사무실용이 아닌 '그 밖의 목제가구'를 분류하는 곳입니다. 다만 9403.30-1000(책상)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 186,
+   "multihop": null
+  },
+  {
+   "id": "B14",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.38336521766913734,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "4202922000",
+     "맞음",
+     "확인 필요",
+     "폴리에스테르 직물은 방직용 섬유재료에 해당하므로 조건과 일치해요. 다만 4202.22-2000(방직용 섬유재료로 만든 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "4202921090",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 겉감이 폴리에스테르 직물(방직용 섬유재료)이므로 플라스틱 시트가 아닌 방직용 섬유재료로 만든 것에 해당합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 188,
+   "multihop": null
+  },
+  {
+   "id": "B14",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2977730275204201,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.3741100146178311,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "4202922000",
+     "보류",
+     "확인 필요",
+     "백팩은 배낭의 한 종류이므로 해당 조건에 부합해요. 다만 4202.22-2000(방직용 섬유재료로 만든 것), 4202.32-2000(방직용 섬유재료로 만든 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "4202921090",
+     "보류",
+     "확인 필요",
+     "백팩은 배낭의 한 종류이므로 해당 조건에 부합해요. 다만 4202.22-1010(폴리염화비닐로 만든 것), 4202.22-1020(폴리우레탄으로 만든 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 199,
+   "multihop": null
+  },
+  {
+   "id": "B15",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.2974795819936944,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6912001090",
+     "맞음",
+     "확인 필요",
+     "도자기 재질의 식탁용품이므로 해당 조건에 부합해요."
+    ],
+    [
+     "6911109000",
+     "맞음 아님",
+     "불일치",
+     "설명에 도자기라고 되어 있으나, 고른 번호는 자기제(porcelain)를 의미합니다. 도기와 자기는 구분되는 재질입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 133,
+   "multihop": null
+  },
+  {
+   "id": "B15",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.25304030999144345,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.30033746957701174,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6912001090",
+     "보류",
+     "확인 필요",
+     "도자기 재질의 머그컵은 도자제 식탁용품에 해당해요."
+    ],
+    [
+     "6911109000",
+     "보류",
+     "맞음",
+     "도자기는 자기제에 해당하며, 머그컵은 식탁용품과 주방용품에 포함됩니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 154,
+   "multihop": null
+  },
+  {
+   "id": "C01",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.17031492267579984,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8708290000",
+     "맞음",
+     "맞음",
+     "자동차의 트렁크 바닥에 부착하는 매트는 차체의 부분품이나 부속품으로 볼 수 있어요."
+    ],
+    [
+     "5903100000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에는 수지 시트 보강이라고 되어 있으나, 고른 번호의 조건인 폴리(염화비닐)인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 210,
+   "multihop": true
+  },
+  {
+   "id": "C01",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.6003886724234222,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.2,
+     "answer_relevancy": 0.3923260874933769,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8708290000",
+     "보류",
+     "확인 필요",
+     "자동차의 트렁크 바닥에 부착하는 매트는 차체의 부속품으로 볼 수 있습니다. 다만 4008.21-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "5705000000",
+     "보류",
+     "확인 필요",
+     "자동차 트렁크 바닥에 붙이는 매트는 방직용 섬유로 만든 바닥깔개에 해당해요. 다만 8708.99-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 271,
+   "multihop": true
+  },
+  {
+   "id": "C02",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9401719000",
+     "맞음",
+     "확인 필요",
+     "설명에 철제 프레임이 있다고 되어 있어 금속 프레임 조건에 부합해요. 아기 좌석이 포함되어 있어 의자의 속이나 커버를 댄 것에 해당해요. 다만 9503.00-3800(그 밖의 완구와 모형(모터가 결합되어 있는 것으로 한정한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9503001800",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 바퀴가 달린 완구가 아니라 아기가 앉는 그네 의자이므로 이 조건과 맞지 않아요."
+    ]
+   ],
+   "walked": [
+    "reclassification"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 233,
+   "multihop": true
+  },
+  {
+   "id": "C02",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.2810667869055454,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2764929912052629,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9401719000",
+     "보류",
+     "확인 필요",
+     "설명에 의자의 프레임이 금속이라는 사실이 명시되어 있지 않아 확인이 필요해요."
+    ],
+    [
+     "9503001800",
+     "보류",
+     "불일치",
+     "설명에 제시된 물품은 '탈 수 있도록 설계 제작된 바퀴가 달린 완구'가 아니라 아기가 앉는 '그네 의자'입니다. 따라서 해당 호의 조건과 맞지 않습니다."
+    ]
+   ],
+   "walked": [
+    "reclassification"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 290,
+   "multihop": true
+  },
+  {
+   "id": "C03",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.19362419082895924,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516800000",
+     "맞음",
+     "확인 필요",
+     "자동차 시트 내부에 장착되어 전기로 열을 내는 발열체는 전열용 저항체의 특성에 부합해요. 다만 8708.99-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8545110000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 자동차 시트용 열선이며, 고른 번호의 조건인 '노(爐)용 전극'과는 용도가 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "reclassification"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 385,
+   "multihop": true
+  },
+  {
+   "id": "C03",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3040372997444158,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.2857142857142857,
+     "answer_relevancy": 0.2292259452923261,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8516800000",
+     "맞음",
+     "확인 필요",
+     "열선은 전기를 가열하여 열을 내는 전열용 저항체의 성격에 부합해요. 다만 8708.99-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8544111000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에는 '열선'이라고만 되어 있어 이것이 구리로 만든 절연도료 피복전선인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [
+    "reclassification"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 281,
+   "multihop": true
+  },
+  {
+   "id": "C04",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.16666666666666666,
+     "answer_relevancy": 0.3021841373034164,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8518309000",
+     "맞음",
+     "맞음",
+     "설명에 귀에 꽂는 이어폰이라고 명시되어 있어 해당 호의 품명 조건과 일치해요."
+    ]
+   ],
+   "walked": [
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 190,
+   "multihop": true
+  },
+  {
+   "id": "C04",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24960471866077713,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.7142857142857143,
+     "answer_relevancy": 0.31310939865005305,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8518309000",
+     "맞음",
+     "맞음",
+     "설명에 제시된 물품이 이어폰에 해당하므로 해당 호의 품명 조건과 일치해요."
+    ]
+   ],
+   "walked": [
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 178,
+   "multihop": true
+  },
+  {
+   "id": "C05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.35130848570380985,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": false,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6307909000",
+     "맞음",
+     "확인 필요",
+     "설명에 따르면 방직용 섬유 원단을 봉제한 제품이므로 6307호의 '그 밖의 제품'에 해당할 수 있어요. 다만 4202.12-2000(방직용 섬유재료로 만든 것), 4202.22-2000(방직용 섬유재료로 만든 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9403100000",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 이 물품은 방직용 섬유 원단으로 만들어진 것이며, 고른 번호의 조건인 '금속으로 만든' 것과 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 257,
+   "multihop": true
+  },
+  {
+   "id": "C05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.7142857142857143,
+     "answer_relevancy": 0.5713058865093407,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.362905324977248,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9403100000",
+     "보류",
+     "확인 필요",
+     "설명에는 수납상자라고 되어 있으나, 재질이 금속이라는 사실이 확인되지 않아요. 또한 사무실용 가구라는 용도도 명확하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 172,
+   "multihop": true
+  },
+  {
+   "id": "C06",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.2,
+     "answer_relevancy": 0.319724327191939,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2309901099",
+     "맞음",
+     "확인 필요",
+     "사용자가 설명한 성분 혼합물은 「사료관리법」에 따른 배합사료에 해당하며, 특정 용도가 지정되지 않은 기타 품목으로 볼 수 있어요. 다만 2309.90-1020(양계용)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2308001000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 여러 곡물 알갱이의 혼합물이며, 고른 번호의 조건인 '도토리'와 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 229,
+   "multihop": true
+  },
+  {
+   "id": "C06",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.7234126935866491,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.3716125084981921,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2309901099",
+     "보류",
+     "확인 필요",
+     "설명에서 물품의 용도가 동물 사료용임을 확인하였습니다. 다만, 이 번호는 「사료관리법」에 따른 배합사료를 분류하는 곳입니다. 다만 2309.90-9090(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2308001000",
+     "보류",
+     "확인 필요",
+     "설명에서 물품이 '도토리'라는 사실을 확인할 수 없습니다. 사료용이라는 용도는 일치하지만, 구체적인 식물 종류가 도토리인지 확인이 필요합니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": false,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 182,
+   "multihop": false
+  },
+  {
+   "id": "C07",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.2671938850398171,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003493",
+     "맞음",
+     "불일치",
+     "설명에서 사람 모양이라고 했으므로 '사람을 모방하지 않은 완구'라는 조건과 어긋납니다."
+    ],
+    [
+     "9503002190",
+     "맞음 아님",
+     "맞음",
+     "물품 설명에서 사람 모양의 로봇 캐릭터라고 했으므로 사람모형의 인형에 해당해요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 195,
+   "multihop": true
+  },
+  {
+   "id": "C07",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.11982647887801036,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3245903381524024,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9503003493",
+     "보류",
+     "불일치",
+     "설명에 있는 피규어는 사람을 모방한 완구에 해당할 가능성이 높으며, 고른 번호는 사람을 모방하지 않은 완구의 조건에 해당하여 어긋납니다."
+    ],
+    [
+     "9503002190",
+     "보류",
+     "맞음",
+     "영화 캐릭터를 형상화한 피규어는 사람모형의 인형에 해당하며, 특정 재질(섬유, 고무, 플라스틱 등)에 대한 설명이 없으므로 기타로 분류할 수 있어요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 129,
+   "multihop": true
+  },
+  {
+   "id": "C08",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.17178380298195794,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2008979000",
+     "맞음",
+     "확인 필요",
+     "과일 조각이 포함된 혼합물이라는 설명이 해당 호의 조건과 일치해요. 다만 2008.97-1090(기타), 2008.97-2000(과실 샐러드)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2009110000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에는 과일주스가 포함되어 있다고만 되어 있고, 오렌지주스인지 혹은 냉동 상태인지 확인할 수 없습니다."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 198,
+   "multihop": true
+  },
+  {
+   "id": "C08",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.4351343727178149,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.26925600703600316,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2008979000",
+     "맞음",
+     "확인 필요",
+     "과일 칵테일은 과실을 조제하거나 보존처리한 혼합물에 해당하며, 별도의 분류가 없는 기타 품목으로 볼 수 있어요. 다만 2008.97-1090(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2007100000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 제시된 물품이 영유아·어린이용으로 곱게 균질화된 조제품인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 178,
+   "multihop": true
+  },
+  {
+   "id": "C09",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.16873140044769022,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9019102000",
+     "맞음",
+     "맞음",
+     "진동을 몸에 전달하여 운동을 돕는 기구는 마사지용 기기의 범주에 포함될 수 있습니다."
+    ],
+    [
+     "8509400000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 운동용 기구이나, 고른 번호는 식품용 그라인더와 믹서 등을 위한 호입니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 234,
+   "multihop": true
+  },
+  {
+   "id": "C09",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3976524826882836,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.33445474920660173,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9019102000",
+     "보류",
+     "확인 필요",
+     "진동 운동기구는 신체에 진동을 가해 근육을 이완하거나 자극하는 기구로, 마사지용 기기의 범주에 포함될 수 있습니다. 다만 9506.91-0000(일반적으로 육체적 운동ㆍ체조ㆍ육상 경기에 사용하는 물품)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9506910000",
+     "보류",
+     "맞음",
+     "진동 운동기구는 육체적 운동이나 체조를 위해 사용하는 물품에 해당해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 265,
+   "multihop": true
+  },
+  {
+   "id": "C10",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.20880708804221215,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9102121000",
+     "맞음",
+     "맞음",
+     "설명에서 손목에 차는 기기라고 했으므로 손목시계 조건에 부합해요. 스마트 워치는 일반적으로 광전자식 표시부와 배터리 구동 방식을 사용하므로 해당 번호의 조건과 일치해요."
+    ],
+    [
+     "8517110000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 손목에 차는 기기이며, 고른 번호의 조건인 유선전화기와는 형태와 용도가 완전히 다릅니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6",
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 240,
+   "multihop": true
+  },
+  {
+   "id": "C10",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24814675255031507,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.1899481619134166,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9102121000",
+     "보류",
+     "확인 필요",
+     "스마트 워치는 일반적으로 배터리로 구동되는 광전자식 표시부의 손목시계에 해당해요. 하지만 스마트 워치는 단순한 시계 기능을 넘어 통신이나 다양한 앱 실행이 가능한 복합 기기라는 점을 확인해야 해요."
+    ],
+    [
+     "9101110000",
+     "보류",
+     "불일치",
+     "스마트 워치는 디지털 또는 광전자식 표시부를 사용하는 전자 기기이며, 기계식 표시부만을 갖춘 것과는 성격이 다릅니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6",
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 182,
+   "multihop": true
+  },
+  {
+   "id": "C11",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": false,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": false,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [
+    [
+     "2006001000",
+     "맞음 아님",
+     "불일치",
+     "마롱 글라세는 설탕에 절인 밤을 의미하며, 설명의 야자 열매와는 품목이 다릅니다."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": false,
+    "evidence": false,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 176,
+   "multihop": false
+  },
+  {
+   "id": "C11",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.29573690861791563,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.20984040693114628,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2008199000",
+     "보류",
+     "확인 필요",
+     "야자 열매는 견과류 및 씨류에 해당하며, 당액에 담근 것은 설탕이나 감미료를 첨가하여 조제하거나 보존처리한 방식에 해당해요. 다만 2008.19-2000(코코넛)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2008999000",
+     "보류",
+     "확인 필요",
+     "야자 열매는 과실에 해당하며, 당액에 담근 것은 설탕이나 감미료를 첨가하여 보존처리한 방식에 해당해요. 다른 구체적인 호에 분류되지 않으므로 기타로 분류할 수 있어요. 다만 2008.19-2000(코코넛)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": false,
+    "evidence": false,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 145,
+   "multihop": false
+  },
+  {
+   "id": "C12",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.11785332826722421,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003600",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 규칙에 따라 원판을 옮기는 퍼즐이라는 점이 해당 호의 조건과 일치해요."
+    ],
+    [
+     "9503003300",
+     "맞음 아님",
+     "확인 필요",
+     "설명된 물품은 원판을 옮기는 퍼즐 장난감으로, 조립식 완구의 범주에 포함될 수 있습니다. 다만 9503.00-3600(퍼즐)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 224,
+   "multihop": true
+  },
+  {
+   "id": "C12",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.2595639905129388,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.28803413247193294,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003600",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 퍼즐 장난감에 해당하므로 조건과 일치해요."
+    ],
+    [
+     "9503003300",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 적힌 물품은 조립식 완구라기보다 완성된 형태의 퍼즐에 가깝습니다. 다만 9503.00-3600(퍼즐)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 202,
+   "multihop": true
+  },
+  {
+   "id": "C13",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.2105888071066974,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3924909000",
+     "맞음",
+     "확인 필요",
+     "플라스틱 재질의 가정용품에 해당하며, 식탁용품이나 주방용품 등이 아닌 '기타' 가정용품으로 분류될 수 있습니다. 다만 3926.20-0000(의류와 의류 부속품(장갑, 벙어리장갑을 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "3926909000",
+     "맞음 아님",
+     "확인 필요",
+     "폴리프로필렌은 제39류의 플라스틱에 해당하며, 설명된 물품은 플라스틱으로 만든 제품이 맞아요. 다만 3924.90-9000(기타), 3926.20-0000(의류와 의류 부속품(장갑, 벙어리장갑을 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 204,
+   "multihop": true
+  },
+  {
+   "id": "C13",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.26485842988265107,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3175740670671484,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "3924909000",
+     "맞음",
+     "확인 필요",
+     "치마걸이는 가정에서 사용하는 용품에 해당하며, 설명에 플라스틱 재질로 명시되어 있습니다. 다만 3926.20-0000(의류와 의류 부속품(장갑, 벙어리장갑을 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "3926909000",
+     "맞음 아님",
+     "확인 필요",
+     "물품이 플라스틱 재질이며, 특정 용도(의류 부속품 등)에 해당하지 않는 '기타' 제품으로 분류될 수 있습니다. 다만 3926.20-0000(의류와 의류 부속품(장갑, 벙어리장갑을 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 169,
+   "multihop": true
+  },
+  {
+   "id": "C14",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.2110830907634876,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1008500000",
+     "맞음",
+     "불일치",
+     "설명에 적힌 물품이 퀴노아 알곡이므로 해당 조건과 일치해요."
+    ],
+    [
+     "1104120000",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 원료는 퀴노아이며, 고른 번호의 조건은 귀리로 만든 것이어야 합니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 153,
+   "multihop": true
+  },
+  {
+   "id": "C14",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.5214719366986753,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.27062627891794006,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "1008500000",
+     "보류",
+     "불일치",
+     "설명에 껍질을 벗긴 퀴노아라고 되어 있으나, 제10류 주 1-나에 따라 껍질을 벗긴 곡물은 제외됩니다."
+    ],
+    [
+     "1104120000",
+     "보류",
+     "불일치",
+     "설명에 따르면 물품은 압착되거나 플레이크 모양이 아니며, 고른 번호는 귀리로 만든 압착/플레이크 형태를 요구하므로 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 184,
+   "multihop": true
+  },
+  {
+   "id": "C15",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.2468154636199765,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 3,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "0307432090",
+     "맞음",
+     "확인 필요",
+     "물품 설명에서 냉동 상태임을 확인하였으므로 해당 조건과 일치해요. 다만 0307.43-2010(옴마스트레페스(Ommastrephes)속ㆍ로리고(Loligo)속ㆍ노토토다루스(Nototodarus)속ㆍ세피오투디스(Sepioteuthis)속)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "0303110000",
+     "맞음 아님",
+     "불일치",
+     "고른 번호는 소크아이 연어에 대한 조건이나, 설명된 물품은 오징어이므로 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 258,
+   "multihop": true
+  },
+  {
+   "id": "C15",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.42390607288166104,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 5,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "0307432090",
+     "맞음",
+     "확인 필요",
+     "물품이 연체동물이며 냉동된 상태라는 점이 조건과 일치해요. 다만 0307.43-2010(옴마스트레페스(Ommastrephes)속ㆍ로리고(Loligo)속ㆍ노토토다루스(Nototodarus)속ㆍ세피오투디스(Sepioteuthis)속)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "0303110000",
+     "맞음 아님",
+     "불일치",
+     "설명에 적힌 물품은 오징어이며, 고른 번호의 조건은 소크아이 연어입니다."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 223,
+   "multihop": true
+  },
+  {
+   "id": "C16",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.21408199427976285,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003919",
+     "맞음",
+     "맞음",
+     "설명에 제시된 물품은 유아용 놀이 기능을 가진 완구에 해당하므로 '그 밖의 완구'로 분류될 수 있어요."
+    ],
+    [
+     "3926101000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 유아용 놀이매트이며, 고른 번호의 조건인 필통이나 지우개와는 용도와 형태가 전혀 다릅니다."
+    ]
+   ],
+   "walked": [
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 268,
+   "multihop": true
+  },
+  {
+   "id": "C16",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.22747304462363602,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.42857142857142855,
+     "answer_relevancy": 0.21008676958179373,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9503003919",
+     "보류",
+     "확인 필요",
+     "놀이매트는 아기가 놀이하는 공간을 조성하는 물품으로, 완구(장난감)의 정의에 부합하는지 확인이 필요해요."
+    ],
+    [
+     "6307100000",
+     "보류",
+     "불일치",
+     "설명에 적힌 물품은 아기 놀이매트이며, 고른 번호의 조건은 청소용 포입니다. 용도가 서로 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_rule"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 232,
+   "multihop": true
+  },
+  {
+   "id": "C17",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.32359783514124735,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6307909000",
+     "맞음",
+     "확인 필요",
+     "면 직물을 봉제한 주머니는 제63류의 제품에 해당하며, 다른 구체적인 품명에 해당하지 않으므로 기타로 분류될 수 있습니다. 다만 4202.22-2000(방직용 섬유재료로 만든 것), 4202.32-2000(방직용 섬유재료로 만든 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "6309000000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 새 제품인 보관용 주머니이며, 사용하던 물품이라는 조건과 맞지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 205,
+   "multihop": true
+  },
+  {
+   "id": "C17",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2678495906773691,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.25198981466629555,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6307909000",
+     "맞음",
+     "확인 필요",
+     "설명에 따르면 이 물품은 면으로 만든 주머니이며, 이는 6307호의 '기타' 제품에 해당할 수 있습니다. 다만 6307.90-2000(보자기)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "5209110000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에서 면 주머니라고 하였으므로 면직물 조건은 충족해요. 다만, 표백 여부나 평직물 여부, 그리고 1제곱미터당 중량이 200그램을 초과하는지는 확인이 필요해요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 262,
+   "multihop": true
+  },
+  {
+   "id": "C18",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8504403010",
+     "맞음",
+     "확인 필요",
+     "스마트기기는 자동자료처리기계나 전기통신용 기기에 해당하므로 해당 조건에 부합해요. 다만 8504.40-5010(자동자료처리기계와 그 단위기기(제8471호, 제8443.31호, 제8443.32호, 제8528.42호, 제8528.52호, 제8528.62호)의 것 및 전기통신용 기기의 것)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8543100000",
+     "맞음 아님",
+     "불일치",
+     "고른 번호는 입자가속기용 기기이나, 설명된 물품은 스마트기기 충전용입니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 213,
+   "multihop": true
+  },
+  {
+   "id": "C18",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.3353785849841793,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8543100000",
+     "보류",
+     "불일치",
+     "설명된 물품은 차량용 충전기이며, 고른 번호의 조건인 입자가속기와는 전혀 다른 물품입니다."
+    ],
+    [
+     "8504403010",
+     "보류",
+     "불일치",
+     "설명된 물품은 차량용 충전기이나, 고른 번호는 자동자료처리기계나 전기통신용 기기에 사용하는 밧데리 충전기로 한정되어 있어 용도가 일치하지 않아요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 197,
+   "multihop": true
+  },
+  {
+   "id": "C19",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.12576245492035854,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8518309000",
+     "맞음",
+     "맞음",
+     "설명에서 마이크와 스피커가 한 몸이라고 했으므로, 마이크로폰과 확성기로 구성된 세트의 조건에 부합합니다."
+    ],
+    [
+     "8518210000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에서 스피커가 마이크와 한 몸이라고 했으므로 단일형 확성기에 해당할 수 있어요. 다만, 통화 기능이 핵심인 기기인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 174,
+   "multihop": true
+  },
+  {
+   "id": "C19",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.21769556421199818,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.17659564548305764,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8518309000",
+     "보류",
+     "불일치",
+     "설명에 있는 스피커는 헤드폰이나 이어폰이 아니며, 마이크로폰과 확성기로 구성된 세트도 아닙니다."
+    ],
+    [
+     "8518210000",
+     "보류",
+     "확인 필요",
+     "설명에 있는 스피커는 인클로저에 장착된 단일형 확성기에 해당합니다. 다만 8518.22-0000(복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다])도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [
+    "hs_hierarchy"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 200,
+   "multihop": true
+  },
+  {
+   "id": "C20",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.12773596931408182,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": true,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "2009891090",
+     "맞음",
+     "확인 필요",
+     "코코넛 워터는 해당 호의 품명에 명시된 과실 주스에 포함됩니다. 설명에 적힌 코코넛 워터는 '기타' 분류에 해당합니다. 다만 2009.89-1030(코코넛 주스(코코넛 워터를 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2202992000",
+     "맞음 아님",
+     "불일치",
+     "설탕이 첨가된 물(음료)에 해당하며, 알코올을 함유하지 않은 상태입니다."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 153,
+   "multihop": true
+  },
+  {
+   "id": "C20",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.18163210778797798,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.39179657769933735,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2009891090",
+     "보류",
+     "확인 필요",
+     "설명에 '코코넛 워터'가 포함되어 있어 해당 호의 범위에 들어옵니다. 다만, 이 호는 크랜베리 이외의 과실주스를 분류하는 곳입니다. 다만 2009.89-1030(코코넛 주스(코코넛 워터를 포함한다))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "2202992000",
+     "보류",
+     "불일치",
+     "설탕을 첨가한(가당) 코코넛 워터는 해당 호의 조건에 부합해요. 다만, 코코넛 워터는 제2009호에 포함되는 물품이라 제외 대상에 해당할 수 있어요."
+    ]
+   ],
+   "walked": [
+    "same_hs6"
+   ],
+   "relation": {
+    "ran": true,
+    "paths": true,
+    "from_expected": true,
+    "evidence": true,
+    "listed": true,
+    "answered": false
+   },
+   "seconds": 163,
+   "multihop": true
+  },
+  {
+   "id": "D01",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.31003465745966036,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003700",
+     "맞음",
+     "맞음",
+     "설명에 제시된 놀이판과 카드가 한 상자에 소매 포장되어 세트로 판매된다는 사실이 해당 조건과 일치해요."
+    ],
+    [
+     "9505100000",
+     "맞음 아님",
+     "불일치",
+     "설명된 물품은 어린이용 완구이며, 크리스마스 축제용품이라는 근거가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 134,
+   "multihop": null
+  },
+  {
+   "id": "D01",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.31740485521723055,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2508897442749933,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 6,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9503003700",
+     "보류",
+     "확인 필요",
+     "놀이판과 카드가 함께 구성된 세트 형태의 완구로 볼 수 있어요. 다만 9503.00-3600(퍼즐)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9505100000",
+     "보류",
+     "불일치",
+     "설명에는 크리스마스 축제용품이라는 언급이 없으며, 일반적인 놀이판으로 보입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 194,
+   "multihop": null
+  },
+  {
+   "id": "D02",
+   "scenario": "A",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 172,
+   "multihop": null
+  },
+  {
+   "id": "D02",
+   "scenario": "B",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 143,
+   "multihop": null
+  },
+  {
+   "id": "D03",
+   "scenario": "A",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 161,
+   "multihop": null
+  },
+  {
+   "id": "D03",
+   "scenario": "B",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 133,
+   "multihop": null
+  },
+  {
+   "id": "D04",
+   "scenario": "A",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 151,
+   "multihop": null
+  },
+  {
+   "id": "D04",
+   "scenario": "B",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 115,
+   "multihop": null
+  },
+  {
+   "id": "D05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.38631694021570423,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6306220000",
+     "맞음",
+     "맞음",
+     "폴리에스테르는 합성섬유에 해당하며, 물품 설명에서 천막이나 텐트 형태라고 명시하였으므로 조건에 부합해요."
+    ],
+    [
+     "9406100000",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 틀이 금속 프레임으로 되어 있어 나무로 만든 것이 아닙니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 196,
+   "multihop": null
+  },
+  {
+   "id": "D05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.875,
+     "answer_relevancy": 0.3771573906877334,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.24292400784242174,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": true,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6306220000",
+     "보류",
+     "확인 필요",
+     "가제보는 임시 캐노피와 유사한 물품에 해당하며, 설명에 재질이 명시되지 않아 합성섬유 여부를 확인해야 해요."
+    ],
+    [
+     "9406100000",
+     "보류",
+     "확인 필요",
+     "설명에는 가제보가 나무로 만들어졌다는 내용이 없습니다. 재질이 나무인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 178,
+   "multihop": null
+  },
+  {
+   "id": "D06",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.2,
+     "answer_relevancy": 0.3282275587614937,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": false,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [
+    [
+     "9503003411",
+     "맞음 아님",
+     "맞음",
+     "물품이 동물을 모방한 형태이며 방직용 섬유재료(폴리에스테르)로 만든 인형이라는 점이 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 208,
+   "multihop": null
+  },
+  {
+   "id": "D06",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.1703901151734828,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.3513915303407968,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "개선용",
+   "hold": true,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9503003411",
+     "보류",
+     "맞음",
+     "곰은 동물을 모방한 완구에 해당하며, 인형은 일반적으로 속이 채워져 있고 방직용 섬유재료로 만들어집니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 108,
+   "multihop": null
+  },
+  {
+   "id": "D07",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.42857142857142855,
+     "answer_relevancy": 0.2593603313003155,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 2,
+   "told": 1,
+   "consult_hs10": false,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8205510000",
+     "맞음",
+     "확인 필요",
+     "설명에 적힌 가정용 수작업 공구라는 용도와 일치해요. 다만 8201.10-0000(가래와 삽), 8201.90-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8201100000",
+     "맞음 아님",
+     "맞음",
+     "설명에 삽 기능이 포함된 공구라고 명시되어 있어 해당 조건에 부합해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 212,
+   "multihop": null
+  },
+  {
+   "id": "D07",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.14971960171570187,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8201100000",
+     "보류",
+     "맞음",
+     "설명에 있는 '삽'이 고른 번호의 품명에 포함되어 있습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 168,
+   "multihop": null
+  },
+  {
+   "id": "D08",
+   "scenario": "A",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 205,
+   "multihop": null
+  },
+  {
+   "id": "D08",
+   "scenario": "B",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [],
+   "walked": [],
+   "relation": null,
+   "seconds": 192,
+   "multihop": null
+  },
+  {
+   "id": "D09",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.35134665828301664,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8413200000",
+     "맞음",
+     "맞음",
+     "설명에 수동 펌프라고 되어 있어 수지식 펌프 조건에 부합합니다."
+    ],
+    [
+     "3923300000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에서 내용물을 담는 병 형태라고 하였으므로 해당 조건에 부합해요. 다만 3924.90-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 288,
+   "multihop": null
+  },
+  {
+   "id": "D09",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.875,
+     "answer_relevancy": 0.20526498297803453,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.15914575806043924,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 2,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8413200000",
+     "보류",
+     "불일치",
+     "설명에는 펌프가 달린 용기라고 되어 있으나, 고른 번호는 펌프 기계 자체를 의미합니다. 용기(Container)와 펌프(Pump)는 별개의 물품으로 분류됩니다."
+    ],
+    [
+     "3923300000",
+     "보류",
+     "확인 필요",
+     "설명에 화장품 용기라고 되어 있으나, 이 번호는 카보이, 병, 플라스크와 유사한 물품을 의미합니다. 화장품 용기가 병의 형태를 띠고 있다면 해당될 수 있습니다. 다만 3924.90-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 264,
+   "multihop": null
+  },
+  {
+   "id": "D10",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.21296085017934416,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": false,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "6914909000",
+     "맞음",
+     "확인 필요",
+     "세라믹은 도자제에 해당하며, 물병은 특정 용도로 한정된 주방용품이나 화분 등이 아니므로 '그 밖의 제품'에 해당할 수 있어요. 다만 6909.19-0000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "6909110000",
+     "맞음 아님",
+     "불일치",
+     "설명에 따르면 물병은 세라믹 볼이 물에 미네랄 작용을 하는 것이 핵심 기능인 제품입니다. 이는 일반적인 실험실이나 공업용 도자제품으로 보기 어렵습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 188,
+   "multihop": null
+  },
+  {
+   "id": "D10",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8571428571428571,
+     "answer_relevancy": 0.3912551161200207,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.14285714285714285,
+     "answer_relevancy": 0.2445239479013487,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 결정 사례 일치",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 2,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6914909000",
+     "보류",
+     "확인 필요",
+     "물병이 도자제라는 점과 '그 밖의 제품'에 해당한다는 점이 일치해요. 다만 6912.00-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "6911101000",
+     "보류",
+     "확인 필요",
+     "물병은 식탁용품이나 주방용품에 해당할 수 있으나, 설명에는 커피 세트나 티세트라는 구성이 언급되지 않았어요. 다만 6911.10-9000(기타), 6912.00-1090(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 197,
+   "multihop": null
+  },
+  {
+   "id": "E01",
+   "scenario": "A",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "7323930000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 대로 그릇의 재질이 스테인리스강임을 확인했습니다."
+    ],
+    [
+     "8523511000",
+     "맞음",
+     "맞음",
+     "USB 메모리는 반도체 매체 중 솔리드 스테이트 비휘발성 기억장치에 해당합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 192,
+   "multihop": null
+  },
+  {
+   "id": "E01",
+   "scenario": "B",
+   "ragas": [],
+   "kept": null,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": false,
+   "asks": 0,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "7323930000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 물품이 스테인리스강으로 만든 그릇이므로 조건과 일치해요."
+    ],
+    [
+     "8523511000",
+     "맞음",
+     "맞음",
+     "USB 메모리는 반도체 매체 중 솔리드 스테이트 비휘발성 기억장치에 해당해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 126,
+   "multihop": null
+  },
+  {
+   "id": "E02",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.28834187105742537,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [
+    [
+     "4015120000",
+     "맞음 아님",
+     "불일치",
+     "설명에는 작업용 장갑이라고 되어 있으나, 고른 번호는 의료용(내과·외과 등)으로 한정하고 있어 용도가 일치하지 않아요."
+    ],
+    [
+     "7303001010",
+     "맞음 아님",
+     "불일치",
+     "설명에는 비가단 주철이라고 되어 있으나, 고른 번호는 구상흑연 주철로 한정하고 있어 재질이 일치하지 않아요."
+    ],
+    [
+     "6116100000",
+     "맞음",
+     "맞음",
+     "설명에 니트릴 고무를 담가 입혔다고 되어 있어 고무를 도포한 조건에 부합해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 213,
+   "multihop": null
+  },
+  {
+   "id": "E02",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.5258977632856484,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.4333887728621196,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": false,
+   "first_asked": true,
+   "asks": 5,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": false,
+   "final_hs6": false,
+   "final_hs10": false,
+   "verdicts": [
+    [
+     "6116100000",
+     "맞음",
+     "확인 필요",
+     "설명에 '코팅'이라는 표현이 있어 플라스틱이나 고무를 도포한 장갑으로 볼 수 있어요. 다만, 정확히 어떤 재질을 코팅했는지 확인이 필요해요."
+    ],
+    [
+     "6216001000",
+     "맞음 아님",
+     "확인 필요",
+     "설명에 '코팅' 작업장갑이라고 되어 있어 플라스틱이나 고무를 도포하거나 피복한 조건과 부합해요. 다만 6116.92-1000(작업용 장갑)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8309100000",
+     "맞음 아님",
+     "확인 필요",
+     "배관 마개는 일반적인 병마개나 캡의 용도와 유사하지만, 고른 번호의 '크라운코르크'는 특정 형태의 병마개를 의미하므로 정확히 일치하는지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 242,
+   "multihop": null
+  },
+  {
+   "id": "E03",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.21973565176849919,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8421399099",
+     "맞음",
+     "확인 필요",
+     "고른 번호를 검토하지 못했어요."
+    ],
+    [
+     "9403700000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 수납장의 재질이 플라스틱이며, 고른 번호의 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 289,
+   "multihop": null
+  },
+  {
+   "id": "E03",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.37626970218409195,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3450453804934724,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 5,
+   "told": 2,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "8421399099",
+     "맞음",
+     "확인 필요",
+     "설명에 기체용(공기)이며 환기용(청정기)이라는 사실이 포함되어 있어 조건과 일치해요. 다만 8421.39-9092(기타, 헤파필터(공기중의 0.3마이크로미터 크기의 입자를 100분의 99.97 이상 포집할 수 있는 것))도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9403700000",
+     "보류",
+     "확인 필요",
+     "설명에 적힌 정원 도구 수납장은 가구의 한 종류이며, 재질이 플라스틱이라는 사실이 설명에 없으므로 확인이 필요합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 338,
+   "multihop": null
+  },
+  {
+   "id": "E04",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.0,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003600",
+     "맞음",
+     "맞음",
+     "설명에 적힌 큐브 퍼즐이 오락용 퍼즐이라는 조건과 일치해요."
+    ],
+    [
+     "4202921010",
+     "맞음",
+     "맞음",
+     "케이스의 외부 표면이 폴리염화비닐 시트로 만들어졌다는 사실과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 182,
+   "multihop": null
+  },
+  {
+   "id": "E04",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8333333333333334,
+     "answer_relevancy": 0.23061134816644616,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3886739989587902,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "9503003600",
+     "맞음",
+     "맞음",
+     "설명에 적힌 큐브 퍼즐은 품명 단계의 퍼즐에 해당해요."
+    ],
+    [
+     "4202921010",
+     "보류",
+     "확인 필요",
+     "설명에는 보관 케이스라고만 되어 있고, 재질이 폴리염화비닐인지 확인이 필요합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 226,
+   "multihop": null
+  },
+  {
+   "id": "E05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.21342603785394423,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": false,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": true,
+   "first_asked": true,
+   "asks": 3,
+   "told": 1,
+   "consult_hs10": true,
+   "final_hs4": true,
+   "final_hs6": true,
+   "final_hs10": true,
+   "verdicts": [
+    [
+     "1806901000",
+     "맞음",
+     "맞음",
+     "설명에 적힌 초콜릿은 1806.90호의 초콜릿과 초콜릿 과자에 해당합니다."
+    ],
+    [
+     "2208909000",
+     "맞음",
+     "맞음",
+     "야자 술은 야자 와인을 증류하여 얻은 증류주이며, 알코올 도수 40%는 80% 미만 조건에 부합합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 213,
+   "multihop": null
+  },
+  {
+   "id": "E05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.9090909090909091,
+     "answer_relevancy": 0.21338818074206403,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.24899450275132265,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "구성품별",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "추가 검토 필요",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "1806901000",
+     "보류",
+     "맞음",
+     "설명에 초콜릿이라는 품목이 명시되어 있으며, 고른 번호의 조건과 어긋나는 사실이 없습니다."
+    ],
+    [
+     "2208909000",
+     "보류",
+     "확인 필요",
+     "야자 술이 증류주인지 확인이 필요합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 172,
+   "multihop": null
+  },
+  {
+   "id": "F01",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.2679305179711781,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2009120000",
+     "보류",
+     "확인 필요",
+     "설명에서 얼리지 않은 주스라고 했으므로 '냉동하지 않은 것' 조건은 맞아요. 하지만 이 물품이 '오렌지주스'인지에 대한 정보가 설명에 없어서 확인이 필요해요."
+    ],
+    [
+     "2009710000",
+     "보류",
+     "확인 필요",
+     "설명에는 '과일 주스'라고만 되어 있고, 이것이 '사과주스'인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 110,
+   "multihop": null
+  },
+  {
+   "id": "F01",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.8384104587600935,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.22291485131460087,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "개선용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2009120000",
+     "보류",
+     "확인 필요",
+     "설명에는 '주스'라고만 되어 있어 오렌지주스인지, 브릭스 값이 20 이하인지 확인할 수 없습니다."
+    ],
+    [
+     "2009710000",
+     "보류",
+     "확인 필요",
+     "설명에는 주스라고만 되어 있고 사과주스인지, 브릭스 값이 얼마인지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 199,
+   "multihop": null
+  },
+  {
+   "id": "F02",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2681132618556898,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2204100000",
+     "보류",
+     "확인 필요",
+     "설명에 생포도로 제조한 포도주라고 명시되어 있어 조건과 일치해요."
+    ],
+    [
+     "2204211000",
+     "보류",
+     "맞음",
+     "설명에 생포도로 제조한 포도주라고 명시되어 있어 조건과 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 170,
+   "multihop": null
+  },
+  {
+   "id": "F02",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.875,
+     "answer_relevancy": 0.2980832617476041,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.6,
+     "answer_relevancy": 0.4293956157852741,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "2204100000",
+     "보류",
+     "확인 필요",
+     "설명에는 '와인'이라고만 되어 있고, 이것이 발포성 포도주인지에 대한 정보가 없습니다."
+    ],
+    [
+     "2204211000",
+     "보류",
+     "확인 필요",
+     "설명에 와인이라고만 되어 있어 붉은 포도주인지, 용기 크기가 2리터 이하인지 확인할 수 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 178,
+   "multihop": null
+  },
+  {
+   "id": "F03",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.2944279781873981,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6403999000",
+     "보류",
+     "확인 필요",
+     "설명에는 신발의 재질(바닥과 갑피가 가죽 등인지)에 대한 언급이 없어서 확인이 필요해요."
+    ],
+    [
+     "6402120000",
+     "보류",
+     "불일치",
+     "고른 번호는 스키부츠나 스노보드부츠 등 특정 스포츠용 신발을 의미하지만, 설명에는 평소에 신는 신발이라고 되어 있어 서로 맞지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 162,
+   "multihop": null
+  },
+  {
+   "id": "F03",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.875,
+     "answer_relevancy": 0.3187430027930264,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.2,
+     "answer_relevancy": 0.31075334489124357,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6403999000",
+     "보류",
+     "확인 필요",
+     "설명에는 신발의 바깥 바닥이나 갑피의 재질에 대한 정보가 없습니다. 재질을 확인해야 합니다."
+    ],
+    [
+     "6401100000",
+     "보류",
+     "확인 필요",
+     "설명에는 신발이라는 정보만 있고, 보호용 금속 토캡이 포함되었는지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 157,
+   "multihop": null
+  },
+  {
+   "id": "F04",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.30712571293506796,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6109101000",
+     "보류",
+     "확인 필요",
+     "설명에 티셔츠라고 명시되어 있으며, 형태가 반소매 티셔츠인 점이 호의 품명과 일치해요. 다만 재질이 면인지 확인이 필요해요."
+    ],
+    [
+     "6109901010",
+     "보류",
+     "확인 필요",
+     "설명에 티셔츠라고 명시되어 있으며, 형태도 티셔츠와 일치해요. 다만 재질이 견(실크)인지 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 175,
+   "multihop": null
+  },
+  {
+   "id": "F04",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.353500569667988,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.3249342734361198,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 3,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "6109101000",
+     "보류",
+     "맞음",
+     "설명에 적힌 물품이 티셔츠이며, 고른 번호의 품명 조건과 일치해요."
+    ],
+    [
+     "6109901010",
+     "보류",
+     "확인 필요",
+     "설명에 티셔츠라고 명시되어 있습니다. 다만, 재질이 견(silk)인지 확인이 필요합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 180,
+   "multihop": null
+  },
+  {
+   "id": "F05",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.33815977443314843,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "7323930000",
+     "보류",
+     "확인 필요",
+     "설명에 적힌 '음식 담는 그릇'은 주방용품이나 가정용품에 해당하며, 재질이 스테인리스강이라는 사실이 설명에 명시되어 있지 않아 확인이 필요해요."
+    ],
+    [
+     "3924100000",
+     "보류",
+     "확인 필요",
+     "설명에 재질이 플라스틱이라고 명시되어 있지 않아 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 231,
+   "multihop": null
+  },
+  {
+   "id": "F05",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.8888888888888888,
+     "answer_relevancy": 0.4347074668928292,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.5,
+     "answer_relevancy": 0.4273174946911186,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "7323930000",
+     "보류",
+     "확인 필요",
+     "설명에 적힌 '음식 담는 그릇'은 주방용품에 해당하며, 재질이 스테인리스강이라는 사실이 설명에 없습니다."
+    ],
+    [
+     "3924100000",
+     "보류",
+     "확인 필요",
+     "설명에 재질이 플라스틱이라고 명시되어 있지 않아 확인이 필요해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 216,
+   "multihop": null
+  },
+  {
+   "id": "F06",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.36876853152738115,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9403609090",
+     "보류",
+     "맞음",
+     "설명에 가구라는 점이 명시되어 있고, 특정 용도(사무실, 주방, 침실 등)가 언급되지 않았으므로 기타 목제가구에 해당해요."
+    ],
+    [
+     "9403700000",
+     "보류",
+     "확인 필요",
+     "설명에는 가구라는 점은 확인되지만, 재질이 플라스틱인지에 대한 언급이 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 201,
+   "multihop": null
+  },
+  {
+   "id": "F06",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.2779679064932317,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.25,
+     "answer_relevancy": 0.3623485414751366,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9403609090",
+     "보류",
+     "확인 필요",
+     "선반장은 목제로 만든 가구에 해당하며, 특정된 다른 품명에 해당하지 않는 기타 품목으로 볼 수 있어요. 다만 9403.30-9000(기타)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "9403700000",
+     "보류",
+     "확인 필요",
+     "설명에는 선반장이라고만 되어 있고 재질이 플라스틱이라는 언급이 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 194,
+   "multihop": null
+  },
+  {
+   "id": "F07",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.25473290911064844,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8704100000",
+     "보류",
+     "맞음",
+     "설명에 덤프 차량임이 명시되어 있어 품명 조건과 일치해요."
+    ],
+    [
+     "8705101000",
+     "보류",
+     "불일치",
+     "고른 번호는 기중기차를 위한 특수용도차량이나, 설명된 물품은 흙과 골재를 나르는 덤프 차량입니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 196,
+   "multihop": null
+  },
+  {
+   "id": "F07",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.3212709244384183,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.32883950861578887,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8704100000",
+     "보류",
+     "확인 필요",
+     "설명에 제시된 물품이 덤프차에 해당합니다. 다만, 비고속도로용으로 설계되었는지에 대한 정보는 설명에 없습니다."
+    ],
+    [
+     "8705101000",
+     "보류",
+     "불일치",
+     "설명에 기재된 물품은 덤프트럭이나, 고른 번호의 조건은 기중기차(crane lorry)를 의미합니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 181,
+   "multihop": null
+  },
+  {
+   "id": "F08",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.0,
+     "answer_relevancy": 0.24342725312845503,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8518210000",
+     "보류",
+     "확인 필요",
+     "블루투스 스피커는 소리를 증폭하여 내보내는 단일형 확성기에 해당해요. 설명에 제시된 블루투스 연결 방식이나 배터리 전원 조건과도 어긋나지 않아요. 다만 8518.22-0000(복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다])도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8518220000",
+     "보류",
+     "맞음",
+     "블루투스 스피커는 일반적으로 여러 개의 스피커 유닛이 하나의 인클로저에 장착된 복합형 확성기에 해당해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 170,
+   "multihop": null
+  },
+  {
+   "id": "F08",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 0.75,
+     "answer_relevancy": 0.1026629501937535,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.8,
+     "answer_relevancy": 0.1872357181357599,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": null,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 2,
+   "told": 0,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "8518210000",
+     "보류",
+     "확인 필요",
+     "스피커는 소리를 증폭하여 내보내는 확성기의 일종이며, 일반적으로 인클로저에 장착된 형태입니다. 다만 8518.22-0000(복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다])도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ],
+    [
+     "8518220000",
+     "보류",
+     "맞음",
+     "블루투스 스피커는 일반적으로 여러 개의 스피커 유닛이 하나의 인클로저에 장착된 복합형 확성기에 해당해요. 설명에 스피커의 구조가 명시되지 않았으나 일반적인 스피커의 형태와 일치해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 193,
+   "multihop": null
+  },
+  {
+   "id": "F09",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.6666666666666666,
+     "answer_relevancy": 0.19209442493149595,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 1.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 1,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "3304991000",
+     "보류",
+     "맞음",
+     "설명에 적힌 크림의 용도가 기초화장용 제품류의 조건과 일치해요."
+    ],
+    [
+     "3304992000",
+     "보류",
+     "확인 필요",
+     "설명에 기초화장용 제품이라고 명시되어 있어 조건과 일치해요. 다만 3304.99-1000(기초화장용 제품류)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 150,
+   "multihop": null
+  },
+  {
+   "id": "F09",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.1829568621776271,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.4,
+     "answer_relevancy": 0.21868093636307304,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.5,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 2,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "3304991000",
+     "보류",
+     "맞음",
+     "얼굴에 바르는 크림은 기초화장용 제품류에 해당해요."
+    ],
+    [
+     "3304992000",
+     "보류",
+     "확인 필요",
+     "얼굴에 바르는 크림은 기초화장용 제품류에 해당할 수 있으나, 고른 번호는 메이크업용 제품류로 분류되어 있습니다. 다만 3304.99-1000(기초화장용 제품류)도 이 물품에 맞을 수 있어 함께 비교해야 해요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 202,
+   "multihop": null
+  },
+  {
+   "id": "F10",
+   "scenario": "A",
+   "ragas": [
+    {
+     "faithfulness": 0.3333333333333333,
+     "answer_relevancy": 0.18374808773409665,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 5,
+   "told": 3,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9031100000",
+     "보류",
+     "확인 필요",
+     "설명에는 센서가 무엇을 측정하는지 나와 있지 않아 균형시험기인지 확인할 수 없어요."
+    ],
+    [
+     "8708100000",
+     "보류",
+     "확인 필요",
+     "설명에는 자동차용 센서라고만 되어 있고, 이것이 완충기(shock absorber)인지에 대한 정보가 없습니다."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 275,
+   "multihop": null
+  },
+  {
+   "id": "F10",
+   "scenario": "B",
+   "ragas": [
+    {
+     "faithfulness": 1.0,
+     "answer_relevancy": 0.28864218732700386,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    },
+    {
+     "faithfulness": 0.7142857142857143,
+     "answer_relevancy": 0.30009970089550975,
+     "judge_model": "gemma-4-12b-it-UD-Q4_K_XL"
+    }
+   ],
+   "kept": 0.0,
+   "evidence": null,
+   "type": "정보 부족",
+   "difficulty": "고난도",
+   "split": "검증용",
+   "hold": true,
+   "state": "공식 규정 및 HSK 기반 AI 검토",
+   "error": "",
+   "first_hs4": null,
+   "first_asked": true,
+   "asks": 4,
+   "told": 1,
+   "consult_hs10": null,
+   "final_hs4": null,
+   "final_hs6": null,
+   "final_hs10": null,
+   "verdicts": [
+    [
+     "9031100000",
+     "보류",
+     "불일치",
+     "설명에 기재된 물품은 자동차용 센서이나, 고른 번호의 조건은 균형시험기입니다. 센서와 균형시험기는 서로 다른 기기입니다."
+    ],
+    [
+     "8511101000",
+     "보류",
+     "불일치",
+     "설명에 기재된 물품은 자동차용 센서이나, 고른 번호는 항공기용 점화플러그를 의미하므로 서로 일치하지 않아요."
+    ]
+   ],
+   "walked": [],
+   "relation": null,
+   "seconds": 260,
+   "multihop": null
+  }
+ ]
+}

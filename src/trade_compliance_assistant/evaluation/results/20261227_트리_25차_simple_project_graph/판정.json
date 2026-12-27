@@ -1,0 +1,107 @@
+{
+ "params": {
+  "commit": "474f365b",
+  "round": "기준",
+  "purpose": "개선용 10문항 반복 평가(라벨 수정 뒤 채점)",
+  "change": "수정 전 서비스 코드",
+  "goldenset_version": "v6",
+  "raw": "20261227_025145_22784.jsonl"
+ },
+ "usage": {
+  "wall_seconds": 2386.9,
+  "openai_cost_usd": 8.9e-05,
+  "models": [
+   {
+    "gemma|gemma-4-12b-it-UD-Q4_K_XL|completions": {
+     "calls": 1203,
+     "input_tokens": 3906661,
+     "output_tokens": 122341
+    },
+    "openai|text-embedding-3-small|embeddings": {
+     "calls": 95,
+     "input_tokens": 4449,
+     "output_tokens": 0
+    }
+   }
+  ]
+ },
+ "splits": {
+  "개선용": {
+   "metrics": {
+    "n_items": 10,
+    "errors": 0,
+    "candidate_first": 0.8,
+    "candidate_after_facts": 1.0,
+    "n_right_codes": 12,
+    "verdict_match": 0.3333333333333333,
+    "lowered_right": 0.8571428571428571,
+    "held_as_expected": 0.6,
+    "groundless_ok": 0.2,
+    "wrong_code_ok": 0.2857142857142857,
+    "item_seconds_mean": 93.12
+   },
+   "failures": [
+    {
+     "id": "G04",
+     "code": "3924909000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "G04",
+     "code": "4016999000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "G21",
+     "code": "6307909000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G28",
+     "code": "8536699000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M12",
+     "code": "3923210000",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "M01",
+     "code": "6306220000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M15",
+     "code": "9403609090",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M15",
+     "code": "4421999090",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "P01",
+     "code": "8704311020",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "P01",
+     "code": "8708999000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "params": {
+  "commit": "63d56313",
+  "round": "최종1",
+  "purpose": "최종 평가(v6 90문항, 소스 동결)",
+  "change": "없음",
+  "goldenset_version": "v6",
+  "raw": "20261227_041445_2820.jsonl"
+ },
+ "usage": {
+  "wall_seconds": 9365.1,
+  "openai_cost_usd": 0.00021,
+  "models": [
+   {
+    "gemma|gemma-4-12b-it-UD-Q4_K_XL|completions": {
+     "calls": 2834,
+     "input_tokens": 11454873,
+     "output_tokens": 418720
+    },
+    "openai|text-embedding-3-small|embeddings": {
+     "calls": 356,
+     "input_tokens": 10489,
+     "output_tokens": 0
+    }
+   }
+  ]
+ },
+ "splits": {
+  "개선용": {
+   "metrics": {
+    "n_items": 10,
+    "errors": 0,
+    "candidate_first": 0.8,
+    "candidate_after_facts": 1.0,
+    "n_right_codes": 12,
+    "verdict_match": 0.3333333333333333,
+    "lowered_right": 0.8571428571428571,
+    "held_as_expected": 0.6,
+    "groundless_ok": 0.2,
+    "wrong_code_ok": 0.25,
+    "item_seconds_mean": 49.87
+   },
+   "failures": [
+    {
+     "id": "G04",
+     "code": "3924909000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "G06",
+     "code": "9001903000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G21",
+     "code": "6307909000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G28",
+     "code": "8536699000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M12",
+     "code": "3923210000",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "M12",
+     "code": "8443991000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M15",
+     "code": "9403609090",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M15",
+     "code": "4421999090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "P01",
+     "code": "8704311020",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "P01",
+     "code": "8708999000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    }
+   ]
+  },
+  "검증용": {
+   "metrics": {
+    "n_items": 80,
+    "errors": 0,
+    "candidate_first": 0.6125,
+    "candidate_after_facts": 0.675,
+    "n_right_codes": 69,
+    "verdict_match": 0.5072463768115942,
+    "lowered_right": 0.4375,
+    "held_as_expected": 0.38095238095238093,
+    "groundless_ok": 0.3333333333333333,
+    "wrong_code_ok": 0.23076923076923078,
+    "item_seconds_mean": 61.208749999999995
+   },
+   "failures": [
+    {
+     "id": "G05",
+     "code": "8504403090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G05",
+     "code": "9021909000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "G09",
+     "code": "1602321090",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "G10",
+     "code": "1605290000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G11",
+     "code": "2008979000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G15",
+     "code": "3926909000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G16",
+     "code": "4821100000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "G26",
+     "code": "8421399099",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "G31",
+     "code": "9002909090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M17",
+     "code": "4901999000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M34",
+     "code": "9504903000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "M37",
+     "code": "8806210000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "S02",
+     "code": "9503003700",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "S07",
+     "code": "8504403010",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "G20",
+     "code": "7610100000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M10",
+     "code": "1704902090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M20",
+     "code": "6702100000",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M20",
+     "code": "9505100000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "C01",
+     "code": "6914909000",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "C02",
+     "code": "8413200000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "C05",
+     "code": "7019809000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "C07",
+     "code": "4016100000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "C07",
+     "code": "4016930000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "C08",
+     "code": "7907009090",
+     "expected": "맞음",
+     "verdict": "불일치"
+    },
+    {
+     "id": "C10",
+     "code": "7312102099",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "M05",
+     "code": "9503003411",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M16",
+     "code": "9406100000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "M23",
+     "code": "8201100000",
+     "expected": "맞음 아님",
+     "verdict": "맞음"
+    },
+    {
+     "id": "X01",
+     "code": "8542311000",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "P02",
+     "code": "2940002090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "P02",
+     "code": "3824999090",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "P06",
+     "code": "8421399099",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "P07",
+     "code": "4407910000",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "P10",
+     "code": "1806901000",
+     "expected": "맞음",
+     "verdict": "확인 필요"
+    },
+    {
+     "id": "W01",
+     "code": "8308101000",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W01",
+     "code": "8308902000",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W02",
+     "code": "8512201010",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W04",
+     "code": "8704221011",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W04",
+     "code": "8704231010",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W08",
+     "code": "8518309000",
+     "expected": "확인 필요",
+     "verdict": "불일치"
+    },
+    {
+     "id": "W08",
+     "code": "8518210000",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "W08",
+     "code": "8518220000",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    },
+    {
+     "id": "W10",
+     "code": "2940002090",
+     "expected": "확인 필요",
+     "verdict": "맞음"
+    }
+   ]
+  }
+ }
+}

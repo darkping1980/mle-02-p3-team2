@@ -1,4 +1,4 @@
-"""RAGAS 채점에 쓰는 로컬 LLM(개인 GPU 서버의 OpenAI 호환 API)을 만듭니다.
+"""RAGAS 채점에 쓰는 원격 LLM(혜미 GPU 서버의 OpenAI 호환 API)을 만듭니다.
 
 일괄 평가의 채점 LLM 은 환경변수 TRADE_JUDGE_LLM(local 기본, openai)으로 고릅니다. 서비스 답변 모델과 임베딩은 여기서 바꾸지 않습니다.
 설정은 환경변수 HYEMI_API_KEY·HYEMI_BASE_URL·HYEMI_MODEL 이며 값은 출력하거나 기록하지 않습니다.
@@ -17,12 +17,12 @@ TIMEOUT = 180                                                                   
 MAX_RETRY = 2                                                                                                  # 429·503·연결 끊김에서 다시 보내는 최대 횟수
 RETRY_STATUS = (429, 503)                                                                                      # 서버가 바쁠 때의 상태 코드
 DROPPED = (httpx2.ConnectError, httpx2.ReadError, httpx2.WriteError, httpx2.RemoteProtocolError)               # 연결 끊김 (시간 초과는 제외)
-MAX_CONCURRENT = 2                                                                                             # 로컬 서버에 동시에 보내는 요청 수 상한
+MAX_CONCURRENT = 2                                                                                             # 혜미 GPU 서버에 동시에 보내는 요청 수 상한
 BACKENDS = ("local", "openai")                                                                                 # TRADE_JUDGE_LLM 값. 비우면 local
 
 
 # ==============================================================
-# 로컬 채점의 출력 한도. 환경변수가 비면 4096(지금 서버가 받는 상한). 서버 상한을 올리면 8192 처럼 바꿈
+# 원격 채점의 출력 한도. 환경변수가 비면 4096(지금 서버가 받는 상한). 서버 상한을 올리면 8192 처럼 바꿈
 # ==============================================================
 def local_max_tokens() -> int:
     value = (os.getenv("TRADE_LOCAL_JUDGE_MAX_TOKENS") or "4096").strip()
@@ -42,7 +42,7 @@ def is_truncated(body: bytes) -> bool:
         return False
 
 
-# 잘린 로컬 채점 응답 수. 실행기는 문항 앞뒤의 차이를 기록
+# 잘린 원격 채점 응답 수. 실행기는 문항 앞뒤의 차이를 기록
 truncated_responses = 0
 
 
@@ -119,7 +119,7 @@ class RetryTransport(httpx2.AsyncBaseTransport):
 
 
 # ==============================================================
-# 로컬 채점 LLM(RAGAS InstructorLLM)을 만들어 반환
+# 원격 채점 LLM(RAGAS InstructorLLM)을 만들어 반환
 #   응답 형식은 Mode.JSON_SCHEMA(구조화 출력). 추론은 끔
 #   반환: RAGAS 지표의 llm 인자에 넣는 객체. 환경변수가 비면 ValueError
 # ==============================================================
@@ -132,7 +132,7 @@ def create_local_judge(max_tokens: int | None = None) -> Any:
     values = {name: (os.getenv(name) or "").strip() for name in names}                                         # 이름 -> 값
 
     if missing := [name for name, value in values.items() if not value]:                                       # 비어 있는 이름
-        raise ValueError(f"로컬 채점 LLM 환경변수가 없어요: {missing}")                                                    # 값은 문구에 넣지 않음
+        raise ValueError(f"원격 채점 LLM 환경변수가 없어요: {missing}")                                                    # 값은 문구에 넣지 않음
     client = AsyncOpenAI(api_key=values["HYEMI_API_KEY"], base_url=values["HYEMI_BASE_URL"], timeout=TIMEOUT,
                          max_retries=0,                                                                        # SDK 재시도는 끄고 RetryTransport 만 사용
                          http_client=httpx2.AsyncClient(transport=RetryTransport(), timeout=TIMEOUT))

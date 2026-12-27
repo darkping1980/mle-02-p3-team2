@@ -350,7 +350,81 @@ def search_methods() -> Iterator[Record]:
                          {"mlflow.source.git.commit": found["git_commit"]})
 
 
-READERS: tuple[Callable[[], Iterator[Record]], ...] = (search_methods, tree_rounds, tree_loads, intents, ragas_runs, consults, guard_models, answer_judges, speeds)
+# ==============================================================
+# 기대 판정 회차 (scoring/verdict_score.py --json). 개선용·검증용을 따로 등록
+# ==============================================================
+def verdict_rounds() -> Iterator[Record]:
+    for source in sorted(RESULTS.glob("2026*/판정.json")):
+        found, summary = json.loads(source.read_text(encoding="utf-8")), source.with_suffix(".md")
+
+        for split, content in found["splits"].items():
+            usage: dict = {"wall_seconds": found["usage"]["wall_seconds"], "openai_cost_usd": found["usage"]["openai_cost_usd"]}
+            names: dict = {}
+
+            for models in found["usage"]["models"]:
+                for name, row in models.items():
+                    for key, value in row.items():
+                        names[f"{name.split('|')[0]}_{name.split('|')[-1]}_{key}"] = names.get(f"{name.split('|')[0]}_{name.split('|')[-1]}_{key}", 0) + value
+            yield Record(f"{source.parent.name}|{split}", "verdict_eval", "simple_project_graph", [source, *([summary] if summary.is_file() else [])],
+                         content["metrics"] | usage | names, found["params"] | {"split": split},
+                         ("verdict_eval", split, found["params"]["goldenset_version"], int(content["metrics"]["n_items"])),
+                         content["failures"], summary if summary.is_file() else None,
+                         {"mlflow.source.git.commit": found["params"].get("commit", "기록 없음")})
+
+
+# ==============================================================
+# 상담 시나리오 회차 (scoring/dialogue_score.py --json 상담판정.json). 개선용·검증용을 따로 등록
+#   v7 상담 흐름은 기대 판정 회차와 입력·채점이 달라 비교 묶음을 따로 씀
+# ==============================================================
+DIALOGUE_NAMES = {"번호 검토까지 못 간 시나리오(낮을수록 좋음)": "no_review", "A 첫 후보에 정답 호": "a_first_heading_hit", "기대 판정 일치": "verdict_match", "오답 확정(틀렸는데 맞음, 낮을수록 좋음)": "wrong_confirm",
+                  "불필요한 보류(맞음이어야 하는데 아님, 낮을수록 좋음)": "unneeded_hold", "A 되물음": "a_asked_back", "B 되묻기 답으로 사실을 얻음": "b_fact_gained",
+                  "B 상담 뒤 정답 10자리 후보": "b_consult_hs10", "C 정답 4자리 후보": "final_hs4", "C 정답 6자리 후보": "final_hs6", "C 정답 10자리 후보": "final_hs10",
+                  "C 정답 번호에 맞음": "right_code_pass", "C 틀린 번호에 맞음(낮을수록 좋음)": "wrong_code_pass", "C 보류 문항에서 확인 필요": "hold_kept",
+                  "C 보류 문항에서 맞음(낮을수록 좋음)": "hold_broken", "A 정답 결정이 근거에 있음": "a_decision_in_evidence", "상담 사실 유지율": "fact_kept",
+                  "RAGAS 근거 충실도": "ragas_faithfulness", "RAGAS 답변 관련성": "ragas_answer_relevancy", "시나리오당 시간(초)": "seconds_per_scenario",
+                  "문항": "n_items", "실행 오류": "n_errors"}
+
+
+def dialogue_metrics(found: dict) -> dict[str, float]:
+    metrics: dict[str, float] = {}
+
+    for label, value in found.items():
+        name: str = DIALOGUE_NAMES[label]
+        if isinstance(value, dict) and value["n"]:
+            metrics |= {f"{name}_rate": value["ok"] / value["n"], f"{name}_n": value["n"]}
+        elif isinstance(value, (int, float)) and not isinstance(value, bool):
+            metrics[name] = value
+        elif isinstance(value, str) and value != "-":
+            metrics[name] = float(value.split()[0])
+    return metrics
+
+
+def dialogue_rounds() -> Iterator[Record]:
+    for source in sorted(RESULTS.glob("2026*/상담판정.json")):
+        found, summary = json.loads(source.read_text(encoding="utf-8")), source.with_name("상담판정.md")
+        usage: dict = {"wall_seconds": sum(run.get("wall_seconds", 0) for run in found["usage"]),
+                       "openai_cost_usd": sum(run.get("openai_cost_usd", 0) for run in found["usage"])}
+
+        for run in found["usage"]:
+            for name, row in (run.get("models") or {}).items():
+                for key, value in row.items():
+                    label: str = f"{name.split('|')[0]}_{name.split('|')[-1]}_{key}"
+                    usage[label] = usage.get(label, 0) + value
+
+        for split, content in found["splits"].items():
+            if not content["문항"]:
+                continue
+            name = {"개선용": "dev", "검증용": "verify"}.get(split, split)
+            relation: dict = {f"graph_{key}": value for key, value in found["relations"][split].items()}
+            rows: list[dict] = [row for row in found["items"] if row["split"] == split]
+            yield Record(f"{source.parent.name}|{split}", "dialogue_eval", "simple_project_graph", [source, *([summary] if summary.is_file() else [])],
+                         dialogue_metrics(content) | relation | usage,
+                         found["params"] | {"split": name, "goldenset_version": found["goldenset_version"], "n_scenarios_including_unsure": len(rows)},
+                         ("dialogue_eval", split, found["goldenset_version"], content["문항"]), rows, summary if summary.is_file() else None,
+                         {"mlflow.source.git.commit": found["params"].get("commit", "기록 없음")})
+
+
+READERS: tuple[Callable[[], Iterator[Record]], ...] = (dialogue_rounds, search_methods, tree_rounds, tree_loads, intents, ragas_runs, consults, guard_models, answer_judges, speeds, verdict_rounds)
 
 
 # ==============================================================
