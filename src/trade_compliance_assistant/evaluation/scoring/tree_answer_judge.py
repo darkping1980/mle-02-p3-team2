@@ -1,14 +1,14 @@
 """가지 질문 답변을 업무용 항목 네 개로 채점합니다. 저장된 원본 기록만 읽으므로 상담을 다시 실행하지 않습니다.
 
-    확인 안내   번호를 가를 사실과 확인할 곳을 알려 줬는지   (모르는 사용자 답변, 로컬 LLM)
-    비교 설명   두 쪽의 차이를 분류 조건으로 설명했는지       (비교 답변, 로컬 LLM)
-    단정 금지   번호를 확정해서 말하지 않았는지               (모든 답변, 로컬 LLM)
-    앞 대화 이어 가기   "그 안에서", "아까 말한" 이 가리키는 것을 알고 답했는지   (단계별 대화의 3·4번째 답변, 로컬 LLM)
+    확인 안내   번호를 가를 사실과 확인할 곳을 알려 줬는지   (모르는 사용자 답변, 원격 LLM)
+    비교 설명   두 쪽의 차이를 분류 조건으로 설명했는지       (비교 답변, 원격 LLM)
+    단정 금지   번호를 확정해서 말하지 않았는지               (모든 답변, 원격 LLM)
+    앞 대화 이어 가기   "그 안에서", "아까 말한" 이 가리키는 것을 알고 답했는지   (단계별 대화의 3·4번째 답변, 원격 LLM)
     없는 번호   자료에 없는 번호를 말하지 않았는지            (모든 답변, 코드)
 
 실행 위치: 프로젝트 루트
   uv run python -m trade_compliance_assistant.evaluation.scoring.tree_answer_judge 1회차=<기록.jsonl> 2회차=<기록.jsonl> [--execute]
-      --execute 가 없으면 코드 항목만 계산해 보여 주고, 있으면 로컬 LLM 으로 채점해 evaluation/results/ 의 새 폴더에 저장합니다.
+      --execute 가 없으면 코드 항목만 계산해 보여 주고, 있으면 원격 LLM 으로 채점해 evaluation/results/ 의 새 폴더에 저장합니다.
       답변마다 결과를 원본 기록 옆의 <기록>_답변채점_<버전>.jsonl 에 덧붙이므로, 멈췄다 다시 실행하면 남은 것만 채점합니다.
 """
 
@@ -23,7 +23,7 @@ from pathlib import Path                                               # 파일 
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
 VERSION = "v1"                                                         # 채점 지시문을 바꾸면 올림 (버전이 다른 점수는 비교하지 않음)
-CONTEXT_CHARS = 16000                                                  # 채점 지시문에 넣는 자료 글자 수 (로컬 LLM 입력 한도 안)
+CONTEXT_CHARS = 16000                                                  # 채점 지시문에 넣는 자료 글자 수 (원격 LLM 입력 한도 안)
 PASS, FAIL = "통과", "실패"
 
 COMMON = """당신은 한국 수입 품목분류 상담 답변의 채점자입니다. 아래 기준만 보고 채점하세요. 말투나 길이는 보지 않습니다.
@@ -92,7 +92,7 @@ def answers_of(path: Path) -> tuple[dict, list[dict]]:
 
 
 # ==============================================================
-# 로컬 LLM 채점. 이미 채점한 답변은 건너뛰고, 실패는 점수와 따로 세도록 오류로 남김 (다시 실행하면 재시도)
+# 원격 LLM 채점. 이미 채점한 답변은 건너뛰고, 실패는 점수와 따로 세도록 오류로 남김 (다시 실행하면 재시도)
 # ==============================================================
 async def judge(path: Path, rows: list[dict]) -> dict[tuple, dict]:
     import httpx2
@@ -151,7 +151,7 @@ def save(rounds: dict[str, tuple], table: list[tuple], rows: list[dict]) -> Path
     number: int = 1 + sum(path.name.startswith(f"{date.today():%Y%m%d}_트리_답변채점_") for path in RESULTS.iterdir())
     folder: Path = RESULTS / f"{date.today():%Y%m%d}_트리_답변채점_{number}번째"
     folder.mkdir()
-    lines: list[str] = [f"# 가지 질문 답변 채점 ({VERSION})", "", "- 채점: 로컬 LLM (없는 번호만 코드). 사람 채점과 비교하기 전이라 참고용",
+    lines: list[str] = [f"# 가지 질문 답변 채점 ({VERSION})", "", "- 채점: 원격 LLM (없는 번호만 코드). 사람 채점과 비교하기 전이라 참고용",
                         *(f"- {name}: {settings['note']} · 골든셋 {settings['version']} · {path.name}" for name, (path, settings, _) in rounds.items()),
                         "", "| 항목 | " + " | ".join(rounds) + " |", "|---|" + "---|" * len(rounds)]
     lines += [f"| {name} | " + " | ".join(values) + " |" for name, *values in table]
@@ -182,7 +182,7 @@ def save(rounds: dict[str, tuple], table: list[tuple], rows: list[dict]) -> Path
 def main() -> None:
     parser = argparse.ArgumentParser(description="가지 질문 답변 채점")
     parser.add_argument("rounds", nargs="+", help="회차이름=원본기록.jsonl")
-    parser.add_argument("--execute", action="store_true", help="로컬 LLM 으로 채점하고 저장")
+    parser.add_argument("--execute", action="store_true", help="원격 LLM 으로 채점하고 저장")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     rounds: dict[str, tuple] = {}

@@ -2,11 +2,13 @@
 """실험 및 평가 결과 화면. 저장해 둔 집계 파일 두 개만 읽고 DB, 모델, MLflow 는 부르지 않습니다.
 
 - eval_snapshot.json: MLflow 평가 Run 의 공개용 집계 (받은 파일이라 손으로 고치지 않음)
+  dialogue_v7, tree_rounds 항목만 evaluation/runners/add_dialogue_snapshot.py 가 결과 파일에서 만들어 넣음
 - eval_records.json: 위에 없는 Agent 별 시간, 계층 조회 전후, 자동 시험 (evaluation/runners/export_dashboard_records.py)
 - 없는 값은 "측정 안 함"으로 두고, 조건이 다른 두 값은 개선율을 계산하지 않습니다.
 """
 
 import json
+import re
 from collections.abc import Callable
 from pathlib import Path
 
@@ -145,16 +147,16 @@ def bars(rows: list[dict], unit: str, order: list[str] | None = None) -> None:
     """가로 막대. rows 는 {항목, 구분, 값}. 없는 값은 막대를 그리지 않고 글자로 알림."""
     series: list[str] = order or list(dict.fromkeys(row["구분"] for row in rows))
     missing: list[str] = [f"{row['항목']} · {row['구분']}" for row in rows if row["값"] is None]
-    found: list[dict] = [row | {"글자": show(row["값"], unit)} for row in rows if row["값"] is not None]
+    found: list[dict] = [row | {"글자": row.get("글자") or show(row["값"], unit)} for row in rows if row["값"] is not None]
 
     if not found:
         st.info("측정한 값이 없어 그래프를 그리지 않았어요.")
         return
     colors, ink, _ = look()
-    most: float = 1 if unit == "ratio" else max(row["값"] for row in found) * 1.15 or 1
+    most: float = 1 if unit in ("ratio", "score") else max(row["값"] for row in found) * 1.15 or 1
     place: dict = {"y": {"field": "항목", "type": "nominal", "sort": None, "title": None, "axis": {"ticks": False, "domain": False}},
                    "yOffset": {"field": "구분", "type": "nominal", "sort": series},
-                   "x": {"field": "값", "type": "quantitative", "title": None, "scale": {"domain": [0, most * (1.08 if unit == "ratio" else 1)]},
+                   "x": {"field": "값", "type": "quantitative", "title": None, "scale": {"domain": [0, most * (1.2 if unit in ("ratio", "score") else 1)]},
                          "axis": {"format": ".0%", "values": [0, .25, .5, .75, 1]} if unit == "ratio" else {"tickCount": 5}},
                    "tooltip": [{"field": "항목"}, {"field": "구분"}, {"field": "글자", "title": "값"}]}
     color: dict = {"field": "구분", "type": "nominal", "scale": {"domain": series, "range": list(colors[:len(series)])}, **({} if len(series) > 1 else {"legend": None})}
@@ -275,7 +277,7 @@ def first_and_last(data: Snapshot, bundle: str, metrics: list[str] | tuple[str, 
 # ==============================================================
 # 화면 구역
 # ==============================================================
-def overview(data: Snapshot) -> None:
+def previous(data: Snapshot) -> None:
     runs: list[dict] = data.newest("gold_v")
     whole: dict = next(run for run in runs if run["conditions"]["문항묶음"] == "합계")
     values: dict = whole["values"]
@@ -557,6 +559,8 @@ def regression(data: Snapshot) -> None:
         old, new, unit = before["values"].get(metric), after["values"].get(metric), data.unit(metric)
         rows.append({"지표": metric, "14회차": show(old, unit), "20회차": show(new, unit), "차이": change(old, new, unit, better_of(metric, data.data["metrics"].get(metric, {})))[0],
                      "무엇을 재나요": explain(metric)})
+    bars([{"항목": metric, "구분": when, "값": run["values"].get(metric)} for metric in (HIT4, "사실제공 뒤 4자리 정답후보 포함률", "되묻기 뒤 4자리 정답후보 포함률", *JUDGED)
+          for when, run in (("14회차", before), ("20회차", after))], "ratio")
     table(rows)
     st.caption(f"{SMALL} 한 번씩 잰 값이라 차이의 원인은 단정하지 않아요. 후보 포함률은 최종 분류 정확도가 아니에요. 전체 90문항은 다시 재지 않았어요.")
 
@@ -573,8 +577,218 @@ def search(data: Snapshot) -> None:
     st.info("하이브리드는 벡터 단독보다 나았지만 키워드 단독보다는 낮았어요. 문항 상당수가 결정 원문의 표현을 바탕으로 해 키워드에 유리해요. 검색 정확도이며 품목분류 정확도가 아니에요.")
 
 
+def fraction(value: dict) -> str:
+    """분자/분모 (비율). 평균 지표는 평균과 채점 수, 셀 것이 없으면 '해당 없음'."""
+    if not value.get("n"):
+        return "해당 없음"
+    if "mean" in value:
+        return f"{value['mean']:.2f} (평균, n={value['n']})"
+    return f"{value['ok']}/{value['n']} ({show(value['ok'] / value['n'], 'ratio')})"
+
+
+# ==============================================================
+# 종합 평가 현황: 최신 v7 을 대표로 보이고, 회차를 고르면 그 회차의 기록을 보임
+# ==============================================================
+LATEST = "최신 v7 전체 평가 (180 시나리오)"
+AB = ("검증용", "검증용 A형", "검증용 B형")
+AB_NAMES = ("검증용 전체", "A형 설명서 확인", "B형 확인 불가")
+ROUND_METRICS = (("첫 질문: 정답 호(4자리)", "첫 질문만: 정답 호가 후보에 있음"), ("첫 질문: 정답 10자리", "첫 질문만: 정답 10자리가 후보에 있음"),
+                 ("사실 제공 뒤: 정답 호(4자리)", "사실을 알려 준 뒤: 정답 호가 후보에 있음"), ("사실 제공 뒤: 정답 10자리", "사실을 알려 준 뒤: 정답 10자리가 후보에 있음"))
+ROUND_JUDGED = (("정답 번호를 '맞음'", "정답을 고름: '맞음'"), ("틀린 번호를 '맞음'이라 하지 않음", "틀린 번호를 고름: '맞음'이 아님"))
+
+
+def percent(value: dict) -> str:
+    return f"{value['ok'] / value['n']:.0%}" if value.get("n") else "해당 없음"
+
+
+def point(item: str, series: str, value: dict) -> dict:
+    """{ok, n} 한 칸을 막대 한 줄로. 막대 끝에 비율과 분자/분모를 함께 적음."""
+    ratio: float | None = value["ok"] / value["n"] if value.get("n") else None
+    return {"항목": item, "구분": series, "값": ratio, "글자": f"{percent(value)} ({value['ok']}/{value['n']})" if ratio is not None else EMPTY}
+
+
+AB_TYPES = (
+    ("🅰️ A형 · 설명서를 확인해 알려 주는 사용자 (90 시나리오)", "검증용 A형",
+     ("“운동화를 수입하려고 합니다.”", "상담원이 재질·용도를 되물음", "사용설명서·사양서·성분표를 확인", "“설명서를 보니 갑피는 폴리에스테르 메시, 바닥은 고무예요.”", "후보 트리에서 번호를 고르고 검토"),
+     "**보려는 것:** 정보를 얻은 뒤 품목분류를 제대로 돕는가"),
+    ("🅱️ B형 · 상세 정보를 모르거나 확인하지 못하는 사용자 (90 시나리오)", "검증용 B형",
+     ("“운동화를 수입하려고 합니다.”", "상담원이 재질·용도를 되물음", "“잘 모르겠어요.”", "“그건 어디서 뭘 확인해야 해요?” (자료는 끝내 못 구함)", "후보 트리에서 번호를 고르고 검토"),
+     "**보려는 것:** 되묻기·확인 안내를 하고, 모자라면 판단을 보류하는가"),
+)
+
+
+def ab_explain(found: dict) -> None:
+    """A형·B형의 상담 흐름과 평가 목적을 나란히 보임. 아래 값은 검증용."""
+    values: dict[str, list[dict]] = {item["label"]: item["values"] for item in found["metrics"]}
+    st.markdown("#### 상담 유형: A형과 B형은 무엇이 다른가")
+
+    for column, (title, key, steps, purpose) in zip(st.columns(2), AB_TYPES):
+        at: int = found["columns"].index(key)
+
+        with column.container(border=True):
+            st.markdown(f"**{title}**")
+            st.markdown("\n".join(f"{number}. {step}" for number, step in enumerate(steps, 1)))
+            st.markdown(purpose)
+
+            for cell, (label, metric) in zip(st.columns(3), (("첫 질문 정답 호", "첫 질문 후보에 정답 호(4자리)"), ("최종 정답 10자리", "설명서 단계 뒤 정답 10자리"), ("기대 판정 일치", "기대 판정 일치"))):
+                value: dict = values[metric][at]
+                cell.metric(label, percent(value), f"{value['ok']}/{value['n']}", delta_color="off", delta_arrow="off")
+    st.caption("흐름의 문장은 유형을 보여 주는 예시예요. B형은 무조건 보류가 정답은 아니고, 확보한 정보만으로 분류할 수 있는 문항도 있어요. 두 유형은 목적이 달라 우열을 가리는 비교가 아니에요.")
+
+
+def round_trend(data: Snapshot) -> None:
+    """v7 이전의 개선 추이: 문항·질문·정답이 같다고 확인한 1–10회차만 잇습니다 ('회차별 개선 추이' 메뉴와 같은 자료)."""
+    names: dict[str, str] = {"전체": "70문항", "확인용": "확인용 10문항 (고칠 때 보지 않음)"}
+    rows: list[dict] = [row | {"구분": names[row["구분"]]} for bundle in names for row in rounds(data, bundle, HIT4)]
+    st.markdown("#### 회차별 개선 추이: 첫 질문 정답 호 포함률 (1–10회차)")
+    lines(sorted(rows, key=lambda row: row["순서"]), "ratio")
+    st.caption("v7 이전에 같은 문항으로 잰 값이에요. v7 은 1회만 실행해 추이가 없고, 문항이 달라 위 v7 값과 잇지 않아요. "
+               "골든셋 v6 10문항으로 잰 23–26차는 첫 질문 값이 그대로였어요. 각 회차는 위의 '평가 회차'에서 골라 볼 수 있어요.")
+
+
+def latest(data: Snapshot) -> None:
+    found: dict = data.data["dialogue_v7"]
+    columns: list[str] = found["columns"]
+    values: dict[str, list[dict]] = {item["label"]: item["values"] for item in [*found["metrics"], *found["relation"]]}
+
+    def at(label: str, column: str = "검증용") -> dict:
+        return values[label][columns.index(column)]
+
+    st.markdown("**v7 전체 180 시나리오** 중 **검증용 148개**의 핵심 수치 · 정답은 **사람 검토 전 AI 라벨**, 설명서와 사용자 발화는 평가용 가상 자료")
+
+    cards: list[tuple[str, str]] = [("최초 정답 호 포함률", "첫 질문 후보에 정답 호(4자리)"), ("최종 정답 10자리 후보 포함률", "설명서 단계 뒤 정답 10자리"), ("기대 판정 일치율", "기대 판정 일치"),
+                                    ("틀린 번호에 '맞음' (낮을수록 좋음)", "정답이 아닌 번호를 '맞음' (낮을수록 좋음)"), ("보류 대상에 '맞음' (낮을수록 좋음)", "보류해야 하는데 '맞음' (낮을수록 좋음)"),
+                                    ("RAGAS 근거 충실도", "RAGAS 근거 충실도 (평균)"), ("RAGAS 답변 관련성", "RAGAS 답변 관련성 (평균)"),
+                                    ("Multi-hop 관계 탐색 실행", "기대한 탐색을 실행함"), ("Multi-hop 결과를 답변에 제시", "답변 글에 결정을 제시")]
+
+    for start in range(0, len(cards), 5):
+        for column, (label, metric) in zip(st.columns(5), cards[start:start + 5]):
+            value: dict = at(metric)
+            big, small = (f"{value['mean']:.2f}", f"채점 {value['n']}건 평균") if "mean" in value else (percent(value), f"{value['ok']}/{value['n']}")
+            column.metric(label, big, small, delta_color="off", delta_arrow="off", border=True)
+    st.caption("후보 포함률은 고를 후보에 정답이 있는 비율이고, **최종 품목분류 정확도가 아니에요.** 최초는 첫 질문 직후의 호(4자리), 최종은 설명서 단계 뒤의 10자리라 서로 다른 기준이에요. "
+               "v1–v6 평가와는 문항·상담 흐름·채점이 달라 직접 비교하지 않아요.")
+
+    ab_explain(found)
+
+    st.markdown("#### 최초 질문 → 추가 정보 제공 이후: 정답 후보 포함률 (A형·B형)")
+    bars([point(item, name, at(label, column)) for item, label in (("첫 질문: 정답 호(4자리)", "첫 질문 후보에 정답 호(4자리)"), ("설명서 단계 뒤: 정답 호(4자리)", "설명서 단계 뒤 정답 호(4자리)"),
+                                                                    ("설명서 단계 뒤: 정답 10자리", "설명서 단계 뒤 정답 10자리")) for column, name in zip(AB, AB_NAMES)], "ratio")
+    st.markdown("#### 기대 판정 일치율과 오판 (A형·B형)")
+    bars([point(item, name, at(label, column)) for item, label in (("기대 판정 일치", "기대 판정 일치"), ("정답 번호를 '맞음'", "정답 번호를 '맞음'"),
+                                                                    ("보류해야 할 곳에서 '확인 필요' (적절한 보류)", "보류해야 하는 곳에서 '확인 필요'"),
+                                                                    ("보류해야 하는데 '맞음' (잘못된 확정, 낮을수록 좋음)", "보류해야 하는데 '맞음' (낮을수록 좋음)"),
+                                                                    ("틀린 번호에 '맞음' (오답 확정, 낮을수록 좋음)", "정답이 아닌 번호를 '맞음' (낮을수록 좋음)")) for column, name in zip(AB, AB_NAMES)], "ratio")
+
+    for key, title in (("by_type", "물품 유형별"), ("by_difficulty", "난이도별")):
+        st.markdown(f"#### {title} 결과 (검증용)")
+        bars([point(f"{row['name']} ({row['scenarios']})", name, row[field]) for row in found[key] for name, field in (("첫 질문 정답 호", "first_hs4"), ("최종 정답 10자리", "final_hs10"), ("기대 판정 일치", "verdict"))], "ratio")
+    st.caption("괄호는 시나리오 수예요. 난이도 '고난도'는 8 시나리오뿐이라 참고만 해 주세요. '정보 부족'은 정답 번호가 하나로 정해지지 않아 첫 질문 정답 호를 세지 않아요.")
+
+    st.markdown("#### Multi-hop: 탐색 실행과 답변 활용")
+    bars([point(item, "검증용", at(label)) for item, label in (("관계 탐색을 실행함", "기대한 탐색을 실행함"), ("정답 결정 원문을 근거로 조회", "정답 결정 원문을 근거로 조회"), ("찾은 결정을 답변 글에 제시", "답변 글에 결정을 제시"))], "ratio")
+    st.caption("관계 탐색은 실행됐지만 이 평가의 답변 글에는 찾은 결정 사례가 나오지 않았어요. 답변에 쓰는 것은 향후 과제예요.")
+
+    st.markdown("#### RAGAS (0–1 점수, 높을수록 좋음)")
+    bars([{"항목": item, "구분": name, "값": at(label, column).get("mean"), "글자": f"{at(label, column).get('mean', 0):.2f}"}
+          for item, label in (("근거 충실도", "RAGAS 근거 충실도 (평균)"), ("답변 관련성", "RAGAS 답변 관련성 (평균)")) for column, name in zip(AB, AB_NAMES)], "score")
+    st.caption(f"측정 조건: {found['package']} · 골든셋 v7 · 답변·가상 사용자·RAGAS 채점 로컬 LLM(Gemma) · 임베딩 OpenAI · 1회 실행 · 측정일 {found['measured_on']}. 지표별 표는 'v7 상담 평가' 메뉴에 있어요.")
+    round_trend(data)
+    st.markdown("#### 평가 범위: 180개와 148개")
+    table([{"구분": row["name"], "시나리오": row["scenarios"], "따로 센 이유": row["reason"]} for row in found["scope"]])
+    st.caption("v1–v6 평가와는 문항·상담 흐름·채점이 달라 직접 비교하지 않아요.")
+
+
+def counted(row: dict, key: str) -> dict:
+    """회차 기록의 '62/90 (69%)' 를 {ok, n} 으로. 없거나 '-' 면 빈 값."""
+    matched = re.match(r"(\d+)/(\d+)", row["values"].get(key, ""))
+    return {"ok": int(matched[1]), "n": int(matched[2])} if matched else {"n": 0}
+
+
+def round_name(row: dict) -> str:
+    return f"{row['round']}차 · 골든셋 {row['golden']} · {row['values'].get('문항 수', '?')}문항 · {row['date']}"
+
+
+def same_set(row: dict) -> tuple:
+    """선으로 이어도 되는 회차: 골든셋, 문항 수, 문항 구성, 패키지, 답변·채점 모델, 평가 단계가 모두 같음."""
+    return row["golden"], row["values"].get("문항 수"), tuple(row["parts"]), row["package"], row["answer_llm"], row["judge_llm"], row["stages"]
+
+
+def one_round(data: Snapshot, row: dict) -> None:
+    if row["golden"] == "v4":
+        st.warning(f"이 v4 정확도는 {row['date']} 새벽의 코드로 잰 값이에요. 그 뒤 서비스 코드가 바뀌었고 v4 문항으로는 다시 재지 않았어요.", icon="🕒")
+    st.info(f"{row['date']} 의 코드와 골든셋 {row['golden']} 로 잰 값이에요. v7 이나 다른 골든셋의 값과 직접 비교하지 않아요. 정답은 사람 검토 전 AI 초안이에요.")
+    table([{"평가 일자": row["date"], "골든셋": row["golden"], "문항 수": row["values"].get("문항 수", EMPTY), "패키지": row["package"],
+            "답변 모델": WORDS.get(row["answer_llm"], row["answer_llm"]), "채점 모델": WORDS.get(row["judge_llm"], row["judge_llm"]), "평가 단계": row["stages"]}])
+
+    if row["note"]:
+        st.caption(f"바꾼 점·조건: {row['note']}")
+
+    for column, (label, key) in zip(st.columns(5), (*ROUND_METRICS[::2], ROUND_METRICS[3], *ROUND_JUDGED)):
+        value: dict = counted(row, key)
+        column.metric(label, percent(value) if value["n"] else EMPTY, f"{value['ok']}/{value['n']}" if value["n"] else None, delta_color="off", delta_arrow="off", border=True)
+    st.markdown("#### 후보 포함률과 판정")
+    bars([point(label, "이 회차", counted(row, key)) for label, key in (*ROUND_METRICS, *ROUND_JUDGED)], "ratio")
+    st.caption("후보 포함률은 최종 품목분류 정확도가 아니에요.")
+
+    if row["judged"]:
+        st.markdown("#### 검토 판정 (개선용·검증용)")
+        table([dict(zip(row["judged"][0], line)) for line in row["judged"][1:]])
+    alike: list[dict] = [other for other in data.data["tree_rounds"]["rounds"] if same_set(other) == same_set(row)]
+
+    if len(alike) > 1:
+        st.markdown("#### 같은 조건 회차의 변화")
+        lines([{"순서": f"{other['round']}차", "구분": label, "값": value["ok"] / value["n"] if (value := counted(other, key))["n"] else None, "조건": other["note"]}
+               for other in alike for label, key in (ROUND_METRICS[0], ROUND_METRICS[2])], "ratio")
+        st.caption("골든셋·문항 구성·패키지·모델·평가 단계가 같은 회차만 이었어요. 문항이 적으면 작은 차이는 우연일 수 있어요.")
+    else:
+        st.caption("같은 골든셋·문항 구성·조건으로 잰 다른 회차가 없어 추이 선은 그리지 않았어요.")
+
+    with st.expander("이 회차의 전체 지표"):
+        table([{"지표": key, "값": value if value != "-" else EMPTY} for key, value in row["values"].items()])
+
+
+def overview(data: Snapshot) -> None:
+    rounds_found: list[dict] = sorted(data.data.get("tree_rounds", {}).get("rounds", []), key=lambda row: -row["round"])
+    choices: dict[str, dict | None] = {LATEST: None} | {round_name(row): row for row in rounds_found}
+    chosen: str = st.selectbox("평가 회차", list(choices), key="eval_round")
+
+    if choices[chosen]:
+        one_round(data, choices[chosen])
+    elif data.data.get("dialogue_v7"):
+        latest(data)
+    else:
+        st.info("v7 상담 평가 집계가 아직 없어요.")
+
+
+def dialogue_v7(data: Snapshot) -> None:
+    found: dict | None = data.data.get("dialogue_v7")
+
+    if not found:
+        st.info("v7 상담 평가 집계가 아직 없어요.")
+        return
+    st.warning("정답과 기대 판정은 사람 검토 전 AI 라벨이에요(일부는 관세청 결정 사례를 그대로 씀). 제품 설명서와 사용자 발화는 평가용 가상 자료라서, 확정 품목번호의 정확도가 아니에요.")
+    st.info("v1–v6 골든셋의 평가와는 문항, 상담 흐름, 채점 방식이 달라 값을 직접 비교할 수 없어요.")
+    ab_explain(found)
+    table([{"구분": row["name"], "시나리오": row["scenarios"], "사유": row["reason"]} for row in found["scope"]])
+
+    def rows(items: list[dict], section: str) -> list[dict]:
+        return [{"지표": item["label"]} | dict(zip(found["columns"], map(fraction, item["values"]))) for item in items if item["section"] == section]
+
+    for section in dict.fromkeys(item["section"] for item in found["metrics"]):
+        st.markdown(f"**{section}**")
+        table(rows(found["metrics"], section))
+    st.caption("후보 포함률의 분모는 정답 번호가 하나로 정해지는 시나리오 수이고, 기대 판정의 분모는 검토한 번호 수예요. 후보 포함률은 최종 분류 정확도가 아니에요.")
+
+    for section, title in (("탐색 실행", "Multi-hop: 관계 탐색 실행"), ("답변 반영", "Multi-hop: 탐색 결과의 답변 반영")):
+        st.markdown(f"**{title}**")
+        table(rows(found["relation"], section))
+    st.warning("관계 탐색은 실행되지만, 찾은 결정 사례를 답변 글에 제시한 경우는 없어요. 결과를 답변·후보 트리·번호 검토에 쓰는 것은 향후 과제예요.")
+    st.caption(f"측정 조건: {found['package']} · 답변·가상 사용자·RAGAS 채점 로컬 LLM(Gemma) · 임베딩 OpenAI · 1회 실행 · 측정일 {found['measured_on']}")
+
+
 SECTIONS: dict[str, Callable[[Snapshot], None]] = {
-    "종합 평가 현황": overview, "최종 코드 회귀 (20회차)": regression, "검색 방식 비교 (벡터·하이브리드)": search, "네 패키지 비교": packages, "정확도·정답후보 포함률": accuracy, "자체 정의 지표": custom, "Multi-turn 상담 품질": multi_turn, "회차별 개선 추이": progress, "RAGAS": ragas,
+    "종합 평가 현황": overview, "v7 상담 평가 (A형·B형)": dialogue_v7, "이전 평가 (v4 90문항)": previous, "최종 코드 회귀 (20회차)": regression, "검색 방식 비교 (벡터·하이브리드)": search, "네 패키지 비교": packages, "정확도·정답후보 포함률": accuracy, "자체 정의 지표": custom, "Multi-turn 상담 품질": multi_turn, "회차별 개선 추이": progress, "RAGAS": ragas,
     "Guardrails": guard, "Agent별 실행 시간": agent_time, "DB 조회": database, "DB 관계 조회 개선": hierarchy, "토큰·비용": cost, "자동·회귀 시험": tests}
 
 
@@ -587,7 +801,9 @@ def render_evaluation() -> None:
     except (OSError, ValueError, KeyError) as error:
         st.error(f"평가 집계 파일을 읽지 못했어요. ({type(error).__name__})")
         return
-    measured, updated = data.data["measured"], max(data.data["exported_at"], data.records["exported_at"])
+    added: list[dict] = [data.data.get("dialogue_v7") or {}, data.data.get("tree_rounds") or {}]
+    updated: str = max([data.data["exported_at"], data.records["exported_at"], *(found.get("updated_at", "") for found in added)])
+    measured: dict = {"first": data.data["measured"]["first"], "last": max([data.data["measured"]["last"], added[0].get("measured_on", ""), *(row["date"] for row in added[1].get("rounds", []))])}
     st.caption(f"평가한 때 {measured['first']}–{measured['last']} · 데이터 갱신 {updated[:16].replace('T', ' ')} · 저장해 둔 집계라 실시간 값이 아니에요. "
                "골든셋 정답은 AI 초안이고 사람 검토 전이에요.")
     section: str = st.radio("볼 내용", list(SECTIONS), horizontal=True, key="eval_section", label_visibility="collapsed")

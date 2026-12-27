@@ -89,7 +89,7 @@ def run_package(package: str, items: list[dict], repeat: int, llm: str) -> list[
                 "needs_search": bool(want & {"classify", "tariff", "compare"}), "searched": searches(found), "goods": found.goods, "no_intent": not getattr(found, "intents", None),
                 "seconds": round(time.perf_counter() - started, 2)}
 
-    with ThreadPoolExecutor(2 if llm == "local" else 8) as pool:       # 로컬 서버는 동시에 두 건까지
+    with ThreadPoolExecutor(2 if llm == "local" else 8) as pool:       # 혜미 GPU 서버는 동시에 두 건까지
         return list(pool.map(one, [item for item in items for _ in range(repeat)]))
 
 

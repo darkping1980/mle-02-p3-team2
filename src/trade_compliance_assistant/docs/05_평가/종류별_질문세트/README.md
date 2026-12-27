@@ -68,8 +68,8 @@ uv run python -m trade_compliance_assistant.tools.kind_question_set build   # �
 | `DELETED` 결정 | 1건 (연번 546) | 정답 원천·질문에 쓰지 않아요 |
 | `REPLACED` 결정 | 4건 (연번 2→231, 14→164, 46→61·65, 176→322) | 정답 원천에 쓰지 않아요. 같은 물품을 물으면 후속 연번의 결정을 정답으로 봐요 |
 | 확정 품목 `CURRENT_MATCH = NOT_FOUND` | 61개 품목 | 현행 HSK 2026 표에 없는 확정 번호는 정답으로 쓰지 않으므로 그 결정은 문항에서 빼요 |
-| 확정 품목 `HS6_ONLY` | 60개 품목 | 6자리까지만 현행 표와 같으므로 정답을 HS6로 두고 HSK 10자리는 비운다 (이 세트에서는 연속형 KQ-CONV-005 스마트워치) |
-| 확정 품목 `EXACT` | 619개 품목 | HS6와 HSK 10자리를 모두 정답 기록에 둔다 (채점은 HS6) |
+| 확정 품목 `HS6_ONLY` | 60개 품목 | 6자리까지만 현행 표와 같으므로 정답을 HS6로 두고 HSK 10자리는 비워요 (이 세트에서는 연속형 KQ-CONV-005 스마트워치) |
+| 확정 품목 `EXACT` | 619개 품목 | HS6와 HSK 10자리를 모두 정답 기록에 둬요 (채점은 HS6) |
 
 빌더는 위 방침을 어기는 초안을 오류로 막아요(시험 `test_inactive_and_missing_codes_are_rejected`).
 

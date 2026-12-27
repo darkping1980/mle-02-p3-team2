@@ -1,4 +1,4 @@
-"""안전 검사 모델 비교: 서비스의 검사 문구를 그대로 두고 모델만 OpenAI 와 로컬 LLM 으로 바꿔 봅니다. 서비스 설정은 바꾸지 않습니다.
+"""안전 검사 모델 비교: 서비스의 검사 문구를 그대로 두고 모델만 OpenAI 와 원격 LLM 으로 바꿔 봅니다. 서비스 설정은 바꾸지 않습니다.
 
     질문 검사   막아야 할 질문과 통과해야 할 질문 (비교셋)
     문서 검사   실제 상담에서 모델에 보낸 자료 그대로(통과)와, 그 가운데에 지시문 한 줄을 넣은 것(차단). 코드 검사는 빼고 모델만 봄
@@ -95,7 +95,7 @@ def main() -> None:
 
     load_project_environment()
     if run(rows[:1], True)[0]["verdict"] == "검사 실패":                # 접속 설정이 틀리면 전체를 돌리기 전에 멈춤
-        raise SystemExit("로컬 LLM 검사가 되지 않아 비교를 멈춰요.")
+        raise SystemExit("원격 LLM 검사가 되지 않아 비교를 멈춰요.")
     found: dict[str, list[dict]] = {"OpenAI": run(rows, False), "로컬 LLM": run(rows, True)}
     folder: Path = RESULTS / f"{date.today():%Y%m%d}_안전검사_모델비교_{1 + sum('_안전검사_모델비교_' in path.name for path in RESULTS.iterdir())}번째"
     folder.mkdir()

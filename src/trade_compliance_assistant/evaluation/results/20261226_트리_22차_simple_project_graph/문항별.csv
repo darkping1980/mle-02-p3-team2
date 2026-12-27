@@ -1,0 +1,11 @@
+﻿id,hidden,group,question,gold,error,tree,first_heading,first_hs10,first_headings,first_seconds,unknown_heading,unknown_hs10,unknown_headings,unknown_seconds,facts_heading,facts_hs10,facts_headings,facts_seconds,reask_heading,reask_hs10,reask_headings,reask_seconds,first_found,reask_questions,reask_searched,settled
+G06,,확인용,검사기기에 들어가는 확대용 렌즈예요. HS 코드는 무엇인가요?,9001903000,,True,True,True,5,28.3,True,True,5,12.5,True,True,4,14.0,True,True,4,12.8,9002 9001 9033 9006 9013,4,True,False
+G12,,확인용,파충류에게 먹이는 칼슘 보충제예요. HS 코드는 무엇인가요?,2309902010/2309901099,,True,True,True,5,14.0,True,True,5,15.2,True,True,8,18.6,True,True,8,18.6,2309 2106 2835 2836 3105,4,True,False
+G21,,확인용,물건을 넣어 두는 접이식 수납함이에요. HS 코드와 관세율은 무엇인가요?,6307909000,,True,True,True,8,20.4,True,True,8,23.3,True,True,5,20.6,True,True,7,19.4,3923 3924 3926 4202 6307 7326 4415 4421,4,True,False
+G28,,확인용,트레일러 전원을 연결하는 커넥터예요. HS 코드와 관세율은 무엇인가요?,8536699000,,True,True,True,6,15.5,True,True,7,15.3,True,True,7,18.5,True,True,6,16.6,8536 8544 8708 8538 8716 8547,4,True,False
+M09,,확인용,캔에 든 코코넛 밀크예요. HS 코드는 무엇인가요?,2106909099,,True,True,True,4,12.9,True,True,4,13.6,True,True,5,14.8,True,True,5,14.0,2106 2202 2008 1513,4,True,False
+M12,,확인용,복합기의 폐토너를 비워 담는 봉투 키트예요. HS 코드는 무엇인가요?,3923210000,,True,True,True,7,20.7,True,True,5,18.0,True,True,7,23.6,True,True,6,18.8,3923 4819 3926 4823 6307 8422 8443,4,True,False
+M15,,확인용,귀걸이 같은 장신구를 걸어 두는 회전 진열대예요. HS 코드는 무엇인가요?,4421999090,,True,True,True,6,18.0,True,True,5,17.0,True,True,7,17.3,False,False,6,15.7,9403 8306 9405 3926 4421 9620,4,True,False
+M21,,확인용,행사에서 목에 걸어 주는 메달이에요. HS 코드와 관세율은 무엇인가요?,7117900000,,True,True,True,8,17.2,True,True,8,21.1,True,True,5,19.7,True,True,7,21.4,7113 7117 9505 7118 7114 7116 7326 8306,3,True,False
+U09,,확인용,야자 술이에요. HS 코드와 관세율은 무엇인가요?,2208909000,,True,True,True,5,10.2,True,True,5,10.7,True,True,5,11.7,True,True,5,11.5,2206 2208 2207 2203 2202,4,True,False
+U13,,확인용,참나무 마루판이에요. HS 코드는 무엇인가요?,4407910000,,True,True,True,8,16.5,True,True,8,15.8,True,True,8,18.0,True,True,8,17.1,4409 4418 4407 4412 4410 4411 3925 6802,4,True,False

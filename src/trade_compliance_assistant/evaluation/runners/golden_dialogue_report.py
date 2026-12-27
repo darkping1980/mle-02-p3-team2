@@ -89,7 +89,7 @@ def summary_markdown(package: str, records: list[dict], options: dict) -> str:
               "## RAGAS", "", "| 지표 | 평균 |", "|---|---|",
               *(f"| {name} | {mean([r.get(name) for r in records])} |" for name in RAGAS_NAMES), "",
               f"- 채점 실패 문항: {sum(bool(r.get('ragas_error')) for r in records)}",
-              f"- 출력이 잘린 문항(로컬 채점): {sum(bool(r.get('ragas_truncated')) for r in records)}", ""]
+              f"- 출력이 잘린 문항(원격 채점): {sum(bool(r.get('ragas_truncated')) for r in records)}", ""]
     stopped: list[str] = [f"- {r['id']}: {r['stopped'] or r['error']}" for r in records if r["stopped"] or r["error"]]
     if stopped:
         lines += ["## 멈추거나 오류가 난 문항", "", *stopped, ""]

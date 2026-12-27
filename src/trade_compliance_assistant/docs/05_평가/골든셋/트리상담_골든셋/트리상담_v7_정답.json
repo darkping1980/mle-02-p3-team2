@@ -1,0 +1,5573 @@
+{
+ "version": "v7",
+ "source": "현행 HSK, 관세청 품목분류 변경고시, v6 재사용",
+ "license": "공개 가능한 고시·품목명과 직접 만든 설명",
+ "review": "AI 검토(사람 검토 전)",
+ "items": [
+  {
+   "id": "A01",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "와인·음료",
+   "heading": "2204",
+   "hs4": [
+    "2204"
+   ],
+   "hs6": "220421",
+   "hs10": [
+    "2204211000"
+   ],
+   "needed_facts": [
+    "원료",
+    "색과 종류",
+    "용기"
+   ],
+   "rivals": [
+    {
+     "code": "2204100000",
+     "name": "발포성 와인"
+    },
+    {
+     "code": "2204212000",
+     "name": "백포도주"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2204211000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 22042 그 밖의 포도주와 알코올 첨가에 따라 발효를 중지한 포도즙 > 220421 2리터 이하의 용기에 넣은 것 > 2204211000 붉은 포도주"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "2204211000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2204211000",
+     "picked": "2204211000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A02",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "와인·음료",
+   "heading": "2204",
+   "hs4": [
+    "2204"
+   ],
+   "hs6": "220410",
+   "hs10": [
+    "2204100000"
+   ],
+   "needed_facts": [
+    "원료",
+    "종류"
+   ],
+   "rivals": [
+    {
+     "code": "2204212000",
+     "name": "거품 없는 백포도주"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2204100000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 220410 발포성(發泡性) 포도주 > 2204100000 발포성(發泡性) 포도주"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "2204100000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2204100000",
+     "picked": "2204100000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A03",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "식품",
+   "heading": "0901",
+   "hs4": [
+    "0901"
+   ],
+   "hs6": "090121",
+   "hs10": [
+    "0901210000"
+   ],
+   "needed_facts": [
+    "가공",
+    "카페인"
+   ],
+   "rivals": [
+    {
+     "code": "0901220000",
+     "name": "카페인 제거"
+    },
+    {
+     "code": "0901110000",
+     "name": "볶지 않은 생두"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "0901210000": "0901 커피(볶았는지, 카페인을 제거했는지에 상관없다), 커피의 껍데기와 껍질, 커피를 함유한 커피 대용물(커피의 포함비율은 상관없다) > 09012 커피(볶은 것으로 한정한다) > 090121 카페인을 제거하지 않은 것 > 0901210000 카페인을 제거하지 않은 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "0901210000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "0901210000",
+     "picked": "0901210000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A04",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "식품",
+   "heading": "1902",
+   "hs4": [
+    "1902"
+   ],
+   "hs6": "190230",
+   "hs10": [
+    "1902301010"
+   ],
+   "needed_facts": [
+    "면",
+    "구성",
+    "종류"
+   ],
+   "rivals": [
+    {
+     "code": "1902301090",
+     "name": "라면이 아닌 인스턴트 면"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "1902301010": "1902 파스타[조리한 것인지 또는 육(肉)이나 그 밖의 물품으로 속을 채운 것인지에 상관없으며 스파게티ㆍ마카로니ㆍ누들ㆍ라자니아(lasagne)ㆍ뇨키(gnocchi)ㆍ라비올리(ravioli)ㆍ카넬로니(cannelloni) 등과 같이 그 밖의 방법으로 조제한 것을 포함한다]와 쿠스쿠스(couscous)(조제한 것인지에 상관없다) > 190230 그 밖의 파스타 > 19023010 인스탄트 면류 > 1902301010 라면"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "1902301010": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "1902301010",
+     "picked": "1902301010",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A05",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "식품",
+   "heading": "2103",
+   "hs4": [
+    "2103"
+   ],
+   "hs6": "210310",
+   "hs10": [
+    "2103100000"
+   ],
+   "needed_facts": [
+    "원료",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "2103909030",
+     "name": "혼합 조미료"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2103100000": "2103 소스와 소스용 조제품, 혼합조미료, 겨자의 고운 가루ㆍ거친 가루와 조제한 겨자 > 210310 간장 > 2103100000 간장"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "2103100000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2103100000",
+     "picked": "2103100000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A06",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "식품",
+   "heading": "1509",
+   "hs4": [
+    "1509"
+   ],
+   "hs6": "150920",
+   "hs10": [
+    "1509200000"
+   ],
+   "needed_facts": [
+    "종류",
+    "가공"
+   ],
+   "rivals": [
+    {
+     "code": "1509900000",
+     "name": "정제 올리브유"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "1509200000": "1509 올리브유와 그 분획물(정제했는지에 상관없으며 화학적으로 변성 가공한 것은 제외한다) > 150920 엑스트라 버진 올리브유 > 1509200000 엑스트라 버진 올리브유"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "1509200000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "1509200000",
+     "picked": "1509200000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "신발",
+   "heading": "6404",
+   "hs4": [
+    "6404"
+   ],
+   "hs6": "640411",
+   "hs10": [
+    "6404110000"
+   ],
+   "needed_facts": [
+    "용도",
+    "갑피",
+    "바닥"
+   ],
+   "rivals": [
+    {
+     "code": "640399",
+     "name": "갑피가 가죽"
+    },
+    {
+     "code": "640299",
+     "name": "갑피가 고무·플라스틱"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6404110000": "6404 신발류[바깥 바닥을 고무ㆍ플라스틱ㆍ가죽ㆍ콤퍼지션 레더(composition leather)로 만들고, 갑피(甲皮)를 방직용 섬유재료로 만든 것으로 한정한다] > 64041 신발류(바깥 바닥을 고무나 플라스틱으로 만든 것으로 한정한다) > 640411 스포츠용 신발류, 테니스화ㆍ농구화ㆍ체조화ㆍ훈련화나 이와 유사한 것 > 6404110000 스포츠용 신발류, 테니스화ㆍ농구화ㆍ체조화ㆍ훈련화나 이와 유사한 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "6404110000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6404110000",
+     "picked": "6404110000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A08",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "의류",
+   "heading": "6109",
+   "hs4": [
+    "6109"
+   ],
+   "hs6": "610910",
+   "hs10": [
+    "6109101000"
+   ],
+   "needed_facts": [
+    "원단",
+    "소재"
+   ],
+   "rivals": [
+    {
+     "code": "6109901010",
+     "name": "인조섬유"
+    },
+    {
+     "code": "6205200000",
+     "name": "직물 셔츠"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6109101000": "6109 티셔츠ㆍ싱글리트(singlet)와 그 밖의 조끼(메리야스 편물이나 뜨개질 편물로 한정한다) > 610910 면으로 만든 것 > 6109101000 티셔츠"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6109101000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6109101000",
+     "picked": "6109101000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A09",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "의류",
+   "heading": "6203",
+   "hs4": [
+    "6203"
+   ],
+   "hs6": "620342",
+   "hs10": [
+    "6203421000"
+   ],
+   "needed_facts": [
+    "원단",
+    "대상"
+   ],
+   "rivals": [
+    {
+     "code": "620462",
+     "name": "여성용"
+    },
+    {
+     "code": "6103420000",
+     "name": "편물 바지"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6203421000": "6203 남성용이나 소년용 슈트ㆍ앙상블(ensemble)ㆍ재킷ㆍ블레이저(blazer)ㆍ긴 바지ㆍ가슴받이와 멜빵이 있는 바지ㆍ짧은 바지(breeches)ㆍ반바지(shorts)(수영복은 제외한다) > 62034 긴 바지ㆍ가슴받이와 멜빵이 있는 바지ㆍ짧은 바지(breeches)ㆍ반바지(shorts) > 620342 면으로 만든 것 > 6203421000 데님의 것(청바지를 포함한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6203421000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6203421000",
+     "picked": "없음",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "의류",
+   "heading": "6115",
+   "hs4": [
+    "6115"
+   ],
+   "hs6": "611595",
+   "hs10": [
+    "6115950000"
+   ],
+   "needed_facts": [
+    "원단",
+    "소재"
+   ],
+   "rivals": [
+    {
+     "code": "6115960000",
+     "name": "합성섬유"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6115950000": "6115 팬티호스(panty hose)ㆍ타이츠(tights)ㆍ스타킹과 그 밖의 양말류[단계압박 양말류(예: 정맥류 치료용 스타킹)와 바닥을 대지 않은 신발류를 포함하며, 메리야스 편물이나 뜨개질 편물로 한정한다] > 61159 기타 > 611595 면으로 만든 것 > 6115950000 면으로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6115950000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6115950000",
+     "picked": "6115950000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "3924",
+   "hs4": [
+    "3924"
+   ],
+   "hs6": "392410",
+   "hs10": [
+    "3924100000"
+   ],
+   "needed_facts": [
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "3923100000",
+     "name": "운송·포장용 상자"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3924100000": "3924 플라스틱으로 만든 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ위생용품ㆍ화장용품 > 392410 식탁용품과 주방용품 > 3924100000 식탁용품과 주방용품"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3924100000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3924100000",
+     "picked": "3924100000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A12",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "7323",
+   "hs4": [
+    "7323"
+   ],
+   "hs6": "732393",
+   "hs10": [
+    "7323930000"
+   ],
+   "needed_facts": [
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "7323940000",
+     "name": "법랑 철강"
+    },
+    {
+     "code": "761510",
+     "name": "알루미늄"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "7323930000": "7323 철강으로 만든 식탁용품ㆍ주방용품이나 그 밖의 가정용품과 이들의 부분품, 철강의 울, 철강으로 만든 용기 세정용구와 세정용이나 폴리싱(polishing)용 패드ㆍ글러브(glove)와 이와 유사한 것 > 73239 기타 > 732393 스테인리스강으로 만든 것 > 7323930000 스테인리스강으로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "7323930000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "7323930000",
+     "picked": "7323930000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A13",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "9603",
+   "hs4": [
+    "9603"
+   ],
+   "hs6": "960321",
+   "hs10": [
+    "9603210000"
+   ],
+   "needed_facts": [
+    "종류",
+    "재질"
+   ],
+   "rivals": [
+    {
+     "code": "8509801000",
+     "name": "전동 기기"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9603210000": "9603 비ㆍ브러시(기계ㆍ기구ㆍ차량 등의 부분품을 구성하는 브러시를 포함한다)ㆍ모터를 갖추지 않은 기계식 바닥청소기(수동식으로 한정한다)ㆍ모프(mop)ㆍ깃 먼지털이, 비나 브러시의 제조용으로 묶었거나 술(tuft)의 모양으로 정돈한 물품, 페인트용 패드ㆍ롤러ㆍ스퀴지(squeegee)[롤러스퀴지(roller squeegee)는 제외한다] > 96032 칫솔ㆍ면도용 브러시ㆍ헤어 브러시ㆍ네일 브러시ㆍ아이래쉬(eyelash) 브러시와 그 밖의 인체용인 화장용 브러시(화장기구의 일부를 구성하는 브러시를 포함한다) > 960321 칫솔[덴탈플레이트(dental-plate) 브러시를 포함한다] > 9603210000 칫솔[덴탈플레이트(dental-plate) 브러시를 포함한다]"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9603210000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9603210000",
+     "picked": "9603210000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A14",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "6302",
+   "hs4": [
+    "6302"
+   ],
+   "hs6": "630260",
+   "hs10": [
+    "6302600000"
+   ],
+   "needed_facts": [
+    "원단",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "6302910000",
+     "name": "테리가 아닌 면"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6302600000": "6302 베드린넨(bed linen)ㆍ테이블린넨(table linen)ㆍ토일렛린넨(toilet linen)ㆍ주방린넨(kitchen linen) > 630260 면으로 만든 토일렛린넨(toilet linen)과 주방린넨(kitchen linen)[테리타월지(terry towelling fabric)나 그 밖에 이와 유사한 테리(terry)직물의 것으로 한정한다] > 6302600000 면으로 만든 토일렛린넨(toilet linen)과 주방린넨(kitchen linen)[테리타월지(terry towelling fabric)나 그 밖에 이와 유사한 테리(terry)직물의 것으로 한정한다]"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6302600000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6302600000",
+     "picked": "6302600000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A15",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "6601",
+   "hs4": [
+    "6601"
+   ],
+   "hs6": "660191",
+   "hs10": [
+    "6601910000"
+   ],
+   "needed_facts": [
+    "형태",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "6601992000",
+     "name": "양산"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6601910000": "6601 산류(傘類)[지팡이 겸용 우산ㆍ정원용 산류(傘類)와 이와 유사한 산류(傘類)를 포함한다] > 66019 기타 > 660191 대가 절첩식(折疊式)인 것 > 6601910000 대가 절첩식(折疊式)인 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6601910000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6601910000",
+     "picked": "6601910000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A16",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8516",
+   "hs4": [
+    "8516"
+   ],
+   "hs6": "851660",
+   "hs10": [
+    "8516602000"
+   ],
+   "needed_facts": [
+    "기능",
+    "가열"
+   ],
+   "rivals": [
+    {
+     "code": "8516609000",
+     "name": "기타 조리기"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8516602000": "8516 전기식의 즉시식ㆍ저장식 물가열기와 투입식 가열기, 난방기기와 토양가열기, 전기가열식 이용기기[예: 헤어드라이어ㆍ헤어컬러(hair curler)ㆍ컬링통히터(curling tong heater)], 손 건조기, 전기다리미, 그 밖의 가정용 전열기기, 전열용 저항체(제8545호의 것은 제외한다) > 851660 그 밖의 오븐, 쿠커ㆍ조리판ㆍ보일링링ㆍ그릴러ㆍ로스터 > 8516602000 전기밥솥(보온기능을 가진 것을 포함한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8516602000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8516602000",
+     "picked": "8516602000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A17",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8516",
+   "hs4": [
+    "8516"
+   ],
+   "hs6": "851631",
+   "hs10": [
+    "8516310000"
+   ],
+   "needed_facts": [
+    "기능",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "8516320000",
+     "name": "그 밖의 이용 기기"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8516310000": "8516 전기식의 즉시식ㆍ저장식 물가열기와 투입식 가열기, 난방기기와 토양가열기, 전기가열식 이용기기[예: 헤어드라이어ㆍ헤어컬러(hair curler)ㆍ컬링통히터(curling tong heater)], 손 건조기, 전기다리미, 그 밖의 가정용 전열기기, 전열용 저항체(제8545호의 것은 제외한다) > 85163 전기가열식 이용기기나 손 건조기 > 851631 헤어드라이어 > 8516310000 헤어드라이어"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8516310000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8516310000",
+     "picked": "8516310000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A18",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8516",
+   "hs4": [
+    "8516"
+   ],
+   "hs6": "851650",
+   "hs10": [
+    "8516500000"
+   ],
+   "needed_facts": [
+    "가열",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "8516601000",
+     "name": "전기오븐"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8516500000": "8516 전기식의 즉시식ㆍ저장식 물가열기와 투입식 가열기, 난방기기와 토양가열기, 전기가열식 이용기기[예: 헤어드라이어ㆍ헤어컬러(hair curler)ㆍ컬링통히터(curling tong heater)], 손 건조기, 전기다리미, 그 밖의 가정용 전열기기, 전열용 저항체(제8545호의 것은 제외한다) > 851650 마이크로웨이브 오븐(microwave oven) > 8516500000 마이크로웨이브 오븐(microwave oven)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8516500000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8516500000",
+     "picked": "8516500000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A19",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8471",
+   "hs4": [
+    "8471"
+   ],
+   "hs6": "847130",
+   "hs10": [
+    "8471300000"
+   ],
+   "needed_facts": [
+    "종류",
+    "무게",
+    "구성"
+   ],
+   "rivals": [
+    {
+     "code": "847141",
+     "name": "휴대용이 아닌 일체형"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8471300000": "8471 자동자료처리기계와 그 단위기기, 자기식이나 광학식 판독기, 자료를 자료매체에 부호 형태로 전사하는 기계와 이러한 자료의 처리기계(따로 분류되지 않은 것으로 한정한다) > 847130 휴대용 자동자료처리기계(중량이 10킬로그램 이하인 것으로서 적어도 중앙처리장치, 키보드, 디스플레이를 갖추고 있는 것으로 한정한다) > 8471300000 휴대용 자동자료처리기계(중량이 10킬로그램 이하인 것으로서 적어도 중앙처리장치, 키보드, 디스플레이를 갖추고 있는 것으로 한정한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8471300000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8471300000",
+     "picked": "8471300000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A20",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8471",
+   "hs4": [
+    "8471"
+   ],
+   "hs6": "847160",
+   "hs10": [
+    "8471601030"
+   ],
+   "needed_facts": [
+    "기능",
+    "연결"
+   ],
+   "rivals": [
+    {
+     "code": "8471601020",
+     "name": "키보드"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8471601030": "8471 자동자료처리기계와 그 단위기기, 자기식이나 광학식 판독기, 자료를 자료매체에 부호 형태로 전사하는 기계와 이러한 자료의 처리기계(따로 분류되지 않은 것으로 한정한다) > 847160 입력장치나 출력장치(동일 하우징 속에 기억장치를 내장하였는지에 상관없다) > 84716010 입력장치 > 8471601030 마우스"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8471601030": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8471601030",
+     "picked": "8471601030",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A21",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8523",
+   "hs4": [
+    "8523"
+   ],
+   "hs6": "852351",
+   "hs10": [
+    "8523511000"
+   ],
+   "needed_facts": [
+    "저장",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "847170",
+     "name": "별도 저장 장치"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8523511000": "8523 디스크ㆍ테이프ㆍ솔리드 스테이트(solid-state)의 비휘발성 기억장치ㆍ스마트카드와 음성이나 그 밖의 현상의 기록용 기타 매체[기록된 것인지에 상관없으며 디스크 제조용 매트릭스(matrices)와 마스터(master)를 포함하되, 제37류의 물품은 제외한다] > 85235 반도체 매체 > 852351 솔리드 스테이트(solid-state)의 비휘발성 기억장치 > 8523511000 기록이 안 된 매체"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8523511000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8523511000",
+     "picked": "8523511000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A22",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "화장품",
+   "heading": "3304",
+   "hs4": [
+    "3304"
+   ],
+   "hs6": "330410",
+   "hs10": [
+    "3304101000"
+   ],
+   "needed_facts": [
+    "용도",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "3304109000",
+     "name": "립글로스 등 기타"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3304101000": "3304 미용이나 메이크업용 제품류와 기초화장용 제품류[의약품은 제외하며, 선스크린(sunscreen)과 선탠(sun tan) 제품류를 포함한다], 매니큐어용 제품류와 페디큐어(pedicure)용 제품류 > 330410 입술화장용 제품류 > 3304101000 립스틱"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3304101000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3304101000",
+     "picked": "3304101000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A23",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "화장품",
+   "heading": "3305",
+   "hs4": [
+    "3305"
+   ],
+   "hs6": "330510",
+   "hs10": [
+    "3305100000"
+   ],
+   "needed_facts": [
+    "용도",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "330590",
+     "name": "린스 등"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3305100000": "3305 두발용 제품류 > 330510 샴푸 > 3305100000 샴푸"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3305100000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3305100000",
+     "picked": "3305100000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A24",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "화장품",
+   "heading": "3303",
+   "hs4": [
+    "3303"
+   ],
+   "hs6": "330300",
+   "hs10": [
+    "3303001000"
+   ],
+   "needed_facts": [
+    "종류",
+    "성분"
+   ],
+   "rivals": [
+    {
+     "code": "3303002000",
+     "name": "화장수"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3303001000": "3303 향수와 화장수 > 330300 향수와 화장수 > 3303001000 향수"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3303001000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3303001000",
+     "picked": "3303001000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A25",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "화장품",
+   "heading": "3306",
+   "hs4": [
+    "3306"
+   ],
+   "hs6": "330610",
+   "hs10": [
+    "3306100000"
+   ],
+   "needed_facts": [
+    "용도",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "330690",
+     "name": "구강청결제"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3306100000": "3306 구강ㆍ치과 위생용 제품류[치열 교정용 페이스트(paste)와 가루를 포함한다], 치간 청결용 실로서 개별 소매용으로 포장한 것[치실(dental floss)] > 330610 치약 > 3306100000 치약"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3306100000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3306100000",
+     "picked": "3306100000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A26",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "가구",
+   "heading": "9404",
+   "hs4": [
+    "9404"
+   ],
+   "hs6": "940421",
+   "hs10": [
+    "9404210000"
+   ],
+   "needed_facts": [
+    "속재료",
+    "스프링"
+   ],
+   "rivals": [
+    {
+     "code": "9404290000",
+     "name": "스프링·기타 재료"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9404210000": "9404 매트리스 서포트(mattress support), 침구와 이와 유사한 물품[예: 매트리스ㆍ이불ㆍ우모이불ㆍ쿠션ㆍ푸프(pouff)ㆍ베개]으로서 스프링을 부착한 것이나 각종 재료를 채우거나 내부에 끼워 넣은 것이나 셀룰러 고무나 플라스틱으로 만든 것(피복하였는지에 상관없다) > 94042 매트리스 > 940421 셀룰러 고무나 플라스틱으로 만든 것(피복하였는지에 상관없다) > 9404210000 셀룰러 고무나 플라스틱으로 만든 것(피복하였는지에 상관없다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9404210000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9404210000",
+     "picked": "9404290000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "A27",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "가구",
+   "heading": "9404",
+   "hs4": [
+    "9404"
+   ],
+   "hs6": "940440",
+   "hs10": [
+    "9404400000"
+   ],
+   "needed_facts": [
+    "종류",
+    "속재료"
+   ],
+   "rivals": [
+    {
+     "code": "6301400000",
+     "name": "속을 채우지 않은 담요"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9404400000": "9404 매트리스 서포트(mattress support), 침구와 이와 유사한 물품[예: 매트리스ㆍ이불ㆍ우모이불ㆍ쿠션ㆍ푸프(pouff)ㆍ베개]으로서 스프링을 부착한 것이나 각종 재료를 채우거나 내부에 끼워 넣은 것이나 셀룰러 고무나 플라스틱으로 만든 것(피복하였는지에 상관없다) > 940440 이불·침대보·솜털이불·깃털이불[컴포터(comforter)] > 9404400000 이불·침대보·솜털이불·깃털이불[컴포터(comforter)]"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9404400000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9404400000",
+     "picked": "9404400000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A28",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "기계",
+   "heading": "8422",
+   "hs4": [
+    "8422"
+   ],
+   "hs6": "842211",
+   "hs10": [
+    "8422110000"
+   ],
+   "needed_facts": [
+    "용도",
+    "작동"
+   ],
+   "rivals": [
+    {
+     "code": "8422190000",
+     "name": "업소용"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8422110000": "8422 접시세척기, 병이나 그 밖의 용기의 세정용이나 건조용 기계, 병ㆍ깡통ㆍ상자ㆍ자루ㆍ그 밖의 용기의 충전용ㆍ봉함용ㆍ실링(sealing)용ㆍ레이블 부착용 기계, 병ㆍ단지ㆍ통과 이와 유사한 용기의 캡슐 부착(capsuling)용 기계, 그 밖의 포장기계(열수축 포장기계를 포함한다), 음료용 탄산가스 주입기 > 84221 접시세척기 > 842211 가정형 > 8422110000 가정형"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8422110000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8422110000",
+     "picked": "8422110000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A29",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "기계",
+   "heading": "8450",
+   "hs4": [
+    "8450"
+   ],
+   "hs6": "845011",
+   "hs10": [
+    "8450110000"
+   ],
+   "needed_facts": [
+    "작동",
+    "용량"
+   ],
+   "rivals": [
+    {
+     "code": "8450200000",
+     "name": "10kg 초과"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8450110000": "8450 가정형이나 세탁소형 세탁기(세탁ㆍ건조 겸용기를 포함한다) > 84501 1회의 세탁능력이 건조한 섬유제품의 중량으로 10킬로그램 이하인 것 > 845011 완전자동 세탁기 > 8450110000 완전자동 세탁기"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8450110000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8450110000",
+     "picked": "8450110000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "A30",
+   "type": "일반 단일",
+   "difficulty": "일반",
+   "category": "기계",
+   "heading": "8467",
+   "hs4": [
+    "8467"
+   ],
+   "hs6": "846721",
+   "hs10": [
+    "8467210000"
+   ],
+   "needed_facts": [
+    "기능",
+    "동력"
+   ],
+   "rivals": [
+    {
+     "code": "8467290000",
+     "name": "그라인더 등"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8467210000": "8467 수지식 공구(압축공기식, 유압식, 전동기를 갖추거나 비전기식 모터를 갖춘 것으로 한정한다) > 84672 전동기를 갖춘 것 > 846721 각종 드릴 > 8467210000 각종 드릴"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8467210000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8467210000",
+     "picked": "8467210000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B01",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "와인·음료",
+   "heading": "2204",
+   "hs4": [
+    "2204"
+   ],
+   "hs6": "220422",
+   "hs10": [
+    "2204222000"
+   ],
+   "needed_facts": [
+    "원료",
+    "색과 종류",
+    "용기"
+   ],
+   "rivals": [
+    {
+     "code": "2204212000",
+     "name": "2리터 이하"
+    },
+    {
+     "code": "2204221000",
+     "name": "레드"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2204222000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 22042 그 밖의 포도주와 알코올 첨가에 따라 발효를 중지한 포도즙 > 220422 2리터 초과 10리터 이하의 용기에 넣은 것 > 2204222000 흰 포도주"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "2204222000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2204222000",
+     "picked": "2204222000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "와인·음료",
+   "heading": "2009",
+   "hs4": [
+    "2009"
+   ],
+   "hs6": "200912",
+   "hs10": [
+    "2009120000"
+   ],
+   "needed_facts": [
+    "상태",
+    "당도",
+    "성분"
+   ],
+   "rivals": [
+    {
+     "code": "2009110000",
+     "name": "냉동"
+    },
+    {
+     "code": "2009190000",
+     "name": "브릭스 20 초과"
+    },
+    {
+     "code": "2202992000",
+     "name": "과실주스 음료"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2009120000": "2009 과실·견과류 주스(포도즙과 코코넛 워터를 포함한다)·채소 주스[발효하지 않고 주정을 함유하지 않은 것(설탕이나 그 밖의 감미료를 첨가했는지에 상관없다)] > 20091 오렌지주스 > 200912 냉동하지 않은 것으로서 브릭스(Brix) 값이 20 이하인 것 > 2009120000 냉동하지 않은 것으로서 브릭스(Brix) 값이 20 이하인 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "2009120000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2009120000",
+     "picked": "2009120000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "2005",
+   "hs4": [
+    "2005"
+   ],
+   "hs6": "200599",
+   "hs10": [
+    "2005991000"
+   ],
+   "needed_facts": [
+    "주재료",
+    "가공",
+    "상태",
+    "식초"
+   ],
+   "rivals": [
+    {
+     "code": "200490",
+     "name": "냉동 채소"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2005991000": "2005 조제하거나 보존처리한 그 밖의 채소(식초나 초산으로 처리한 것은 제외하고, 냉동하지 않은 것으로 한정하며, 제2006호의 물품은 제외한다) > 20059 그 밖의 채소와 채소의 혼합물 > 200599 기타 > 2005991000 김치"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "2005991000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2005991000",
+     "picked": "2005991000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "1806",
+   "hs4": [
+    "1806"
+   ],
+   "hs6": "180632",
+   "hs10": [
+    "1806321000"
+   ],
+   "needed_facts": [
+    "형태",
+    "속",
+    "성분"
+   ],
+   "rivals": [
+    {
+     "code": "180631",
+     "name": "속을 채운 것"
+    },
+    {
+     "code": "1806901000",
+     "name": "판 모양이 아닌 것"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "1806321000": "1806 초콜릿과 코코아를 함유한 그 밖의 조제 식료품 > 18063 기타[블록 모양ㆍ슬래브 모양ㆍ막대(bar) 모양의 것으로 한정한다] > 180632 속을 채우지 않은 것 > 1806321000 초콜릿과 초콜릿 과자"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "1806321000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "1806321000",
+     "picked": "1806321000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "신발",
+   "heading": "6403",
+   "hs4": [
+    "6403"
+   ],
+   "hs6": "640399",
+   "hs10": [
+    "6403991000"
+   ],
+   "needed_facts": [
+    "갑피",
+    "바닥",
+    "모양",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "640391",
+     "name": "발목을 덮음"
+    },
+    {
+     "code": "640359",
+     "name": "바닥이 가죽"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6403991000": "6403 신발류[바깥 바닥을 고무ㆍ플라스틱ㆍ가죽ㆍ콤퍼지션 레더(composition leather)로 만들고, 갑피(甲皮)를 가죽으로 만든 것으로 한정한다] > 64039 그 밖의 신발류 > 640399 기타 > 6403991000 드레스화"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6403991000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6403991000",
+     "picked": "6403991000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9617",
+   "hs4": [
+    "9617"
+   ],
+   "hs6": "961700",
+   "hs10": [
+    "9617001000"
+   ],
+   "needed_facts": [
+    "구조",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "7323930000",
+     "name": "진공이 아닌 스테인리스 컵"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9617001000": "9617 진공 플라스크와 그 밖의 진공용기(완전한 것으로 한정한다)와 그 부분품(유리로 만든 내부용기는 제외한다) > 961700 진공 플라스크와 그 밖의 진공용기(완전한 것으로 한정한다)와 그 부분품(유리로 만든 내부용기는 제외한다) > 9617001000 진공 플라스크"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9617001000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9617001000",
+     "picked": "9617001000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "화장품",
+   "heading": "3304",
+   "hs4": [
+    "3304"
+   ],
+   "hs6": "330499",
+   "hs10": [
+    "3304999000"
+   ],
+   "needed_facts": [
+    "용도",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "3304991000",
+     "name": "기초화장용"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3304999000": "3304 미용이나 메이크업용 제품류와 기초화장용 제품류[의약품은 제외하며, 선스크린(sunscreen)과 선탠(sun tan) 제품류를 포함한다], 매니큐어용 제품류와 페디큐어(pedicure)용 제품류 > 33049 기타 > 330499 기타 > 3304999000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "3304999000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "3304999000",
+     "picked": "3304991000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "B08",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8518",
+   "hs4": [
+    "8518"
+   ],
+   "hs6": "851830",
+   "hs10": [
+    "8518309000"
+   ],
+   "needed_facts": [
+    "형태",
+    "기능"
+   ],
+   "rivals": [
+    {
+     "code": "851762",
+     "name": "통신 기기"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8518309000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 851830 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트 > 8518309000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8518309000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8518309000",
+     "picked": "8518309000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B09",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8508",
+   "hs4": [
+    "8508"
+   ],
+   "hs6": "850811",
+   "hs10": [
+    "8508111000"
+   ],
+   "needed_facts": [
+    "형태",
+    "모터",
+    "먼지통"
+   ],
+   "rivals": [
+    {
+     "code": "8508119000",
+     "name": "로봇형이 아닌 것"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8508111000": "8508 진공청소기 > 85081 전동기를 갖춘 것 > 850811 출력이 1,500와트 이하이고, 먼지 백이나 그 밖의 20리터 이하 용량의 저장조를 갖춘 것 > 8508111000 로봇형"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8508111000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8508111000",
+     "picked": "8508111000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8418",
+   "hs4": [
+    "8418"
+   ],
+   "hs6": "841810",
+   "hs10": [
+    "8418101030"
+   ],
+   "needed_facts": [
+    "구조",
+    "용도",
+    "용량"
+   ],
+   "rivals": [
+    {
+     "code": "8418101020",
+     "name": "400리터 이하"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8418101030": "8418 냉장고ㆍ냉동고와 그 밖의 냉장기구나 냉동기구(전기식인지에 상관없다), 열펌프(제8415호의 공기조절기는 제외한다) > 841810 일체형 냉장ㆍ냉동고(분리된 외부 문, 서랍이나 그 결합물을 갖춘 것으로 한정한다) > 84181010 가정형 > 8418101030 용량이 400리터를 초과하는 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8418101030": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8418101030",
+     "picked": "8418101030",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "가구",
+   "heading": "9403",
+   "hs4": [
+    "9403"
+   ],
+   "hs6": "940360",
+   "hs10": [
+    "9403609090"
+   ],
+   "needed_facts": [
+    "재질",
+    "용도",
+    "상태"
+   ],
+   "rivals": [
+    {
+     "code": "940340",
+     "name": "부엌용 목제가구"
+    },
+    {
+     "code": "940330",
+     "name": "사무실용"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9403609090": "9403 그 밖의 가구와 그 부분품 > 940360 그 밖의 목제가구 > 94036090 기타 > 9403609090 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9403609090": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "9403609090",
+     "picked": "940340",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "가구",
+   "heading": "9401",
+   "hs4": [
+    "9401"
+   ],
+   "hs6": "940161",
+   "hs10": [
+    "9401619000"
+   ],
+   "needed_facts": [
+    "구조",
+    "프레임"
+   ],
+   "rivals": [
+    {
+     "code": "9401611000",
+     "name": "가죽 씌움"
+    },
+    {
+     "code": "940171",
+     "name": "금속 프레임"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9401619000": "9401 의자(침대로 겸용할 수 있는지에 상관없으며 제9402호의 것은 제외한다)와 그 부분품 > 94016 그 밖의 의자(프레임이 나무로 된 것으로 한정한다) > 940161 의자의 속ㆍ용수철ㆍ커버 등을 댄 것 > 9401619000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9401619000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9401619000",
+     "picked": "9401619000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "가구",
+   "heading": "9403",
+   "hs4": [
+    "9403"
+   ],
+   "hs6": "940330",
+   "hs10": [
+    "9403301000"
+   ],
+   "needed_facts": [
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "9403609090",
+     "name": "그 밖의 목제가구"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9403301000": "9403 그 밖의 가구와 그 부분품 > 940330 사무실용 목제가구 > 9403301000 책상"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9403301000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9403301000",
+     "picked": "9403301000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B14",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "의류",
+   "heading": "4202",
+   "hs4": [
+    "4202"
+   ],
+   "hs6": "420292",
+   "hs10": [
+    "4202922000"
+   ],
+   "needed_facts": [
+    "겉감",
+    "종류"
+   ],
+   "rivals": [
+    {
+     "code": "4202921090",
+     "name": "플라스틱 시트"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "4202922000": "4202 트렁크ㆍ슈트 케이스ㆍ화장품 케이스ㆍ이그잭큐티브 케이스(executive case)ㆍ서류가방ㆍ학생가방ㆍ안경 케이스ㆍ쌍안경 케이스ㆍ사진기 케이스ㆍ악기 케이스ㆍ총 케이스ㆍ권총 케이스와 이와 유사한 용기, 가죽ㆍ콤퍼지션 레더(composition leather)ㆍ플라스틱의 시트(sheet)ㆍ방직용 섬유ㆍ벌커나이즈드파이버(vulcanised fibre)ㆍ판지 또는 이러한 재료나 종이로 전부 또는 주로 피복하여 만든 여행가방ㆍ식품용이나 음료용 단열가방ㆍ화장갑ㆍ배낭ㆍ핸드백ㆍ쇼핑백ㆍ돈주머니ㆍ지갑ㆍ지도용 케이스ㆍ담배 케이스ㆍ담배쌈지ㆍ공구가방ㆍ운동용구 가방, 병 케이스ㆍ신변장식용품용 상자ㆍ분갑ㆍ칼붙이집과 이와 유사한 용기 > 42029 기타 > 420292 외부 표면을 플라스틱 시트(sheet)나 방직용 섬유재료로 만든 것 > 4202922000 방직용 섬유재료로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "4202922000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "4202922000",
+     "picked": "4202922000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "type": "세부 확인 단일",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "6912",
+   "hs4": [
+    "6912"
+   ],
+   "hs6": "691200",
+   "hs10": [
+    "6912001090"
+   ],
+   "needed_facts": [
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "6911109000",
+     "name": "자기제"
+    }
+   ],
+   "hidden": "",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6912001090": "6912 도자제의 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ화장용품(자기제의 것은 제외한다) > 691200 도자제의 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ화장용품(자기제의 것은 제외한다) > 69120010 식탁용품과 주방용품 > 6912001090 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6912001090": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6912001090",
+     "picked": "6912001090",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C01",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "부품",
+   "heading": "8708",
+   "hs4": [
+    "8708"
+   ],
+   "hs6": "870829",
+   "hs10": [
+    "8708290000"
+   ],
+   "needed_facts": [
+    "재질",
+    "성형",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "5705000000",
+     "name": "바닥깔개"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 51",
+   "official_source": "관세청 품목분류 변경고시 연번 51",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8708290000": "8708 부분품과 부속품(제8701호부터 제8705호까지의 차량용으로 한정한다) > 87082 차체(운전실을 포함한다)의 그 밖의 부분품과 부속품 > 870829 기타 > 8708290000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 51) → 분류 행 → HS6 870829 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     49,
+     185,
+     220,
+     252,
+     353,
+     625,
+     669
+    ]
+   },
+   "decision_entry": 51,
+   "split": "검증용",
+   "expected_b": {
+    "8708290000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8708290000",
+     "picked": "8708290000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9401",
+   "hs4": [
+    "9401"
+   ],
+   "hs6": "940171",
+   "hs10": [
+    "9401719000"
+   ],
+   "needed_facts": [
+    "구조",
+    "작동",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "9503001800",
+     "name": "탈 수 있는 완구"
+    },
+    {
+     "code": "940320",
+     "name": "가구"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 56",
+   "official_source": "관세청 품목분류 변경고시 연번 56",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9401719000": "9401 의자(침대로 겸용할 수 있는지에 상관없으며 제9402호의 것은 제외한다)와 그 부분품 > 94017 그 밖의 의자(프레임이 금속으로 된 것으로 한정한다) > 940171 의자의 속ㆍ용수철ㆍ커버 등을 댄 것 > 9401719000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 56) → 인용한 종전공문 → 같은 공문을 인용한 다른 결정(재변경 후보)"
+   ],
+   "expected_traversal": "reclassification",
+   "related_decisions": {
+    "종전공문 공유": [
+     73,
+     582
+    ],
+    "같은 HS6 결정": [
+     425
+    ]
+   },
+   "decision_entry": 56,
+   "split": "검증용",
+   "expected_b": {
+    "9401719000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9401719000",
+     "picked": "9401719000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "부품",
+   "heading": "8516",
+   "hs4": [
+    "8516"
+   ],
+   "hs6": "851680",
+   "hs10": [
+    "8516800000"
+   ],
+   "needed_facts": [
+    "형태",
+    "위치",
+    "전원",
+    "기능"
+   ],
+   "rivals": [
+    {
+     "code": "940199",
+     "name": "의자 부분품"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 77",
+   "official_source": "관세청 품목분류 변경고시 연번 77",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8516800000": "8516 전기식의 즉시식ㆍ저장식 물가열기와 투입식 가열기, 난방기기와 토양가열기, 전기가열식 이용기기[예: 헤어드라이어ㆍ헤어컬러(hair curler)ㆍ컬링통히터(curling tong heater)], 손 건조기, 전기다리미, 그 밖의 가정용 전열기기, 전열용 저항체(제8545호의 것은 제외한다) > 851680 전열용 저항체 > 8516800000 전열용 저항체"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 77) → 인용한 종전공문 → 같은 공문을 인용한 다른 결정(재변경 후보)"
+   ],
+   "expected_traversal": "reclassification",
+   "related_decisions": {
+    "종전공문 공유": [
+     144,
+     447,
+     538
+    ],
+    "같은 HS6 결정": [
+     652
+    ]
+   },
+   "decision_entry": 77,
+   "split": "검증용",
+   "expected_b": {
+    "8516800000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8516800000",
+     "picked": "없음",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "category": "전자",
+   "heading": "8518",
+   "hs4": [
+    "8518"
+   ],
+   "hs6": "851830",
+   "hs10": [
+    "8518309000"
+   ],
+   "needed_facts": [
+    "구조",
+    "용도",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "851762",
+     "name": "통신 기기"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 592",
+   "official_source": "관세청 품목분류 변경고시 연번 592",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8518309000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 851830 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트 > 8518309000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 592) → 인용한 통칙·주 → 같은 규정을 인용한 다른 결정"
+   ],
+   "expected_traversal": "same_rule",
+   "related_decisions": {
+    "종전공문 공유": [
+     480
+    ],
+    "같은 HS6 결정": [
+     405,
+     406,
+     480
+    ]
+   },
+   "decision_entry": 592,
+   "split": "검증용",
+   "expected_b": {
+    "8518309000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8545909000",
+     "picked": "8516800000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "6307",
+   "hs4": [
+    "6307"
+   ],
+   "hs6": "630790",
+   "hs10": [
+    "6307909000"
+   ],
+   "needed_facts": [
+    "재질",
+    "구조",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "420292",
+     "name": "가방류"
+    },
+    {
+     "code": "940320",
+     "name": "가구"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 88",
+   "official_source": "관세청 품목분류 변경고시 연번 88",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6307909000": "6307 그 밖의 제품[드레스패턴(dress pattern)을 포함한다] > 630790 기타 > 6307909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 88) → 분류 행 → HS6 630790 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     175,
+     365,
+     610,
+     626,
+     648,
+     675
+    ]
+   },
+   "decision_entry": 88,
+   "split": "개선용",
+   "expected_b": {
+    "6307909000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6307909000",
+     "picked": "420292",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "2309",
+   "hs4": [
+    "2309"
+   ],
+   "hs6": "230990",
+   "hs10": [
+    "2309901099"
+   ],
+   "needed_facts": [
+    "성분",
+    "용도",
+    "포장"
+   ],
+   "rivals": [
+    {
+     "code": "1008900000",
+     "name": "곡물"
+    },
+    {
+     "code": "230910",
+     "name": "개·고양이 사료"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 92",
+   "official_source": "관세청 품목분류 변경고시 연번 92",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2309901099": "2309 사료용 조제품 > 230990 기타 > 23099010 「사료관리법」에 따른 배합사료 > 230990109 기타 > 2309901099 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 92) → 분류 행 → HS6 230990 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     344,
+     486,
+     489,
+     501,
+     516,
+     526,
+     528,
+     529,
+     558,
+     643,
+     654,
+     685
+    ]
+   },
+   "decision_entry": 92,
+   "split": "검증용",
+   "expected_b": {
+    "2309901099": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2309901099",
+     "picked": "2309901099",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9503",
+   "hs4": [
+    "9503"
+   ],
+   "hs6": "950300",
+   "hs10": [
+    "9503003493"
+   ],
+   "needed_facts": [
+    "형태",
+    "구조",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "9503002190",
+     "name": "사람 모형 인형"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 125",
+   "official_source": "관세청 품목분류 변경고시 연번 125",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9503003493": "9503 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 950300 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 9503003 그 밖의 완구ㆍ축소모형과 이와 유사한 오락용 모형(작동하는 것인지는 상관없다)와 각종 퍼즐 > 95030034 동물을 모방한 완구나 사람을 모방하지 않은 완구 > 950300349 기타 > 9503003493 플라스틱으로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 125) → 결정한 호 9503 → TCA_PARENT_OF 로 하위 번호"
+   ],
+   "expected_traversal": "hs_hierarchy",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     128,
+     303,
+     316,
+     389,
+     446,
+     467,
+     613
+    ]
+   },
+   "decision_entry": 125,
+   "split": "검증용",
+   "expected_b": {
+    "9503003493": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9503003493",
+     "picked": "9503002190",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "2008",
+   "hs4": [
+    "2008"
+   ],
+   "hs6": "200897",
+   "hs10": [
+    "2008979000"
+   ],
+   "needed_facts": [
+    "내용",
+    "가공",
+    "포장"
+   ],
+   "rivals": [
+    {
+     "code": "200990",
+     "name": "혼합주스"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 188",
+   "official_source": "관세청 품목분류 변경고시 연번 188",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2008979000": "2008 그 밖의 방법으로 조제하거나 보존처리한 과실ㆍ견과류와 그 밖의 식용에 적합한 식물의 부분(설탕이나 그 밖의 감미료나 주정을 첨가했는지에 상관없으며 따로 분류되지 않은 것으로 한정한다) > 20089 기타(혼합물을 포함하되, 소호 제2008.19호의 혼합물은 제외한다) > 200897 혼합물 > 2008979000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 188) → 결정한 호 2008 → TCA_PARENT_OF 로 하위 번호"
+   ],
+   "expected_traversal": "hs_hierarchy",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     189
+    ]
+   },
+   "decision_entry": 188,
+   "split": "검증용",
+   "expected_b": {
+    "2008979000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2008979000",
+     "picked": "모름",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9019",
+   "hs4": [
+    "9019"
+   ],
+   "hs6": "901910",
+   "hs10": [
+    "9019102000"
+   ],
+   "needed_facts": [
+    "작동",
+    "용도",
+    "구동"
+   ],
+   "rivals": [
+    {
+     "code": "9506910000",
+     "name": "운동용구"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 202",
+   "official_source": "관세청 품목분류 변경고시 연번 202",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9019102000": "9019 기계요법용 기기, 마사지용 기기, 심리학적 적성검사용 기기, 오존 흡입기ㆍ산소 흡입기ㆍ에어로졸 치료기ㆍ인공호흡기나 그 밖의 치료용 호흡기기 > 901910 기계요법용 기기, 마사지용 기기, 심리학적 적성검사용 기기 > 9019102000 마사지용 기기"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 202) → 분류 행 → HS6 901910 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     17,
+     247,
+     519
+    ]
+   },
+   "decision_entry": 202,
+   "split": "검증용",
+   "expected_b": {
+    "9019102000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9019102000",
+     "picked": "모름",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "9102",
+   "hs4": [
+    "9102"
+   ],
+   "hs6": "910212",
+   "hs10": [
+    "9102121000"
+   ],
+   "needed_facts": [
+    "기능",
+    "통화",
+    "형태"
+   ],
+   "rivals": [
+    {
+     "code": "851762",
+     "name": "통신 기기"
+    },
+    {
+     "code": "902910",
+     "name": "만보계"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 565",
+   "official_source": "관세청 품목분류 변경고시 연번 565",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9102121000": "9102 손목시계ㆍ회중시계와 그 밖의 휴대용 시계(스톱워치를 포함하되 제9101호의 것은 제외한다) > 91021 손목시계(전기구동식으로 한정하며, 스톱워치 기능을 갖춘 것인지에 상관없다) > 910212 광전자식 표시부만을 갖춘 것 > 9102121000 배터리ㆍ축전지 구동식"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 565) → 인용한 통칙·주 → 같은 규정을 인용한 다른 결정"
+   ],
+   "expected_traversal": "same_rule",
+   "related_decisions": {},
+   "decision_entry": 565,
+   "split": "검증용",
+   "expected_b": {
+    "9102121000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9619004000",
+     "picked": "9619004000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "2008",
+   "hs4": [
+    "2008"
+   ],
+   "hs6": "200819",
+   "hs10": [
+    "2008199000"
+   ],
+   "needed_facts": [
+    "원료",
+    "가공",
+    "포장"
+   ],
+   "rivals": [
+    {
+     "code": "2008999000",
+     "name": "그 밖의 과실"
+    },
+    {
+     "code": "0801190000",
+     "name": "코코넛"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 300",
+   "official_source": "관세청 품목분류 변경고시 연번 300",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2008199000": "2008 그 밖의 방법으로 조제하거나 보존처리한 과실ㆍ견과류와 그 밖의 식용에 적합한 식물의 부분(설탕이나 그 밖의 감미료나 주정을 첨가했는지에 상관없으며 따로 분류되지 않은 것으로 한정한다) > 20081 견과류ㆍ땅콩과 그 밖의 씨류(서로 혼합된 것인지에 상관없다) > 200819 기타(혼합물을 포함한다) > 2008199000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 300) → 결정한 호 2008 → TCA_PARENT_OF 로 하위 번호"
+   ],
+   "expected_traversal": "hs_hierarchy",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     544
+    ]
+   },
+   "decision_entry": 300,
+   "split": "검증용",
+   "expected_b": {
+    "2008199000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2008199000",
+     "picked": "2008999000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9503",
+   "hs4": [
+    "9503"
+   ],
+   "hs6": "950300",
+   "hs10": [
+    "9503003600"
+   ],
+   "needed_facts": [
+    "구조",
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "9503003300",
+     "name": "조립식 완구"
+    },
+    {
+     "code": "950490",
+     "name": "게임용구"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 303",
+   "official_source": "관세청 품목분류 변경고시 연번 303",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9503003600": "9503 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 950300 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 9503003 그 밖의 완구ㆍ축소모형과 이와 유사한 오락용 모형(작동하는 것인지는 상관없다)와 각종 퍼즐 > 9503003600 퍼즐"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 303) → 분류 행 → HS6 950300 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     125,
+     128,
+     316,
+     389,
+     446,
+     467,
+     613
+    ]
+   },
+   "decision_entry": 303,
+   "split": "개선용",
+   "expected_b": {
+    "9503003600": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9503003600",
+     "picked": "9503003600",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "type": "Multi-hop",
+   "difficulty": "일반",
+   "category": "생활·주방",
+   "heading": "3924",
+   "hs4": [
+    "3924"
+   ],
+   "hs6": "392490",
+   "hs10": [
+    "3924909000"
+   ],
+   "needed_facts": [
+    "재질",
+    "형태",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "3926909000",
+     "name": "그 밖의 플라스틱 제품"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 308",
+   "official_source": "관세청 품목분류 변경고시 연번 308",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3924909000": "3924 플라스틱으로 만든 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ위생용품ㆍ화장용품 > 392490 기타 > 3924909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 308) → 분류 행 → HS6 392490 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     574,
+     610
+    ]
+   },
+   "decision_entry": 308,
+   "split": "검증용",
+   "expected_b": {
+    "3924909000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "3924909000",
+     "picked": "3924909000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "type": "Multi-hop",
+   "difficulty": "고난도",
+   "category": "식품",
+   "heading": "1008",
+   "hs4": [
+    "1008"
+   ],
+   "hs6": "100850",
+   "hs10": [
+    "1008500000"
+   ],
+   "needed_facts": [
+    "원료",
+    "가공",
+    "상태"
+   ],
+   "rivals": [
+    {
+     "code": "110429",
+     "name": "가공 곡물"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 321",
+   "official_source": "관세청 품목분류 변경고시 연번 321",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "1008500000": "1008 메밀ㆍ밀리트(millet)ㆍ카나리시드(canary seed)와 그 밖의 곡물 > 100850 퀴노아(quinoa)[체노포디움 퀴노아(Chenopodium quinoa)] > 1008500000 퀴노아(quinoa)[체노포디움 퀴노아(Chenopodium quinoa)]"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 321) → 분류 행 → HS6 100850 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     403
+    ]
+   },
+   "decision_entry": 321,
+   "split": "검증용",
+   "expected_b": {
+    "1008500000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "1008500000",
+     "picked": "1008500000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "0307",
+   "hs4": [
+    "0307"
+   ],
+   "hs6": "030743",
+   "hs10": [
+    "0307432090"
+   ],
+   "needed_facts": [
+    "종",
+    "가공",
+    "상태"
+   ],
+   "rivals": [
+    {
+     "code": "160554",
+     "name": "조제 오징어"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 352",
+   "official_source": "관세청 품목분류 변경고시 연번 352",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "0307432090": "0307 연체동물(껍데기가 붙어 있는지에 상관없으며 살아 있는 것과 신선한 것ㆍ냉장이나 냉동한 것ㆍ건조한 것ㆍ염장이나 염수장한 것), 훈제한 연체동물(껍데기가 붙어 있는 것인지 또는 훈제 전이나 훈제과정 중에 조리한 것인지에 상관없다) > 03074 갑오징어와 오징어 > 030743 냉동한 것 > 03074320 오징어 > 0307432090 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 352) → 결정한 호 0307 → TCA_PARENT_OF 로 하위 번호"
+   ],
+   "expected_traversal": "hs_hierarchy",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     570,
+     571,
+     673
+    ]
+   },
+   "decision_entry": 352,
+   "split": "검증용",
+   "expected_b": {
+    "0307432090": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "0307432090",
+     "picked": "0307432090",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "9503",
+   "hs4": [
+    "9503"
+   ],
+   "hs6": "950300",
+   "hs10": [
+    "9503003919"
+   ],
+   "needed_facts": [
+    "기능",
+    "내부",
+    "대상"
+   ],
+   "rivals": [
+    {
+     "code": "9404900000",
+     "name": "침구류"
+    },
+    {
+     "code": "391810",
+     "name": "바닥깔개"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 467",
+   "official_source": "관세청 품목분류 변경고시 연번 467",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9503003919": "9503 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 950300 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 9503003 그 밖의 완구ㆍ축소모형과 이와 유사한 오락용 모형(작동하는 것인지는 상관없다)와 각종 퍼즐 > 95030039 기타 > 950300391 그 밖의 완구 > 9503003919 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 467) → 인용한 통칙·주 → 같은 규정을 인용한 다른 결정"
+   ],
+   "expected_traversal": "same_rule",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     125,
+     128,
+     303,
+     316,
+     389,
+     446,
+     613
+    ]
+   },
+   "decision_entry": 467,
+   "split": "검증용",
+   "expected_b": {
+    "9503003919": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "0811909000",
+     "picked": "모름",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "6307",
+   "hs4": [
+    "6307"
+   ],
+   "hs6": "630790",
+   "hs10": [
+    "6307909000"
+   ],
+   "needed_facts": [
+    "재질",
+    "구조",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "420292",
+     "name": "가방류"
+    },
+    {
+     "code": "6305200000",
+     "name": "포장용 자루"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 365",
+   "official_source": "관세청 품목분류 변경고시 연번 365",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6307909000": "6307 그 밖의 제품[드레스패턴(dress pattern)을 포함한다] > 630790 기타 > 6307909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 365) → 분류 행 → HS6 630790 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     88,
+     175,
+     610,
+     626,
+     648,
+     675
+    ]
+   },
+   "decision_entry": 365,
+   "split": "검증용",
+   "expected_b": {
+    "6307909000": "맞음"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6307909000",
+     "picked": "420292",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8504",
+   "hs4": [
+    "8504"
+   ],
+   "hs6": "850440",
+   "hs10": [
+    "8504403010"
+   ],
+   "needed_facts": [
+    "연결",
+    "기능",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "850760",
+     "name": "축전지"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 379",
+   "official_source": "관세청 품목분류 변경고시 연번 379",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8504403010": "8504 변압기ㆍ정지형 변환기(예: 정류기)와 유도자 > 850440 정지형 변환기 > 85044030 밧데리 충전기 > 8504403010 자동자료처리기계와 그 단위기기(제8471호, 제8443.31호, 제8443.32호, 제8528.42호, 제8528.52호, 제8528.62호)의 것 및 전기통신용 기기의 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 379) → 분류 행 → HS6 850440 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     155,
+     279,
+     322,
+     397,
+     518,
+     670
+    ]
+   },
+   "decision_entry": 379,
+   "split": "검증용",
+   "expected_b": {
+    "8504403010": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8504403010",
+     "picked": "8504403010",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8518",
+   "hs4": [
+    "8518"
+   ],
+   "hs6": "851830",
+   "hs10": [
+    "8518309000"
+   ],
+   "needed_facts": [
+    "구성",
+    "연결",
+    "기능"
+   ],
+   "rivals": [
+    {
+     "code": "8518210000",
+     "name": "마이크 없는 스피커"
+    },
+    {
+     "code": "851762",
+     "name": "통신기기"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 406",
+   "official_source": "관세청 품목분류 변경고시 연번 406",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8518309000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 851830 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트 > 8518309000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 406) → 결정한 호 8518 → TCA_PARENT_OF 로 하위 번호"
+   ],
+   "expected_traversal": "hs_hierarchy",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     405,
+     480,
+     592
+    ]
+   },
+   "decision_entry": 406,
+   "split": "검증용",
+   "expected_b": {
+    "8518309000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8518309000",
+     "picked": "8518309000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "type": "Multi-hop",
+   "difficulty": "중간",
+   "category": "식품",
+   "heading": "2009",
+   "hs4": [
+    "2009"
+   ],
+   "hs6": "200989",
+   "hs10": [
+    "2009891090"
+   ],
+   "needed_facts": [
+    "원료",
+    "첨가",
+    "상태",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "2202992000",
+     "name": "과실주스 음료"
+    },
+    {
+     "code": "2106909099",
+     "name": "음료 베이스"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 349",
+   "official_source": "관세청 품목분류 변경고시 연번 349",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2009891090": "2009 과실·견과류 주스(포도즙과 코코넛 워터를 포함한다)·채소 주스[발효하지 않고 주정을 함유하지 않은 것(설탕이나 그 밖의 감미료를 첨가했는지에 상관없다)] > 20098 그 밖에 한 가지 과실ㆍ견과류ㆍ채소 주스 > 200989 기타 > 20098910 크랜베리(cranberry)[바치니움 매크로카르폰(Vaccinium macrocarpon)ㆍ바치니움 옥시코코스(Vaccinium oxycoccos)ㆍ바치니움 비티스-이다에아(Vaccinium vitis-idaea)] 이외의 과실주스 > 2009891090 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [
+    "검색한 결정(연번 349) → 분류 행 → HS6 200989 → 같은 HS6 의 다른 결정"
+   ],
+   "expected_traversal": "same_hs6",
+   "related_decisions": {
+    "같은 HS6 결정": [
+     455
+    ]
+   },
+   "decision_entry": 349,
+   "split": "검증용",
+   "expected_b": {
+    "2009891090": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "2009891090",
+     "picked": "2009891090",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "9503",
+   "hs4": [
+    "9503"
+   ],
+   "hs6": "950300",
+   "hs10": [
+    "9503003700"
+   ],
+   "needed_facts": [
+    "구성",
+    "용도",
+    "판매"
+   ],
+   "rivals": [
+    {
+     "code": "4903000000",
+     "name": "아동용 그림책"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 128",
+   "official_source": "관세청 품목분류 변경고시 연번 128",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9503003700": "9503 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 950300 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 9503003 그 밖의 완구ㆍ축소모형과 이와 유사한 오락용 모형(작동하는 것인지는 상관없다)와 각종 퍼즐 > 9503003700 그 밖의 완구(세트ㆍ아웃피트로 되어 있는 경우로 한정한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9503003700": "확인 필요"
+   },
+   "reused_from": "S02",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9503003700",
+     "picked": "9503003700",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "9504",
+   "hs4": [
+    "9504"
+   ],
+   "hs6": "950450",
+   "hs10": [
+    "9504501000"
+   ],
+   "needed_facts": [
+    "구성",
+    "용도",
+    "단독 사용"
+   ],
+   "rivals": [
+    {
+     "code": "852852",
+     "name": "모니터"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 263",
+   "official_source": "관세청 품목분류 변경고시 연번 263",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9504501000": "9504 비디오게임 콘솔과 비디오게임기, 테이블게임용구나 실내게임용구(핀테이블용구ㆍ당구용구ㆍ카지노게임용 특수테이블ㆍ자동식 볼링용구를 포함한다), 코인ㆍ은행권ㆍ은행카드ㆍ토큰과 그 밖의 지급수단으로 작동되는 오락용 기계 > 950450 비디오게임 콘솔과 비디오게임기(소호 제9504.30호의 것들은 제외한다) > 9504501000 비디오 게임용구(텔레비전 수상기와 함께 사용하는 것으로 한정한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9504501000": "맞음"
+   },
+   "reused_from": "S03",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "9504501000",
+     "picked": "9504501000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "8715",
+   "hs4": [
+    "8715"
+   ],
+   "hs6": "871500",
+   "hs10": [
+    "8715000000"
+   ],
+   "needed_facts": [
+    "구성",
+    "용도",
+    "판매"
+   ],
+   "rivals": [
+    {
+     "code": "6307909000",
+     "name": "섬유 제품"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 376",
+   "official_source": "관세청 품목분류 변경고시 연번 376",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8715000000": "8715 유모차와 그 부분품 > 871500 유모차와 그 부분품 > 8715000000 유모차와 그 부분품"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8715000000": "확인 필요"
+   },
+   "reused_from": "S04",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8715000000",
+     "picked": "8715000000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "8518",
+   "hs4": [
+    "8518"
+   ],
+   "hs6": "851822",
+   "hs10": [
+    "8518220000"
+   ],
+   "needed_facts": [
+    "구성",
+    "용도",
+    "앰프"
+   ],
+   "rivals": [
+    {
+     "code": "8518400000",
+     "name": "앰프"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 442",
+   "official_source": "관세청 품목분류 변경고시 연번 442",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8518220000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 85182 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다] > 851822 복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다] > 8518220000 복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다]"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8518220000": "맞음"
+   },
+   "reused_from": "S06",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8518220000",
+     "picked": "8518400000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "6306",
+   "hs4": [
+    "6306"
+   ],
+   "hs6": "630622",
+   "hs10": [
+    "6306220000"
+   ],
+   "needed_facts": [
+    "지붕·옆면",
+    "틀",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "7308909000",
+     "name": "금속 구조물"
+    },
+    {
+     "code": "6306120000",
+     "name": "차양"
+    }
+   ],
+   "hidden": "",
+   "basis": "UK HMRC Advance Tariff Ruling 600016914 (6자리 대조 일치)",
+   "official_source": "UK HMRC Advance Tariff Ruling 600016914 (6자리 대조 일치)",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6306220000": "6306 방수포(tarpaulin)ㆍ천막ㆍ차양, 텐트(임시 캐노피와 이와 유사한 물품을 포함한다), 돛[보트용ㆍ세일보드(sailboard)용ㆍ랜드크래프트(landcraft)용], 캠프용품 > 63062 텐트(임시 캐노피와 이와 유사한 물품을 포함한다) > 630622 합성섬유로 만든 것 > 6306220000 합성섬유로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "6306220000": "확인 필요"
+   },
+   "reused_from": "M01",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "6306220000",
+     "picked": "6306220000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "category": "세트·복합",
+   "heading": "6802",
+   "hs4": [
+    "6802"
+   ],
+   "hs6": "680299",
+   "hs10": [
+    "6802990000"
+   ],
+   "needed_facts": [
+    "외피",
+    "내용물",
+    "사용",
+    "목적"
+   ],
+   "rivals": [
+    {
+     "code": "9503003411",
+     "name": "완구"
+    },
+    {
+     "code": "6307909000",
+     "name": "섬유 제품"
+    }
+   ],
+   "hidden": "",
+   "basis": "UK HMRC Advance Tariff Ruling 600014816 (6자리 대조 일치)",
+   "official_source": "UK HMRC Advance Tariff Ruling 600014816 (6자리 대조 일치)",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6802990000": "6802 가공한 석비용ㆍ건축용 석재[슬레이트(slate)는 제외한다]와 이들의 제품(제6801호의 물품은 제외한다), 모자이크 큐브와 이와 유사한 것[천연 석재의 것으로서 슬레이트(slate) 제품을 포함하며, 뒷면을 보강한 것인지에 상관없다], 인공적으로 착색한 천연 석재[슬레이트(slate)를 포함한다]의 알갱이ㆍ조각ㆍ가루 > 68029 기타 > 680299 그 밖의 돌 > 6802990000 그 밖의 돌"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "6802990000": "확인 필요"
+   },
+   "reused_from": "M05",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "6802990000",
+     "picked": "9503003411",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "8205",
+   "hs4": [
+    "8205"
+   ],
+   "hs6": "820551",
+   "hs10": [
+    "8205510000"
+   ],
+   "needed_facts": [
+    "구성",
+    "재질",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "8201100000",
+     "name": "삽"
+    }
+   ],
+   "hidden": "",
+   "basis": "UK HMRC Advance Tariff Ruling 600013455 (6자리 대조 일치)",
+   "official_source": "UK HMRC Advance Tariff Ruling 600013455 (6자리 대조 일치)",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8205510000": "8205 수공구(유리 가공용 다이아몬드공구를 포함하며 따로 분류되지 않은 것으로 한정한다), 블로램프(blow lamp), 공작기계 또는 워터제트 절단기의 부분품ㆍ부속품 외의 바이스(vice)ㆍ클램프(clamp)와 이와 유사한 것, 모루, 휴대용 화덕, 프레임을 갖춘 수동식이나 페달식 그라인딩휠(grinding wheel) > 82055 그 밖의 수공구(유리 가공용 다이아몬드공구를 포함한다) > 820551 가정용 공구 > 8205510000 가정용 공구"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8205510000": "확인 필요"
+   },
+   "reused_from": "M23",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "8205510000",
+     "picked": "8201100000",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "type": "세트·복합",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "6307",
+   "hs4": [
+    "6307"
+   ],
+   "hs6": "630790",
+   "hs10": [
+    "6307909000"
+   ],
+   "needed_facts": [
+    "구성",
+    "작동",
+    "용도"
+   ],
+   "rivals": [
+    {
+     "code": "3824999090",
+     "name": "화학 조제품"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 175",
+   "official_source": "관세청 품목분류 변경고시 연번 175",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6307909000": "6307 그 밖의 제품[드레스패턴(dress pattern)을 포함한다] > 630790 기타 > 6307909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6307909000": "확인 필요"
+   },
+   "reused_from": "X02",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6307909000",
+     "picked": "없음",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "category": "세트·복합",
+   "heading": "8413",
+   "hs4": [
+    "8413"
+   ],
+   "hs6": "841320",
+   "hs10": [
+    "8413200000"
+   ],
+   "needed_facts": [
+    "구성",
+    "작동",
+    "상태",
+    "핵심"
+   ],
+   "rivals": [
+    {
+     "code": "3923300000",
+     "name": "플라스틱 병"
+    },
+    {
+     "code": "9616100000",
+     "name": "분무기"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 435",
+   "official_source": "관세청 품목분류 변경고시 연번 435",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8413200000": "8413 액체펌프(계기를 갖추었는지에 상관없다)와 액체엘리베이터 > 841320 수지식 펌프(소호 제8413.11호나 제8413.19호의 것은 제외한다) > 8413200000 수지식 펌프(소호 제8413.11호나 제8413.19호의 것은 제외한다)"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8413200000": "확인 필요"
+   },
+   "reused_from": "C02",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "8413200000",
+     "picked": "8413200000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "type": "세트·복합",
+   "difficulty": "고난도",
+   "category": "세트·복합",
+   "heading": "6914",
+   "hs4": [
+    "6914"
+   ],
+   "hs6": "691490",
+   "hs10": [
+    "6914909000"
+   ],
+   "needed_facts": [
+    "구성",
+    "볼",
+    "몸체"
+   ],
+   "rivals": [
+    {
+     "code": "3924100000",
+     "name": "플라스틱 식탁용품"
+    },
+    {
+     "code": "842121",
+     "name": "정수기"
+    }
+   ],
+   "hidden": "",
+   "basis": "관세청 품목분류 변경고시 연번 276",
+   "official_source": "관세청 품목분류 변경고시 연번 276",
+   "review": "공식 결정 사례 일치",
+   "review_state": "공식 결정 사례 일치",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6914909000": "6914 도자제의 그 밖의 제품 > 691490 기타 > 6914909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6914909000": "확인 필요"
+   },
+   "reused_from": "C01",
+   "used_before": true,
+   "needs_human_review": false,
+   "cross_check": [
+    {
+     "answer": "6914909000",
+     "picked": "6914909000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "E01",
+   "type": "구성품별",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "7323",
+   "hs4": [
+    "7323",
+    "8523"
+   ],
+   "hs6": "732393/852351",
+   "hs10": [
+    "7323930000",
+    "8523511000"
+   ],
+   "parts": [
+    {
+     "name": "스테인리스 그릇",
+     "heading": "7323",
+     "hs10": [
+      "7323930000"
+     ]
+    },
+    {
+     "name": "USB 메모리",
+     "heading": "8523",
+     "hs10": [
+      "8523511000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "스테인리스 그릇 재질",
+    "스테인리스 그릇 용도",
+    "USB 메모리 저장",
+    "USB 메모리 상태"
+   ],
+   "rivals": [],
+   "hidden": "",
+   "basis": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G03, G27 의 사전심사 번호를 그대로 씀",
+   "official_source": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G03, G27 의 사전심사 번호를 그대로 씀",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "7323930000": "7323 철강으로 만든 식탁용품ㆍ주방용품이나 그 밖의 가정용품과 이들의 부분품, 철강의 울, 철강으로 만든 용기 세정용구와 세정용이나 폴리싱(polishing)용 패드ㆍ글러브(glove)와 이와 유사한 것 > 73239 기타 > 732393 스테인리스강으로 만든 것 > 7323930000 스테인리스강으로 만든 것",
+    "8523511000": "8523 디스크ㆍ테이프ㆍ솔리드 스테이트(solid-state)의 비휘발성 기억장치ㆍ스마트카드와 음성이나 그 밖의 현상의 기록용 기타 매체[기록된 것인지에 상관없으며 디스크 제조용 매트릭스(matrices)와 마스터(master)를 포함하되, 제37류의 물품은 제외한다] > 85235 반도체 매체 > 852351 솔리드 스테이트(solid-state)의 비휘발성 기억장치 > 8523511000 기록이 안 된 매체"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "7323930000": "맞음",
+    "8523511000": "맞음"
+   },
+   "reused_from": "P04",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "7323930000",
+     "picked": "7323930000",
+     "agree": true
+    },
+    {
+     "answer": "8523511000",
+     "picked": "8523511000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "type": "구성품별",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "6116",
+   "hs4": [
+    "6116",
+    "7307"
+   ],
+   "hs6": "611610/730711",
+   "hs10": [
+    "6116100000",
+    "7307110000"
+   ],
+   "parts": [
+    {
+     "name": "코팅 작업 장갑",
+     "heading": "6116",
+     "hs10": [
+      "6116100000"
+     ]
+    },
+    {
+     "name": "배관 이음쇠",
+     "heading": "7307",
+     "hs10": [
+      "7307110000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "코팅 작업 장갑 원단",
+    "코팅 작업 장갑 코팅",
+    "배관 이음쇠 재질",
+    "배관 이음쇠 용도"
+   ],
+   "rivals": [],
+   "hidden": "",
+   "basis": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G19, G22 의 사전심사 번호를 그대로 씀",
+   "official_source": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G19, G22 의 사전심사 번호를 그대로 씀",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6116100000": "6116 장갑류(메리야스 편물이나 뜨개질 편물로 한정한다) > 611610 플라스틱이나 고무를 침투ㆍ도포ㆍ피복하거나 적층한 것 > 6116100000 플라스틱이나 고무를 침투ㆍ도포ㆍ피복하거나 적층한 것",
+    "7307110000": "7307 철강으로 만든 관(管) 연결구류[예: 커플링(coupling)ㆍ엘보(elbow)ㆍ슬리브(sleeve)] > 73071 주조한 연결구류 > 730711 비가단주철(非可鍛鑄鐵)로 만든 것 > 7307110000 비가단주철(非可鍛鑄鐵)로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6116100000": "맞음",
+    "7307110000": "확인 필요"
+   },
+   "reused_from": "P05",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "6116100000",
+     "picked": "6116100000",
+     "agree": true
+    },
+    {
+     "answer": "7307110000",
+     "picked": "7307110000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "type": "구성품별",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "8421",
+   "hs4": [
+    "8421",
+    "9403"
+   ],
+   "hs6": "842139/940370",
+   "hs10": [
+    "8421399099",
+    "9403700000"
+   ],
+   "parts": [
+    {
+     "name": "공기 필터",
+     "heading": "8421",
+     "hs10": [
+      "8421399099"
+     ]
+    },
+    {
+     "name": "수납장",
+     "heading": "9403",
+     "hs10": [
+      "9403700000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "공기 필터 구조",
+    "공기 필터 용도",
+    "수납장 재질",
+    "수납장 용도"
+   ],
+   "rivals": [],
+   "hidden": "",
+   "basis": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G26, G33 의 사전심사 번호를 그대로 씀",
+   "official_source": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. G26, G33 의 사전심사 번호를 그대로 씀",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8421399099": "8421 원심분리기(원심탈수기를 포함한다), 액체용이나 기체용 여과기나 청정기 > 84213 기체의 여과기나 청정기 > 842139 기타 > 84213990 기타 > 842139909 기타 > 8421399099 기타",
+    "9403700000": "9403 그 밖의 가구와 그 부분품 > 940370 플라스틱으로 만든 가구 > 9403700000 플라스틱으로 만든 가구"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8421399099": "맞음",
+    "9403700000": "확인 필요"
+   },
+   "reused_from": "P06",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "8421399099",
+     "picked": "8421399099",
+     "agree": true
+    },
+    {
+     "answer": "9403700000",
+     "picked": "9403700000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "type": "구성품별",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "4202",
+   "hs4": [
+    "4202",
+    "9503"
+   ],
+   "hs6": "420292/950300",
+   "hs10": [
+    "9503003600",
+    "4202921010"
+   ],
+   "parts": [
+    {
+     "name": "큐브 퍼즐",
+     "heading": "9503",
+     "hs10": [
+      "9503003600"
+     ]
+    },
+    {
+     "name": "퍼즐 케이스",
+     "heading": "4202",
+     "hs10": [
+      "4202921010"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "큐브 퍼즐 구조",
+    "큐브 퍼즐 용도",
+    "퍼즐 케이스 겉면",
+    "퍼즐 케이스 용도"
+   ],
+   "rivals": [],
+   "hidden": "",
+   "basis": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. U18, M13 의 사전심사 번호를 그대로 씀",
+   "official_source": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. U18, M13 의 사전심사 번호를 그대로 씀",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9503003600": "9503 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 950300 세발자전거ㆍ스쿠터ㆍ페달 자동차와 이와 유사한 바퀴가 달린 완구, 인형용 차, 인형과 그 밖의 완구, 축소 모형과 이와 유사한 오락용 모형(작동하는 것인지에 상관없다), 각종 퍼즐 > 9503003 그 밖의 완구ㆍ축소모형과 이와 유사한 오락용 모형(작동하는 것인지는 상관없다)와 각종 퍼즐 > 9503003600 퍼즐",
+    "4202921010": "4202 트렁크ㆍ슈트 케이스ㆍ화장품 케이스ㆍ이그잭큐티브 케이스(executive case)ㆍ서류가방ㆍ학생가방ㆍ안경 케이스ㆍ쌍안경 케이스ㆍ사진기 케이스ㆍ악기 케이스ㆍ총 케이스ㆍ권총 케이스와 이와 유사한 용기, 가죽ㆍ콤퍼지션 레더(composition leather)ㆍ플라스틱의 시트(sheet)ㆍ방직용 섬유ㆍ벌커나이즈드파이버(vulcanised fibre)ㆍ판지 또는 이러한 재료나 종이로 전부 또는 주로 피복하여 만든 여행가방ㆍ식품용이나 음료용 단열가방ㆍ화장갑ㆍ배낭ㆍ핸드백ㆍ쇼핑백ㆍ돈주머니ㆍ지갑ㆍ지도용 케이스ㆍ담배 케이스ㆍ담배쌈지ㆍ공구가방ㆍ운동용구 가방, 병 케이스ㆍ신변장식용품용 상자ㆍ분갑ㆍ칼붙이집과 이와 유사한 용기 > 42029 기타 > 420292 외부 표면을 플라스틱 시트(sheet)나 방직용 섬유재료로 만든 것 > 42029210 플라스틱 시트(sheet)로 만든 것 > 4202921010 폴리염화비닐로 만든 것"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9503003600": "맞음",
+    "4202921010": "확인 필요"
+   },
+   "reused_from": "P08",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "9503003600",
+     "picked": "9503003600",
+     "agree": true
+    },
+    {
+     "answer": "4202921010",
+     "picked": "모름",
+     "agree": false
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "type": "구성품별",
+   "difficulty": "중간",
+   "category": "세트·복합",
+   "heading": "1806",
+   "hs4": [
+    "1806",
+    "2208"
+   ],
+   "hs6": "180690/220890",
+   "hs10": [
+    "1806901000",
+    "2208909000"
+   ],
+   "parts": [
+    {
+     "name": "민트 초콜릿",
+     "heading": "1806",
+     "hs10": [
+      "1806901000"
+     ]
+    },
+    {
+     "name": "야자 술",
+     "heading": "2208",
+     "hs10": [
+      "2208909000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "민트 초콜릿 형태",
+    "민트 초콜릿 성분",
+    "야자 술 원료",
+    "야자 술 알코올"
+   ],
+   "rivals": [],
+   "hidden": "",
+   "basis": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. U04, U09 의 사전심사 번호를 그대로 씀",
+   "official_source": "따로 포장·판매되어 소매용 세트(통칙 제3호 나목)가 아님. U04, U09 의 사전심사 번호를 그대로 씀",
+   "review": "추가 검토 필요",
+   "review_state": "추가 검토 필요",
+   "label_review": "AI 검토",
+   "official_path": {
+    "1806901000": "1806 초콜릿과 코코아를 함유한 그 밖의 조제 식료품 > 180690 기타 > 1806901000 초콜릿과 초콜릿 과자",
+    "2208909000": "2208 변성하지 않은 에틸알코올(알코올의 용량이 전 용량의 100분의 80 미만인 것으로 한정한다), 증류주ㆍ리큐르(liqueur)와 그 밖의 주정음료 > 220890 기타 > 2208909000 기타"
+   },
+   "verdict_expected": "맞음",
+   "verdict_by_code": {},
+   "hold_when": "",
+   "right_pick": "맞음",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "1806901000": "확인 필요",
+    "2208909000": "확인 필요"
+   },
+   "reused_from": "P10",
+   "used_before": true,
+   "needs_human_review": true,
+   "cross_check": [
+    {
+     "answer": "1806901000",
+     "picked": "1806901000",
+     "agree": true
+    },
+    {
+     "answer": "2208909000",
+     "picked": "2208909000",
+     "agree": true
+    }
+   ]
+  },
+  {
+   "id": "F01",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "와인·음료",
+   "heading": "2009",
+   "hs4": [
+    "2009"
+   ],
+   "hs6": "200912/200971",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "냉동하지 않은 것으로서 브릭스(Brix) 값이 20 이",
+     "heading": "2009",
+     "hs10": [
+      "2009120000"
+     ]
+    },
+    {
+     "name": "브릭스(Brix) 값이 20 이하인 것",
+     "heading": "2009",
+     "hs10": [
+      "2009710000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "어떤 과일인지"
+   ],
+   "rivals": [],
+   "hidden": "어떤 과일인지을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2009120000": "2009 과실·견과류 주스(포도즙과 코코넛 워터를 포함한다)·채소 주스[발효하지 않고 주정을 함유하지 않은 것(설탕이나 그 밖의 감미료를 첨가했는지에 상관없다)] > 20091 오렌지주스 > 200912 냉동하지 않은 것으로서 브릭스(Brix) 값이 20 이하인 것 > 2009120000 냉동하지 않은 것으로서 브릭스(Brix) 값이 20 이하인 것",
+    "2009710000": "2009 과실·견과류 주스(포도즙과 코코넛 워터를 포함한다)·채소 주스[발효하지 않고 주정을 함유하지 않은 것(설탕이나 그 밖의 감미료를 첨가했는지에 상관없다)] > 20097 사과주스 > 200971 브릭스(Brix) 값이 20 이하인 것 > 2009710000 브릭스(Brix) 값이 20 이하인 것"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "어떤 과일인지을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "개선용",
+   "expected_b": {
+    "2009120000": "확인 필요",
+    "2009710000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F02",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "와인·음료",
+   "heading": "2204",
+   "hs4": [
+    "2204"
+   ],
+   "hs6": "220410/220421",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "발포성(發泡性) 포도주",
+     "heading": "2204",
+     "hs10": [
+      "2204100000"
+     ]
+    },
+    {
+     "name": "2리터 이하의 용기에 넣은 것",
+     "heading": "2204",
+     "hs10": [
+      "2204211000"
+     ]
+    },
+    {
+     "name": "2리터 이하의 용기에 넣은 것",
+     "heading": "2204",
+     "hs10": [
+      "2204212000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "거품이 있는지, 색"
+   ],
+   "rivals": [],
+   "hidden": "거품이 있는지, 색을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "2204100000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 220410 발포성(發泡性) 포도주 > 2204100000 발포성(發泡性) 포도주",
+    "2204211000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 22042 그 밖의 포도주와 알코올 첨가에 따라 발효를 중지한 포도즙 > 220421 2리터 이하의 용기에 넣은 것 > 2204211000 붉은 포도주",
+    "2204212000": "2204 포도주(생포도로 제조한 것으로 한정하며, 알코올로 강화한 포도주를 포함한다)와 포도즙(제2009호의 것은 제외한다) > 22042 그 밖의 포도주와 알코올 첨가에 따라 발효를 중지한 포도즙 > 220421 2리터 이하의 용기에 넣은 것 > 2204212000 흰 포도주"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "거품이 있는지, 색을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "2204100000": "확인 필요",
+    "2204211000": "확인 필요",
+    "2204212000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F03",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "신발",
+   "heading": "6402",
+   "hs4": [
+    "6402",
+    "6403",
+    "6404"
+   ],
+   "hs6": "640299/640399/640419",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "기타",
+     "heading": "6403",
+     "hs10": [
+      "6403999000"
+     ]
+    },
+    {
+     "name": "기타",
+     "heading": "6404",
+     "hs10": []
+    },
+    {
+     "name": "기타",
+     "heading": "6402",
+     "hs10": []
+    }
+   ],
+   "needed_facts": [
+    "갑피와 바닥의 재질"
+   ],
+   "rivals": [],
+   "hidden": "갑피와 바닥의 재질을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6403999000": "6403 신발류[바깥 바닥을 고무ㆍ플라스틱ㆍ가죽ㆍ콤퍼지션 레더(composition leather)로 만들고, 갑피(甲皮)를 가죽으로 만든 것으로 한정한다] > 64039 그 밖의 신발류 > 640399 기타 > 6403999000 기타",
+    "640419": "6404 신발류[바깥 바닥을 고무ㆍ플라스틱ㆍ가죽ㆍ콤퍼지션 레더(composition leather)로 만들고, 갑피(甲皮)를 방직용 섬유재료로 만든 것으로 한정한다] > 64041 신발류(바깥 바닥을 고무나 플라스틱으로 만든 것으로 한정한다) > 640419 기타",
+    "640299": "6402 그 밖의 신발류[바깥 바닥과 갑피(甲皮)를 고무나 플라스틱으로 만든 것으로 한정한다] > 64029 그 밖의 신발 > 640299 기타"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "갑피와 바닥의 재질을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6403999000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F04",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "의류",
+   "heading": "6109",
+   "hs4": [
+    "6109"
+   ],
+   "hs6": "610910/610990",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "면으로 만든 것",
+     "heading": "6109",
+     "hs10": [
+      "6109101000"
+     ]
+    },
+    {
+     "name": "그 밖의 방직용 섬유로 만든 것",
+     "heading": "6109",
+     "hs10": [
+      "6109901010"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "섬유 소재와 편직 여부"
+   ],
+   "rivals": [],
+   "hidden": "섬유 소재와 편직 여부을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "6109101000": "6109 티셔츠ㆍ싱글리트(singlet)와 그 밖의 조끼(메리야스 편물이나 뜨개질 편물로 한정한다) > 610910 면으로 만든 것 > 6109101000 티셔츠",
+    "6109901010": "6109 티셔츠ㆍ싱글리트(singlet)와 그 밖의 조끼(메리야스 편물이나 뜨개질 편물로 한정한다) > 610990 그 밖의 방직용 섬유로 만든 것 > 61099010 견으로 만든 것 > 6109901010 티셔츠"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "섬유 소재와 편직 여부을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "6109101000": "확인 필요",
+    "6109901010": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F05",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "생활·주방",
+   "heading": "3924",
+   "hs4": [
+    "3924",
+    "6912",
+    "7323"
+   ],
+   "hs6": "392410/691200/732393",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "스테인리스강으로 만든 것",
+     "heading": "7323",
+     "hs10": [
+      "7323930000"
+     ]
+    },
+    {
+     "name": "식탁용품과 주방용품",
+     "heading": "3924",
+     "hs10": [
+      "3924100000"
+     ]
+    },
+    {
+     "name": "도자제의 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ화장용품(",
+     "heading": "6912",
+     "hs10": [
+      "6912001020"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "재질"
+   ],
+   "rivals": [],
+   "hidden": "재질을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "7323930000": "7323 철강으로 만든 식탁용품ㆍ주방용품이나 그 밖의 가정용품과 이들의 부분품, 철강의 울, 철강으로 만든 용기 세정용구와 세정용이나 폴리싱(polishing)용 패드ㆍ글러브(glove)와 이와 유사한 것 > 73239 기타 > 732393 스테인리스강으로 만든 것 > 7323930000 스테인리스강으로 만든 것",
+    "3924100000": "3924 플라스틱으로 만든 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ위생용품ㆍ화장용품 > 392410 식탁용품과 주방용품 > 3924100000 식탁용품과 주방용품",
+    "6912001020": "6912 도자제의 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ화장용품(자기제의 것은 제외한다) > 691200 도자제의 식탁용품ㆍ주방용품ㆍ그 밖의 가정용품ㆍ화장용품(자기제의 것은 제외한다) > 69120010 식탁용품과 주방용품 > 6912001020 공기, 대접과 접시"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "재질을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "7323930000": "확인 필요",
+    "3924100000": "확인 필요",
+    "6912001020": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F06",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "가구",
+   "heading": "9403",
+   "hs4": [
+    "9403"
+   ],
+   "hs6": "940320/940360/940370",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "금속으로 만든 그 밖의 가구",
+     "heading": "9403",
+     "hs10": []
+    },
+    {
+     "name": "그 밖의 목제가구",
+     "heading": "9403",
+     "hs10": [
+      "9403609090"
+     ]
+    },
+    {
+     "name": "플라스틱으로 만든 가구",
+     "heading": "9403",
+     "hs10": [
+      "9403700000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "재질(금속·목재·플라스틱)"
+   ],
+   "rivals": [],
+   "hidden": "재질(금속·목재·플라스틱)을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9403609090": "9403 그 밖의 가구와 그 부분품 > 940360 그 밖의 목제가구 > 94036090 기타 > 9403609090 기타",
+    "9403700000": "9403 그 밖의 가구와 그 부분품 > 940370 플라스틱으로 만든 가구 > 9403700000 플라스틱으로 만든 가구",
+    "940320": "9403 그 밖의 가구와 그 부분품 > 940320 금속으로 만든 그 밖의 가구"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "재질(금속·목재·플라스틱)을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "9403609090": "확인 필요",
+    "9403700000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F07",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "기계",
+   "heading": "8704",
+   "hs4": [
+    "8704"
+   ],
+   "hs6": "870410/870422",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "덤프차(비고속도로용으로 설계된 것으로 한정한다)",
+     "heading": "8704",
+     "hs10": [
+      "8704100000"
+     ]
+    },
+    {
+     "name": "총중량이 5톤 초과 20톤 이하인 것",
+     "heading": "8704",
+     "hs10": []
+    }
+   ],
+   "needed_facts": [
+    "총중량, 원동기 종류, 비도로용인지"
+   ],
+   "rivals": [],
+   "hidden": "총중량, 원동기 종류, 비도로용인지을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8704100000": "8704 화물자동차 > 870410 덤프차(비고속도로용으로 설계된 것으로 한정한다) > 8704100000 덤프차(비고속도로용으로 설계된 것으로 한정한다)",
+    "870422": "8704 화물자동차 > 87042 기타[압축점화식 피스톤 내연기관(디젤이나 세미디젤(semi-diesel)만을 갖춘 것으로 한정한다] > 870422 총중량이 5톤 초과 20톤 이하인 것"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "총중량, 원동기 종류, 비도로용인지을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8704100000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F08",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "전자",
+   "heading": "8518",
+   "hs4": [
+    "8518"
+   ],
+   "hs6": "851821/851822/851830",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "단일형 확성기[인클로저(enclosure)에 장착된 것",
+     "heading": "8518",
+     "hs10": [
+      "8518210000"
+     ]
+    },
+    {
+     "name": "복합형 확성기[동일 인클로저(enclosure)에 장착",
+     "heading": "8518",
+     "hs10": [
+      "8518220000"
+     ]
+    },
+    {
+     "name": "헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다)",
+     "heading": "8518",
+     "hs10": [
+      "8518309000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "마이크가 있는지, 스피커 유닛 수"
+   ],
+   "rivals": [],
+   "hidden": "마이크가 있는지, 스피커 유닛 수을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "8518210000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 85182 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다] > 851821 단일형 확성기[인클로저(enclosure)에 장착된 것으로 한정한다] > 8518210000 단일형 확성기[인클로저(enclosure)에 장착된 것으로 한정한다]",
+    "8518220000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 85182 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다] > 851822 복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다] > 8518220000 복합형 확성기[동일 인클로저(enclosure)에 장착된 것으로 한정한다]",
+    "8518309000": "8518 마이크로폰과 그 스탠드, 확성기[인클로저(enclosure)에 장착된 것인지에 상관없다], 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트, 가청주파증폭기, 음향증폭세트 > 851830 헤드폰과 이어폰(마이크로폰이 부착된 것인지에 상관없다), 마이크로폰과 한 개 이상의 확성기로 구성된 세트 > 8518309000 기타"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "마이크가 있는지, 스피커 유닛 수을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "8518210000": "확인 필요",
+    "8518220000": "확인 필요",
+    "8518309000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F09",
+   "type": "정보 부족",
+   "difficulty": "중간",
+   "category": "화장품",
+   "heading": "3304",
+   "hs4": [
+    "3304"
+   ],
+   "hs6": "330499",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "기타",
+     "heading": "3304",
+     "hs10": [
+      "3304991000"
+     ]
+    },
+    {
+     "name": "기타",
+     "heading": "3304",
+     "hs10": [
+      "3304992000"
+     ]
+    }
+   ],
+   "needed_facts": [
+    "용도(보습 기초화장인지 메이크업인지)"
+   ],
+   "rivals": [],
+   "hidden": "용도(보습 기초화장인지 메이크업인지)을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "3304991000": "3304 미용이나 메이크업용 제품류와 기초화장용 제품류[의약품은 제외하며, 선스크린(sunscreen)과 선탠(sun tan) 제품류를 포함한다], 매니큐어용 제품류와 페디큐어(pedicure)용 제품류 > 33049 기타 > 330499 기타 > 3304991000 기초화장용 제품류",
+    "3304992000": "3304 미용이나 메이크업용 제품류와 기초화장용 제품류[의약품은 제외하며, 선스크린(sunscreen)과 선탠(sun tan) 제품류를 포함한다], 매니큐어용 제품류와 페디큐어(pedicure)용 제품류 > 33049 기타 > 330499 기타 > 3304992000 메이크업용 제품류"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "용도(보습 기초화장인지 메이크업인지)을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {
+    "3304991000": "확인 필요",
+    "3304992000": "확인 필요"
+   },
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  },
+  {
+   "id": "F10",
+   "type": "정보 부족",
+   "difficulty": "고난도",
+   "category": "부품",
+   "heading": "9026",
+   "hs4": [
+    "9026",
+    "9031"
+   ],
+   "hs6": "",
+   "hs10": [],
+   "parts": [
+    {
+     "name": "액체나 기체의 유량ㆍ액면ㆍ압력이나 그 밖의 변량(變量)",
+     "heading": "9026",
+     "hs10": []
+    },
+    {
+     "name": "그 밖의 측정용이나 검사용 기기(이 류에 따로 분류되지",
+     "heading": "9031",
+     "hs10": []
+    }
+   ],
+   "needed_facts": [
+    "무엇을 재는 센서인지"
+   ],
+   "rivals": [],
+   "hidden": "무엇을 재는 센서인지을(를) 끝까지 모름",
+   "basis": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "official_source": "현행 HSK(2026-01-01) 품목명·계층 대조(AI)",
+   "review": "공식 규정 및 HSK 기반 AI 검토",
+   "review_state": "공식 규정 및 HSK 기반 AI 검토",
+   "label_review": "AI 검토",
+   "official_path": {
+    "9026": "9026 액체나 기체의 유량ㆍ액면ㆍ압력이나 그 밖의 변량(變量)의 측정용이나 검사용 기기(예: 유량계ㆍ액면계ㆍ압력계ㆍ열 측정계). 다만, 제9014호ㆍ제9015호ㆍ제9028호ㆍ제9032호의 것은 제외한다.",
+    "9031": "9031 그 밖의 측정용이나 검사용 기기(이 류에 따로 분류되지 않은 것으로 한정한다)와 윤곽 투영기"
+   },
+   "verdict_expected": "확인 필요",
+   "verdict_by_code": {},
+   "hold_when": "무엇을 재는 센서인지을(를) 모르면 확인 필요",
+   "right_pick": "확인 필요",
+   "wrong_pick": "불일치 또는 확인 필요",
+   "multihop_path": [],
+   "expected_traversal": "",
+   "related_decisions": {},
+   "decision_entry": 0,
+   "split": "검증용",
+   "expected_b": {},
+   "reused_from": "",
+   "used_before": false,
+   "needs_human_review": false,
+   "cross_check": []
+  }
+ ],
+ "note": "가상 제품 설명서는 실제 제조사 자료가 아님"
+}

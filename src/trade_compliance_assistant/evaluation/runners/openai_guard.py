@@ -4,6 +4,7 @@ install() 은 이 프로세스의 HTTP 전송(httpx, httpx2, aiohttp)만 감쌉�
 허용: 혜미 GPU 서버(HYEMI_BASE_URL)의 모든 요청, 그 밖의 곳은 모델 생성 요청이 아닌 것과 OpenAI 임베딩.
 """
 
+import asyncio                                                         # 비동기 요청의 자리 대기
 import json                                                            # 요청·응답 본문
 import os                                                              # 서버 주소
 import threading                                                       # 동시 실행의 계수 보호
@@ -12,6 +13,7 @@ from urllib.parse import urlsplit                                      # 주소�
 GENERATIVE = ("/chat/completions", "/responses", "/completions")       # 모델 생성 요청 경로
 STATS: dict = {"models": {}, "blocked": [], "errors": [], "retried": 0}
 LOCK = threading.Lock()
+SLOT = threading.Lock()                                                # 혜미 GPU 서버 생성 요청은 이 프로세스에서 한 번에 1건
 
 
 class ForbiddenCall(BaseException):
@@ -32,6 +34,13 @@ def check(url: str) -> bool:
             STATS["blocked"].append(path)
         raise ForbiddenCall(f"임베딩이 아닌 외부 모델 호출을 막았어요: {path}")
     return local
+
+
+# ==============================================================
+# 이 요청이 GPU 슬롯을 쓰는지: 혜미 서버의 모델 생성 요청
+# ==============================================================
+def takes_slot(local: bool, url: str) -> bool:
+    return local and urlsplit(url).path.rstrip("/").endswith(GENERATIVE)
 
 
 # ==============================================================
@@ -71,29 +80,45 @@ def wrap_httpx(module) -> None:
     def guarded(self, request, *args, **kwargs):
         url: str = str(request.url)
         local: bool = check(url)
+        slot: bool = takes_slot(local, url)
 
+        if slot:
+            SLOT.acquire()
         try:
             response = send(self, request, *args, **kwargs)
+
+            if not kwargs.get("stream") or urlsplit(url).path.endswith((*GENERATIVE, "/embeddings")):
+                response.read()
+                count(local, url, request.content, response.status_code, response.content)
         except Exception as error:
             failed(local, url, error)
             raise
-        if not kwargs.get("stream") or urlsplit(url).path.endswith((*GENERATIVE, "/embeddings")):
-            response.read()
-            count(local, url, request.content, response.status_code, response.content)
+        finally:
+
+            if slot:
+                SLOT.release()
         return response
 
     async def guarded_async(self, request, *args, **kwargs):
         url: str = str(request.url)
         local: bool = check(url)
+        slot: bool = takes_slot(local, url)
 
+        if slot:
+            await asyncio.to_thread(SLOT.acquire)
         try:
             response = await send_async(self, request, *args, **kwargs)
+
+            if not kwargs.get("stream") or urlsplit(url).path.endswith((*GENERATIVE, "/embeddings")):
+                await response.aread()
+                count(local, url, request.content, response.status_code, response.content)
         except Exception as error:
             failed(local, url, error)
             raise
-        if not kwargs.get("stream") or urlsplit(url).path.endswith((*GENERATIVE, "/embeddings")):
-            await response.aread()
-            count(local, url, request.content, response.status_code, response.content)
+        finally:
+
+            if slot:
+                SLOT.release()
         return response
 
     module.Client.send, module.AsyncClient.send = guarded, guarded_async

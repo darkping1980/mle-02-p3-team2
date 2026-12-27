@@ -63,3 +63,34 @@ def test_menu_comes_before_the_consult_screen(package):
     assert app.index("if evaluation_open():") < app.index("\nwarm_up()")
     source = (Path(view.__file__).parents[2] / package / "view" / "evaluation_view.py").read_text(encoding="utf-8")
     assert "import mlflow" not in source and "requests" not in re.findall(r"^import (\w+)", source, re.M)
+
+
+def test_v7_shows_counts_and_separates_scope():
+    found = view.load("eval_snapshot.json")["dialogue_v7"]
+    scope = {row["name"]: row["scenarios"] for row in found["scope"]}
+    assert (scope["전체 (참고)"], scope["검증용"], scope["개선용 (참고)"] + scope["추가 검토 (참고)"]) == (180, 148, 32)
+    hit = next(item for item in found["metrics"] if item["label"] == "첫 질문 후보에 정답 호(4자리)")
+    assert view.fraction(hit["values"][0]) == "89/95 (93.7%)" and view.fraction({"n": 0}) == "해당 없음"
+    answered = next(item for item in found["relation"] if item["section"] == "답변 반영")
+    assert view.fraction(answered["values"][0]) == "0/36 (0%)"
+
+
+def test_latest_cards_match_the_final_report():
+    app = AppTest.from_function(page, default_timeout=30)
+    app.run()
+    shown = {metric.label: (metric.value, metric.delta) for metric in app.metric}
+    assert shown["최초 정답 호 포함률"] == ("94%", "89/95") and shown["최종 정답 10자리 후보 포함률"] == ("92%", "87/95")
+    assert shown["기대 판정 일치율"] == ("78%", "209/268") and shown["Multi-hop 결과를 답변에 제시"] == ("0%", "0/36")
+    assert "2026-12-27" in app.caption[0].value
+
+
+def test_every_round_draws_and_lines_join_only_equal_conditions():
+    rounds = view.load("eval_snapshot.json")["tree_rounds"]["rounds"]
+    assert [row["round"] for row in rounds] == list(range(1, 28))
+    assert view.same_set(rounds[22]) != view.same_set(rounds[26]) and view.counted(rounds[26], "첫 질문만: 정답 호가 후보에 있음") == {"ok": 62, "n": 90}
+    app = AppTest.from_function(page, default_timeout=60)
+    app.run()
+
+    for row in rounds:
+        app.selectbox(key="eval_round").select(view.round_name(row)).run()
+        assert not app.exception and not app.error, row["round"]

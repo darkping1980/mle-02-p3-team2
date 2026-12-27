@@ -733,14 +733,15 @@ def test_kept_facts_and_chapters_are_tidied_and_can_be_dropped(package):
 
 
 @pytest.mark.parametrize("package", PACKAGES)
-def test_facts_keep_only_the_latest_ten(package):
+def test_facts_keep_only_the_latest_limit(package):
     service = module(package, "trade_rule_navigation_service")
     config = importlib.import_module(f"{BASE}.{package}.config")
-    facts = [f"사실 {number}" for number in range(15)] + ["사실 3"]                                              # 사실 3 을 마지막에 다시 답함
+    limit = config.RULE_MAX_FACTS                                                                                  # 상한 40: 긴 물품 설명의 사실을 버리지 않음
+    facts = [f"사실 {number}" for number in range(limit + 5)] + ["사실 3"]                                            # 사실 3 을 마지막에 다시 답함
     kept = service.tidy_choices({"facts": facts})["facts"]
-    assert len(kept) == config.RULE_MAX_FACTS == 10 and kept[-1] == "사실 3" and kept[0] == "사실 6"              # 최근 답 순서로 10개
+    assert len(kept) == limit == 40 and kept[-1] == "사실 3" and kept[0] == "사실 6"                               # 최근 답 순서로 상한까지
     question = service.question_with_facts("조끼?", {"facts": facts})
-    assert question.count("\n- ") == 10 and "- 사실 0" not in question
+    assert question.count("\n- ") == limit and "- 사실 0" not in question
 
 
 SIDE_APP = '''
