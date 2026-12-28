@@ -18,6 +18,7 @@
 - [x] M1 단계별 골든셋 v2 90건 (일반 36·Multi-hop 36·근거부족 18, 세율 질문 30, AI 검토 완료) 과 네 패키지 예시 질문 | 12/22
 - [x] M1 단계별 골든셋 v2 사람 검토 (애매한 4문항 빼고 새 Multi-hop 4문항 넣어 90건 유지, 전부 사람 검토 완료) | 12/23
 - [x] M1 수입 요건 남은 2,969개 번호 수집·Oracle 적재 (11,326개 전부, 연결 12,554줄, 물리 PK 4개) | 12/23
+- [x] M1 상담 흐름 골든셋 v7 (90물품 × A·B형 180개 시나리오) 작성과 1회 평가, 정답은 사람 검토 전 | 12/27
 
 **M2 하이브리드 인덱싱**
 
@@ -74,8 +75,21 @@
 - [x] M8 프로젝트 한국어 이름을 '한국 수입 품목분류·관세율'로 바꾸고 문서에 한국 수입 범위 문구 넣기 (처음 통일한 이름 '관세·FTA 품목분류'에서 바꿈) | 12/23
 - [x] M8 화면 제목·범위 문구 반영과 FTA 표시를 한미 FTA만 남기기 (화면 수정 브랜치 병합 뒤) | 12/23
 - [x] M8 README 최종 발표 자료 정리 (평가 수치 채우기) | 12/26
+- [x] M8 최종 발표와 프로젝트 문서 현행화 | 12/28
 
 ## 일지
+
+### 12/28
+
+- **최종 발표 완료.** 발표·배포 패키지는 `simple_project_graph`. 기능 개발과 평가는 종료하고 유지보수와 문서만 남김
+- 배포 앱 의존성에 `mlflow-skinny` 추가(팀 PR #120), 배포 앱 상담의 MLflow 기록 확인
+- 최종 발표 PPT 이름 정리와 문서 현행화: README, 평가 문서, 배포 안내, [프로젝트 종료 기록](src/trade_compliance_assistant/docs/06_작업이력/프로젝트_종료_기록.md)
+
+### 12/27
+
+- 검토 판정 결함 수정과 골든셋 v6 90문항 측정(27회차): 정답 호가 후보에 있음 62/90 → 사실을 알려 준 뒤 66/90, 틀린 번호를 "맞음" 15/101
+- 골든셋 v7(물품 90개 × A·B형 = 180개 시나리오) 최종 평가 1회. 검증용 148개: 첫 질문 후보에 정답 호 89/95, 기대 판정 일치 209/268, 보류해야 하는데 "맞음" 15/102, 관계 탐색을 답변에 제시 0/36. 정답은 사람 검토 전 ([최종 보고](src/trade_compliance_assistant/evaluation/results/20261227_상담_v7_전체180_simple_project_graph/최종보고.md))
+- 평가 화면 개편(v7 대표, 1~27회차 조회)과 시연용 상담 시나리오 추가 (팀 PR #118), 발표 PPT 추가 (팀 PR #119)
 
 ### 12/26
 
@@ -213,6 +227,9 @@ main 에는 PR 병합으로 반영해요(12/16 PR #1부터). 실제 값이 든 `
 - 가드레일 점검 세트: src/trade_compliance_assistant/docs/05_평가/가드레일_점검_세트.md
 - 검색 성능 비교: src/trade_compliance_assistant/docs/05_평가/검색_성능_비교/통합쿼리_전후_비교.md
 - Guardrails: src/trade_compliance_assistant/docs/02_아키텍처/Guardrails_Verification_설계.md
+- 최종 발표 자료: src/trade_compliance_assistant/docs/07_발표자료/2026-12-26_공식 근거 기반 AI 품목분류 업무 지원 시스템.pptx
+- 최종 평가 보고: src/trade_compliance_assistant/evaluation/results/20261227_상담_v7_전체180_simple_project_graph/최종보고.md
+- 프로젝트 종료 기록: src/trade_compliance_assistant/docs/06_작업이력/프로젝트_종료_기록.md
 - Supervisor·Multi-Agent: src/trade_compliance_assistant/docs/02_아키텍처/Multi-Agent_설계.md
 - LangGraph 흐름도: src/trade_compliance_assistant/docs/02_아키텍처/LangGraph_흐름도.md
 - 근거 등급: src/trade_compliance_assistant/docs/02_아키텍처/품목분류_근거등급_설계.md
