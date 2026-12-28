@@ -9,7 +9,9 @@
 | [최종 보고](../src/trade_compliance_assistant/docs/05_평가/검색_성능_비교/최종_보고.md) | 통합 쿼리 최적화와 키워드 DB 이관 시험의 결과·결정(Kiwi+BM25 유지)·미측정 항목 요약 |
 | [실행 가이드](../src/trade_compliance_assistant/docs/04_실행가이드/Oracle_RAG_가이드.md) | Oracle RAG 처리 흐름, 실행 명령, 데이터, 검증, 한계 |
 | [발표 대표 질문](../src/trade_compliance_assistant/docs/05_평가/발표_대표질문.md) | 발표용 대표 질문 11개와 기대 답변·원문 위치·관세율 |
-| [발표구상안](../src/trade_compliance_assistant/docs/07_발표자료/발표구상안.md) | 22장 발표 원고(본판): 장별 화면 문구·발표 메모·근거 |
+| [최종 발표 자료(PPT)](<../src/trade_compliance_assistant/docs/07_발표자료/2026-12-26_공식 근거 기반 AI 품목분류 업무 지원 시스템.pptx>) | 최종 발표 슬라이드 33장 (2026-12-28 발표 완료) |
+| [프로젝트 종료 기록](../src/trade_compliance_assistant/docs/06_작업이력/프로젝트_종료_기록.md) | 최종 구현·평가·배포 상태, 한계, 인수인계 |
+| [발표구상안](../src/trade_compliance_assistant/docs/07_발표자료/발표구상안.md) | 발표 준비 때의 22장 원고 (이전 기록) |
 
 ## 무역 Oracle 판 (품목분류·관세, TCA_ 모델)
 

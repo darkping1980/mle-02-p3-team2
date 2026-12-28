@@ -1,6 +1,6 @@
 # MLflow 추적 (선택 기능)
 
-개발과 평가의 기본 기록 도구예요(Langfuse Cloud 사용량 제한, 2026-12-25). 코드에서는 선택 기능이라 `.env` 에 설정한 PC 에서만 켜져요. 그동안의 [Langfuse 실행 증빙](../05_평가/M7_Langfuse_실행증빙.md)은 그대로 보존해요.
+개발과 평가의 기본 기록 도구예요(Langfuse Cloud 사용량 제한, 2026-12-25). 코드에서는 선택 기능이라 `.env` 에 설정한 PC 에서만 켜져요. Langfuse Cloud 의 사용량 제한으로 반복 평가를 기록하기 어려워 직접 운영하는 MLflow 로 옮겼어요. 그동안의 [Langfuse 실행 증빙](../05_평가/M7_Langfuse_실행증빙.md)은 그대로 보존해요.
 
 ## 켜고 끄기
 
@@ -71,6 +71,10 @@ uv run python -m trade_compliance_assistant.evaluation.runners.mlflow_import --e
 - 원본 해시가 같으면 다시 실행해도 등록하지 않아요. 원본이 바뀌면 새 Run 으로 쌓여요.
 - 평가할 때의 코드 커밋과 프롬프트 버전은 남아 있지 않아 "기록 없음"으로 적었어요. `result_commit` 은 결과 파일을 저장한 커밋이에요.
 - 과거 기록의 Trace 는 만들지 않았어요.
+
+## 배포 앱의 기록 (2026-12-28)
+
+배포 앱은 `mlflow-skinny==3.18.1` 로 기록해요. 설정을 넣은 뒤 배포 앱 상담이 `무역 - Agent 실행 및 오류 분석` 에 남는 것을 확인했어요. 평가 화면은 서버에 연결하지 않고 저장된 스냅샷을 읽어요([갱신 방법](../../evaluation/dashboard/README.md)).
 
 ## 남은 일
 
