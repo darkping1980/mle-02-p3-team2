@@ -7,6 +7,7 @@ langchain-core==1.6.7
 langchain-openai==1.6.7
 langfuse==5.2.0
 langgraph==1.2.24
+mlflow-skinny==3.18.1
 nemoguardrails==0.25.0
 neo4j==6.4.1
 openai==3.3.0
